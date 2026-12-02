@@ -115,13 +115,13 @@ zh_CN: 文本转语音已禁用
 zh_TW: 文字轉換語音已停用"	"文本转语音已禁用"
 "accessibility.discount.percent"	"%s percent discount"	"Original Translation
 zh_CN: %s% 折扣
-zh_TW: %s% 折扣"	"%s%折扣"
+zh_TW: %s% 折扣"	"百分之%s折扣"
 "accessibility.discount.price"	"Discounted Price %s Minecoins"	"Original Translation
 zh_CN: 折扣价 %s Minecoin
 zh_TW: 折扣價 %s 錢幣"	"折扣价%s枚Minecoin"
 "accessibility.downloading.Progress"	"Downloading %s percent"	"Original Translation
 zh_CN: 正在下载 %s%
-zh_TW: 下載中，百分之 %s"	"已下载%s%"
+zh_TW: 下載中，百分之 %s"	"正在下载百分之%s"
 "accessibility.downloading.canceled"	"Download canceled"	"Original Translation
 zh_CN: 下载已取消
 zh_TW: 下載已取消"	"下载已取消"
@@ -238,7 +238,7 @@ zh_CN: 图像
 zh_TW: 圖像"	"图像"
 "accessibility.importing.Progress"	"Importing %s percent"	"Original Translation
 zh_CN: 正在导入 %s%
-zh_TW: 匯入中，百分之 %s"	"已导入%s%"
+zh_TW: 匯入中，百分之 %s"	"正在导入百分之%s"
 "accessibility.importing.canceled"	"Import canceled"	"Original Translation
 zh_CN: 导入已取消
 zh_TW: 匯入已取消"	"导入已取消"
@@ -250,7 +250,7 @@ zh_CN: 导入已开始
 zh_TW: 匯入已開始"	"导入已开始"
 "accessibility.index"	"%s of %s"	"Original Translation
 zh_CN: 第 %s 个，共 %s 个
-zh_TW: %s/%s"	"第 %s 个，共 %s 个"
+zh_TW: %s/%s"	"第%s个，共%s个"
 "accessibility.key.gamepad"	"Controller %s"	"Original Translation
 zh_CN: 控制器 %s
 zh_TW: 控制器 %s"	"控制器%s"
@@ -1399,7 +1399,7 @@ zh_CN: 启用
 zh_TW: 已啟用"	"启用"
 "addServer.resourcePack.prompt"	"Prompt"	"Original Translation
 zh_CN: 提示
-zh_TW: 提示"	"提示"
+zh_TW: 提示"	"询问"
 "addServer.title"	"Edit Server Info"	"Original Translation
 zh_CN: 编辑服务器信息
 zh_TW: 編輯伺服器資訊"	"编辑服务器信息"
@@ -1771,7 +1771,7 @@ zh_CN: 欢迎您的反馈！请访问 feedback.minecraft.net，告诉我们您�
 zh_TW: 我們非常歡迎你提出意見！請至 feedback.minecraft.net 與我們分享你的意見"	"我们欢迎你的反馈！在feedback.minecraft.net告诉我们你的想法"
 "beta.loading.16"	"Join the official Minecraft Discord server on discord.gg/Minecraft!"	"Original Translation
 zh_CN: 加入官方 Minecraft Discord 服务器，请访问：discord.gg/Minecraft！
-zh_TW: 加入官方 Minecraft Discord 伺服器：discord.gg/Minecraft！"	"加入官方Minecraft Discord 服务器，请访问：discord.gg/Minecraft！"
+zh_TW: 加入官方 Minecraft Discord 伺服器：discord.gg/Minecraft！"	"加入官方Minecraft Discord服务器，请访问：discord.gg/Minecraft！"
 "beta.loading.17"	"Don't worry about crashing because crashes on the beta mean less crashes later!"	"Original Translation
 zh_CN: 不用担心崩溃，因为测试版出现崩溃意味着之后崩溃的次数会少一些！
 zh_TW: 別擔心當機問題，因為現在在測試版的當機，代表的是以後就不會出現當機問題！"	"不用担心崩溃，因为测试版的崩溃意味着日后崩溃的次数会更少！"
@@ -2104,7 +2104,7 @@ zh_CN: 签名并关闭
 zh_TW: 署名並闔上書"	"署名并关闭"
 "book.finalizeWarning"	"Note! When you sign the book, it will no longer be editable."	"Original Translation
 zh_CN: 注意！在你签名后，书籍将无法再修改。
-zh_TW: 注意！當您在這本書署名後，將無法修改書中內容。"	"注意！在你署名后，书将无法再修改。"
+zh_TW: 注意！當您在這本書署名後，將無法修改書中內容。"	"注意！在你署名后，它将不能再被修改。"
 "book.generation.0"	"Original"	"Original Translation
 zh_CN: 原作
 zh_TW: 原始版本"	"原稿"
@@ -2125,7 +2125,7 @@ zh_CN: 来自相片簿
 zh_TW: 來自相簿"	"来自相片簿"
 "book.pageIndicator"	"Page %1$s of %2$s"	"Original Translation
 zh_CN: 第 %1$s 页 共 %2$s 页
-zh_TW: 第 %1$s 頁/共 %2$s 頁"	"第%1$s页/共%2$s页"
+zh_TW: 第 %1$s 頁/共 %2$s 頁"	"第%1$s页，共%2$s页"
 "book.signButton"	"Sign"	"Original Translation
 zh_CN: 签名
 zh_TW: 署名"	"署名"
@@ -2185,16 +2185,16 @@ zh_CN: 复制到剪贴板
 zh_TW: 複製到剪貼簿"	"复制到剪贴板"
 "chat.link.confirm"	"Are you sure you want to open the following website?"	"Original Translation
 zh_CN: 确定要打开以下网页？
-zh_TW: 確定要打開以下網頁嗎？"	"确定要打开以下网页？"
+zh_TW: 確定要打開以下網頁嗎？"	"你确定要打开以下网页？"
 "chat.link.confirmTrusted"	"Do you want to open this link or copy it to your clipboard?"	"Original Translation
 zh_CN: 想要打开这个链接还是复制到剪贴板？
-zh_TW: 確定要打開此連結或複製到剪貼簿嗎？"	"想要打开这个链接还是复制到剪贴板？"
+zh_TW: 確定要打開此連結或複製到剪貼簿嗎？"	"你想要打开这个链接或将其复制到你的剪贴板吗？"
 "chat.link.open"	"Open in browser"	"Original Translation
 zh_CN: 在浏览器中打开
 zh_TW: 以瀏覽器開啟"	"在浏览器中打开"
 "chat.link.warning"	"Never open links from people that you don't trust!"	"Original Translation
 zh_CN: 永远不要打开你不信任的人发来的链接！
-zh_TW: 千萬不要打開任何可疑人士給的網址！"	"永远不要打开你不信任的人发来的链接！"
+zh_TW: 千萬不要打開任何可疑人士給的網址！"	"永远不要打开你不信任的人提供的链接！"
 "chat.logging.warning.messageFiltered"	"WARNING! Message was filtered - Original Message: %s"	"Original Translation
 zh_CN: 警告！消息已被过滤 - 原始消息：%s
 zh_TW: 警告！訊息遭篩選 - 原始訊息：%s"	"警告！消息被过滤 - 原始消息：%s"
@@ -2896,52 +2896,52 @@ zh_CN: 方块状态的无效值：“%1$s”。
 zh_TW: 方塊狀態的值無效：'%1$s'。"	"方块状态“%1$s”的值无效。"
 "commands.bossbar.add.failure.exists"	"A bossbar already exists with the ID '%1$s'"	"Original Translation
 zh_CN: 一个 ID 为 '%1$s' 的 Boss 条已经存在
-zh_TW: ID [%1$s] 的 bossbar 已存在"	"ID为“%1$s”的Boss条已经存在"
+zh_TW: ID [%1$s] 的 bossbar 已存在"	"ID为“%1$s”的Boss栏已经存在"
 "commands.bossbar.add.failure.invalid"	"Invalid bossbar ID. IDs should be of the form namespace:id or id (defaults to minecraft namespace)."	"Original Translation
 zh_CN: 无效的 Boss 条 ID。ID 应该为 namespace:id 或 id 形式（默认为《我的世界》namespace）。
-zh_TW: 無效的 bossbar ID。ID 應為格式命名空間：id 或 id (預設為 Minecraft 命名空間)。"	"无效的Boss条ID。ID应该为“命名空间:id”或“id”形式（命名空间默认为minecraft）。"
+zh_TW: 無效的 bossbar ID。ID 應為格式命名空間：id 或 id (預設為 Minecraft 命名空間)。"	"无效的Boss栏ID。ID应为namespace:id或id形式（命名空间默认为minecraft）。"
 "commands.bossbar.add.success"	"Created custom bossbar [%1$s]"	"Original Translation
 zh_CN: 已创建自定义 Boss 条 [%1$s]
-zh_TW: 已建立自訂 bossbar [%1$s]"	"已创建自定义Boss条[%1$s]"
+zh_TW: 已建立自訂 bossbar [%1$s]"	"已创建自定义Boss栏[%1$s]"
 "commands.bossbar.description"	"Creates and modifies boss bars"	"Original Translation
 zh_CN: 创建和修改 Boss 条
-zh_TW: 建立並修改頭目血條"	"创建和修改Boss条"
+zh_TW: 建立並修改頭目血條"	"创建和修改Boss栏"
 "commands.bossbar.get.max"	"Custom bossbar [%1$s] has a maximum of %2$d"	"Original Translation
 zh_CN: 自定义 Boss 条 [%1$s] 最多有 %2$d
-zh_TW: 自訂 bossbar [%1$s] 最多為 %2$d"	"自定义Boss条[%1$s]的最大值为%2$d"
+zh_TW: 自訂 bossbar [%1$s] 最多為 %2$d"	"自定义Boss栏[%1$s]的最大值为%2$d"
 "commands.bossbar.get.players"	"Custom bossbar [%1$s] has %2$s players currently online: %3$s"	"Original Translation
 zh_CN: 自定义 Boss 条 [%1$s] 当前有 %2$s 名玩家在线：%3$s
-zh_TW: 自訂 bossbar [%1$s] 目前有 %2$s 名玩家在線上：%3$s"	"自定义Boss条[%1$s]当前在线的%2$s名玩家有：%3$s"
+zh_TW: 自訂 bossbar [%1$s] 目前有 %2$s 名玩家在線上：%3$s"	"自定义Boss栏[%1$s]当前在线的%2$s名玩家有：%3$s"
 "commands.bossbar.get.players.none"	"Custom bossbar [%1$s] has no players currently online"	"Original Translation
 zh_CN: 自定义 Boss 条 [%1$s] 当前没有玩家在线
-zh_TW: 自訂 bossbar [%1$s] 目前沒有玩家在線上"	"自定义Boss条[%1$s]目前没有在线玩家"
+zh_TW: 自訂 bossbar [%1$s] 目前沒有玩家在線上"	"自定义Boss栏[%1$s]目前没有在线玩家"
 "commands.bossbar.get.players.one"	"Custom bossbar [%1$s] has 1 player currently online: %2$s"	"Original Translation
 zh_CN: 自定义 Boss 条 [%1$s] 当前有 1 名玩家在线：%2$s
-zh_TW: 自訂 bossbar [%1$s] 目前有 1 名玩家在線上：%2$s"	"自定义Boss条[%1$s]当前在线的1名玩家有：%2$s"
+zh_TW: 自訂 bossbar [%1$s] 目前有 1 名玩家在線上：%2$s"	"自定义Boss栏[%1$s]当前在线的1名玩家有：%2$s"
 "commands.bossbar.get.value"	"Custom bossbar [%1$s] has a value of %2$d"	"Original Translation
 zh_CN: 自定义 Boss 条 [%1$s] 有一个 %2$d 的值
-zh_TW: 自訂 bossbar [%1$s] 目前的數值為 %2$d"	"自定义Boss条[%1$s]的数值为%2$d"
+zh_TW: 自訂 bossbar [%1$s] 目前的數值為 %2$d"	"自定义Boss栏[%1$s]的数值为%2$d"
 "commands.bossbar.get.visible.false"	"Custom bossbar [%1$s] is currently hidden"	"Original Translation
 zh_CN: 自定义 Boss 条 [%1$s] 当前隐藏
-zh_TW: 自訂 bossbar [%1$s]目前已隱藏"	"自定义Boss条[%1$s]现为隐藏"
+zh_TW: 自訂 bossbar [%1$s]目前已隱藏"	"自定义Boss栏[%1$s]现为隐藏"
 "commands.bossbar.get.visible.true"	"Custom bossbar [%1$s] is currently shown"	"Original Translation
 zh_CN: 自定义 Boss 条 [%1$s] 当前显示
-zh_TW: 自訂 bossbar [%1$s]目前已顯示"	"自定义Boss条[%1$s]现为可见"
+zh_TW: 自訂 bossbar [%1$s]目前已顯示"	"自定义Boss栏[%1$s]现为可见"
 "commands.bossbar.list"	"There are %1$s custom bossbars active: %2$s"	"Original Translation
 zh_CN: 有 %1$s 个自定义 Boss 条处于活跃状态：%2$s
-zh_TW: %1$s 個自訂 bossbar 已啟用：%2$s"	"有%1$s项运行中的自定义Boss条：%2$s"
+zh_TW: %1$s 個自訂 bossbar 已啟用：%2$s"	"有%1$s项运行中的自定义Boss栏：%2$s"
 "commands.bossbar.list.none"	"There are no custom bossbars active"	"Original Translation
 zh_CN: 没有自定义 Boss 条处于活跃状态
-zh_TW: 沒有已啟用的自訂 bossbar"	"无运行中的自定义Boss条"
+zh_TW: 沒有已啟用的自訂 bossbar"	"无运行中的自定义Boss栏"
 "commands.bossbar.list.one"	"There is 1 custom bossbar active: %1$s"	"Original Translation
 zh_CN: 有 1 个自定义 Boss 条处于活跃状态：%1$s
-zh_TW: 1 個自訂 bossbar 已啟用：%1$s"	"有1项运行中的自定义Boss条：%1$s"
+zh_TW: 1 個自訂 bossbar 已啟用：%1$s"	"有1项运行中的自定义Boss栏：%1$s"
 "commands.bossbar.notFound"	"No bossbar exists with the ID '%1$s'"	"Original Translation
 zh_CN: ID 为 '%1$s' 的 Boss 条不存在
-zh_TW: 沒有 ID 為 [%1$s] 的 bossbar 存在"	"不存在ID为“%1$s”的Boss条"
+zh_TW: 沒有 ID 為 [%1$s] 的 bossbar 存在"	"不存在ID为“%1$s”的Boss栏"
 "commands.bossbar.remove"	"Removed custom bossbar [%1$s]"	"Original Translation
 zh_CN: 已移除自定义 Boss 条 [%1$s]
-zh_TW: 已移除自訂 bossbar [%1$s]"	"已移除自定义Boss条[%1$s]"
+zh_TW: 已移除自訂 bossbar [%1$s]"	"已移除自定义Boss栏[%1$s]"
 "commands.camera.description"	"Issues a camera instruction"	"Original Translation
 zh_CN: 发出摄像机指令
 zh_TW: 發出相機指示"	"发出相机视角指令"
@@ -3283,10 +3283,10 @@ zh_CN: 没有 ID 为 %s 的生物状态效果
 zh_TW: 沒有 ID 為 %s 的生物特殊效果"	"没有ID为%s的生物状态效果"
 "commands.effect.success"	"Gave %1$s * %2$d to %3$s for %4$d seconds"	"Original Translation
 zh_CN: 给予 %3$s 时长为 %4$d 秒的 %1$s * %2$d 效果
-zh_TW: 已對 %3$s 加上 %4$d 秒的 %1$s * %2$d"	"已将时长为%4$d秒的%1$s效果应用于%3$s"
+zh_TW: 已對 %3$s 加上 %4$d 秒的 %1$s * %2$d"	"已将%1$s * %2$d效果应用于%3$s，时长为%4$d秒"
 "commands.effect.success.infinite"	"Gave %1$s * %2$d to %3$s for an infinite duration"	"Original Translation
 zh_CN: 给予 %3$s %1$s * %2$d 效果，持续无限时长
-zh_TW: 已將 %1$s*%2$d 給予 %3$s 無限時間"	"已将时长为无限的%1$s效果应用于%3$s"
+zh_TW: 已將 %1$s*%2$d 給予 %3$s 無限時間"	"已将%1$s * %2$d效果应用于%3$s，时长为无限"
 "commands.effect.success.removed"	"Took %1$s from %2$s"	"Original Translation
 zh_CN: 消除了 %2$s 身上的 %1$s
 zh_TW: 將 %1$s 從 %2$s 身上移除了"	"已移除%2$s的%1$s效果"
@@ -3940,7 +3940,7 @@ zh_CN: 无法在合理距离内找到类型为 %1$s 的生物群系
 zh_TW: 在合理的距離內找不到 %1$s 類型的生態域"	"无法在合理距离内找到类型为%1$s的生物群系"
 "commands.locate.biome.success"	"The nearest %1$s is at block %2$s, %3$s, %4$s (%5 blocks away)"	"Original Translation
 zh_CN: 最近的 %1$s 位于方块 %2$s，%3$s，%4$s（%5 个方块外）
-zh_TW: 最近的 %1$s 位於 %2$s、%3$s、%4$s (距離 %5 個方塊)"	"最近的%1$s位于%2$s, %3$s, %4$s（%5$s个方块外）"
+zh_TW: 最近的 %1$s 位於 %2$s、%3$s、%4$s (距離 %5 個方塊)"	"最近的%1$s位于%2$s, %3$s, %4$s（%5个方块外）"
 "commands.locate.description"	"Displays the coordinates for the closest structure or biome of a given type."	"Original Translation
 zh_CN: 显示距离最近的给定类型的建筑或生物群系位置。
 zh_TW: 顯示距離最近的特定類型結構或生態域座標。"	"显示距离最近的给定类型的结构或生物群系位置。"
@@ -3952,7 +3952,7 @@ zh_CN: 在合理距离内找不到“%s”类型的兴趣点
 zh_TW: 無法在合理距離內找到類型為「%s」的興趣點"	"无法在合理距离内找到类型为“%s”的兴趣点"
 "commands.locate.poi.success"	"The nearest %1$s is at %2$s %3$s %4$s (%5 blocks away)"	"Original Translation
 zh_CN: 最近的 %1$s 位于 %2$s %3$s %4$s（%5 个方块外）
-zh_TW: 最近的 %1$s 位於 %2$s %3$s %4$s (距離 %5 個方塊)"	"最近的%1$s位于%2$s, %3$s, %4$s（%5$s个方块外）"
+zh_TW: 最近的 %1$s 位於 %2$s %3$s %4$s (距離 %5 個方塊)"	"最近的%1$s位于%2$s %3$s %4$s（%5个方块外）"
 "commands.locate.structure.fail.noplayer"	"The command can only be used by a valid player"	"Original Translation
 zh_CN: 命令只能由有效玩家使用
 zh_TW: 此指令限由有效玩家使用"	"命令只能由有效玩家使用"
@@ -3961,7 +3961,7 @@ zh_CN: 在合理距离内未发现有效建筑结构
 zh_TW: 在合理距離內未發現有效結構"	"无法在合理距离内找到有效结构"
 "commands.locate.structure.success"	"The nearest %1$s is at block %2$s, (y?), %3$s (%4 blocks away)"	"Original Translation
 zh_CN: 最近的 %1$s 位于方块 %2$s, (y?), %3$s（距离 %4 个方块）
-zh_TW: 最近的 %1$s 是在方塊 %2$s，(y?)，%3$s (距離 %4 個方塊)"	"最近的%1$s位于%2$s, (y?), %3$s（%4$s个方块外）"
+zh_TW: 最近的 %1$s 是在方塊 %2$s，(y?)，%3$s (距離 %4 個方塊)"	"最近的%1$s位于%2$s, (y?), %3$s（%4个方块外）"
 "commands.loot.description"	"Drops the given loot table into the specified inventory or into the world."	"Original Translation
 zh_CN: 将特定的战利品表放入指定的物品栏或世界中。
 zh_TW: 將特定的戰利品表放入指定的物品欄或世界中。"	"将给定的战利品表加入指定的物品栏或世界中。"
@@ -4519,7 +4519,7 @@ zh_CN: 玩家 %1$s 没有分数记录
 zh_TW: 玩家 %1$s 沒有記錄分數"	"玩家%1$s没有分数记录"
 "commands.scoreboard.players.list.player.entry"	"- %2$s: %1$d (%3$s)"	"Original Translation
 zh_CN: - %2$s: %1$s (%3$s)
-zh_TW: - %2$s：%1$d (%3$s)"	"- %2$s:%1$s(%3$s)"
+zh_TW: - %2$s：%1$d (%3$s)"	"- %2$s：%1$d（%3$s）"
 "commands.scoreboard.players.nameNotFound"	"A player name must be given."	"Original Translation
 zh_CN: 必须提供玩家姓名。
 zh_TW: 必須為玩家命名。"	"必须提供玩家名称。"
@@ -4543,7 +4543,7 @@ zh_CN: 最小值 %1$d 不小于最大值 %2$d
 zh_TW: 最少 %1$d 沒有少於最多 %2$d"	"最小值%1$d不小于最大值%2$d"
 "commands.scoreboard.players.remove.multiple.success"	"Removed %1$d from [%2$s] for %3$d entities"	"Original Translation
 zh_CN: 已为 %3$s 项目从 [%2$s] 中移除 %1$d
-zh_TW: 已從 [%2$s] 移除 %3$d 個實體的 %1$d"	"已为%3$s个实体从[%2$s]中移除%1$d"
+zh_TW: 已從 [%2$s] 移除 %3$d 個實體的 %1$d"	"已为%3$d个实体从[%2$s]中移除%1$d"
 "commands.scoreboard.players.remove.success"	"Removed %1$d from [%2$s] for %3$s (now %4$d)"	"Original Translation
 zh_CN: 已为 %3$s 从 [%2$s] 中移除 %1$d（现在为 %4$d）
 zh_TW: 已從 [%2$s] 移除 %3$s 的 %1$d (現為 %4$d)"	"已为%3$s从[%2$s]中移除%1$d（现在为%4$d）"
@@ -4627,7 +4627,7 @@ zh_CN: 队伍 %1$s 没有玩家
 zh_TW: 隊伍 %1$s 沒有玩家"	"队伍%1$s没有玩家"
 "commands.scoreboard.teams.list.player.entry"	"- %2$s: %1$d (%3$s)"	"Original Translation
 zh_CN: - %2$s: %1$s (%3$s)
-zh_TW: - %2$s：%1$d (%3$s)"	"- %2$s:%1$s(%3$s)"
+zh_TW: - %2$s：%1$d (%3$s)"	"- %2$s：%1$d（%3$s）"
 "commands.scoreboard.teams.option.noValue"	"Valid values for option %1$s are: %2$s"	"Original Translation
 zh_CN: 选项 %1$s 的有效数值有：%2$s
 zh_TW: 選項 %1$s 的有效數值為：%2$s"	"选项%1$s的有效数值有：%2$s"
@@ -4936,10 +4936,10 @@ zh_CN: %s
 zh_TW: %s"	"%s"
 "commands.tagsfromitem.success.multiple"	"There are %d tags on the item %s:"	"Original Translation
 zh_CN: 项目 %s 上有 %d 个标记：
-zh_TW: 物品「%s」上有 %d 個標籤："	"物品%s拥有%d个标签："
+zh_TW: 物品「%s」上有 %d 個標籤："	"物品%2$s拥有%1$d个标签："
 "commands.tagsfromitem.success.single"	"There is %d tag on the item %s:"	"Original Translation
 zh_CN: 项目 %s 上有 %d 个标记：
-zh_TW: 物品「%s」含有 %d 標籤："	"物品%s拥有%d个标签："
+zh_TW: 物品「%s」含有 %d 標籤："	"物品%2$s拥有%1$d个标签："
 "commands.tell.description"	"Sends a private message to one or more players."	"Original Translation
 zh_CN: 向一名或多名玩家发送私密消息。
 zh_TW: 傳送私訊給一個或多個玩家。"	"向一名或多名玩家发送私信。"
@@ -5263,7 +5263,7 @@ zh_CN: 无法创建卷。
 zh_TW: 無法建立單元。"	"无法创建功能域。"
 "commands.volumearea.add.success"	"Added volume ""%1$s"" from %2$d to %3$d."	"Original Translation
 zh_CN: 添加了从 %2$d 到 %3$d 的卷 ""%1$s""。
-zh_TW: 新增從 %2$d 到 %3$d 的單元「%1$s」。"	"已添加%1$d与%2$d之间的功能域“%1$s”。"
+zh_TW: 新增從 %2$d 到 %3$d 的單元「%1$s」。"	"已添加%2$d与%3$d之间的功能域“%1$s”。"
 "commands.volumearea.description"	"Add, remove, or list volumes in the current dimension."	"Original Translation
 zh_CN: 添加、移除或列出当前维度的卷。
 zh_TW: 在目前維度中新增、刪除或列出單元。"	"在当前维度中添加、移除或列出功能域。"
@@ -5425,7 +5425,7 @@ zh_CN: 登入中...
 zh_TW: 登入中…"	"登录中…"
 "connect.connecting"	"Connecting to the server..."	"Original Translation
 zh_CN: 正在连接到服务器...
-zh_TW: 正在連線到伺服器…"	"正在连接到服务器…"
+zh_TW: 正在連線到伺服器…"	"正在连接至服务器…"
 "connect.failed"	"Failed to connect to the server"	"Original Translation
 zh_CN: 无法连接至服务器
 zh_TW: 與伺服器連線失敗"	"无法连接至服务器"
@@ -5479,7 +5479,7 @@ zh_CN: 附魔
 zh_TW: 附魔"	"附魔"
 "container.enchant.clue"	"%s . . . ?"	"Original Translation
 zh_CN: %s …？
-zh_TW: %s . . . ？"	"%s …？"
+zh_TW: %s . . . ？"	"%s…？"
 "container.enchant.lapis.many"	"%d Lapis Lazuli"	"Original Translation
 zh_CN: %d 个青金石
 zh_TW: %d個青金石"	"%d个青金石"
@@ -5884,7 +5884,7 @@ zh_CN: 重置按键
 zh_TW: 全部重置"	"重置按键"
 "controls.title"	"Controls"	"Original Translation
 zh_CN: 控制
-zh_TW: 控制"	"控制"
+zh_TW: 控制"	"按键控制"
 "copyCoordinates.copy_facing_message"	"Copied facing position to clipboard: ""%s"""	"Original Translation
 zh_CN: 已将朝向位置复制到剪贴板：""%s""
 zh_TW: 將面向位置複製到剪貼簿：「%s」"	"已将面向位置复制到剪贴板：“%s”"
@@ -6367,10 +6367,10 @@ zh_CN: 移除层面
 zh_TW: 刪除地層"	"移除层面"
 "createWorld.customize.flat.tile"	"Layer Material"	"Original Translation
 zh_CN: 此层的材料
-zh_TW: 地層材質"	"此层的材料"
+zh_TW: 地層材質"	"各层的材料"
 "createWorld.customize.flat.title"	"Superflat Customization"	"Original Translation
 zh_CN: 平地个性化
-zh_TW: 自訂平地"	"超平坦自定义"
+zh_TW: 自訂平地"	"自定义超平坦世界"
 "createWorld.customize.presets"	"Presets"	"Original Translation
 zh_CN: 预设
 zh_TW: 預設配置"	"预设"
@@ -6636,7 +6636,7 @@ zh_CN: 火焰蔓延
 zh_TW: 火焰蔓延"	"火焰蔓延"
 "createWorldScreen.flatWorld"	"Flat world"	"Original Translation
 zh_CN: 平坦的世界
-zh_TW: 平地世界"	"超平坦世界"
+zh_TW: 平地世界"	"平坦世界"
 "createWorldScreen.flatWorld.description"	"A flat world to build up or mine down into"	"Original Translation
 zh_CN: 一个可向上建造或向下挖掘的平坦世界
 zh_TW: 能向上建造或向下挖掘的平地世界"	"完全平坦的世界，可以向上建造或向下挖掘"
@@ -7653,7 +7653,7 @@ zh_CN: 末地
 zh_TW: 終界"	"末地"
 "disabledSkin.body.dressingRoom"	"This server has %s disabled. Are you sure you want to keep this skin equipped?"	"Original Translation
 zh_CN: 此服务器已禁用 %s。你确定要继续使用该皮肤吗？
-zh_TW: 此伺服器已停用 %s。你確定要繼續使用這個外觀嗎？"	"此服务器已禁用%s。你确定仍要使用此皮肤吗？"
+zh_TW: 此伺服器已停用 %s。你確定要繼續使用這個外觀嗎？"	"此服务器已禁用%s。你确定要继续装备此皮肤吗？"
 "disabledSkin.body.onJoin"	"This server has %s disabled. You can switch to a different skin in the dressing room."	"Original Translation
 zh_CN: 此服务器已禁用%s。您可以在更衣室更换其他皮肤。
 zh_TW: 此伺服器已停用%s。您可以在更衣室中切換成不同的外觀。"	"此服务器已禁用%s。你可以在更衣室中切换到其他皮肤。"
@@ -9342,7 +9342,7 @@ zh_CN: 方向性光源可用于配置 Minecraft 中天体的属性。方向性�
 zh_TW: 「定向光源」是您設定 Minecraft 中天體屬性的地方。定向光源分為兩部分：軌道和閃光。"	"方向光设置可用于配置Minecraft中天体的属性。方向光分为2个部分：轨道光和闪光。"
 "editor.agfx.lighting.emissive.tooltip"	"Emissive allows for control over the desaturation of emissive light sources."	"Original Translation
 zh_CN: “自发光”可控制自发光光源的去饱和度程度。
-zh_TW: 「自發光」可控制自發光源的去飽和程度。"	"自发光设置允许控制自发光光源的去饱和度。"
+zh_TW: 「自發光」可控制自發光源的去飽和程度。"	"“自发光”可控制自发光光源的去饱和度。"
 "editor.agfx.lighting.sky.tooltip"	"Sky allows for control of properties of the sky's contribution as a light source."	"Original Translation
 zh_CN: 天空光允许控制天空作为光源的贡献属性。
 zh_TW: 天空效果讓您能夠控制天空作為光源時的屬性貢獻。"	"天空光设置允许控制天空作为光源的属性。"
@@ -9840,7 +9840,7 @@ zh_CN: 编辑标签……
 zh_TW: 編輯標籤……"	"编辑标签…"
 "editor.annotations.management.list.action.export"	"Export As..."	"Original Translation
 zh_CN: 导出为……
-zh_TW: 匯出為……"	"导出为..."
+zh_TW: 匯出為……"	"导出为…"
 "editor.annotations.management.list.action.hide"	"Hide"	"Original Translation
 zh_CN: 隐藏
 zh_TW: 隱藏"	"躲藏"
@@ -11355,7 +11355,7 @@ zh_CN: 布局管理
 zh_TW: 佈局管理"	"布局管理"
 "editor.prefabLayoutEditor.actionBar.tooltip"	"Opens the Layouts Management Panel to create new Layouts, and view and edit existing Layouts."	"Original Translation
 zh_CN: 打开布局管理面板，可创建新布局，查看和编辑现有布局。
-zh_TW: 開啟佈局管理面板，以建立新佈局，並檢視與編輯現有佈局。"	"打开布局管理面板，以创建新布局，并查看和编辑现有布局。"
+zh_TW: 開啟佈局管理面板，以建立新佈局，並檢視與編輯現有佈局。"	"打开布局管理面板以创建新布局，以及查看和编辑现有布局。"
 "editor.prefabLayoutEditor.keyBinding.deleteStructure.title"	"Delete Structure"	"Original Translation
 zh_CN: 删除结构
 zh_TW: 刪除結構"	"删除结构"
@@ -13497,7 +13497,7 @@ zh_CN: 预期含水方块
 zh_TW: 預期含水方塊"	"应为含水方块"
 "gameTest.assert.hasArmor"	"Entity has armor %s in slot %s with data %s"	"Original Translation
 zh_CN: 实体在栏位 %s 中有盔甲 %s，数据 %s
-zh_TW: 實體在欄位 %s 中具有護甲 %s 與資料 %s"	"实体在槽位%2s中含有盔甲%1s，数据为%3s"
+zh_TW: 實體在欄位 %s 中具有護甲 %s 與資料 %s"	"实体在槽位%2$s中含有盔甲%1$s，数据为%3$s"
 "gameTest.assert.hasComponent"	"Entity has component '%s'"	"Original Translation
 zh_CN: 实体有组件“%s”
 zh_TW: 實體擁有元件「%s」"	"实体含有组件“%s”"
@@ -13509,7 +13509,7 @@ zh_CN: 无效液体类型
 zh_TW: 無效流體類型"	"无效的流体类型"
 "gameTest.assert.missingArmor"	"Entity missing armor %s in slot %s with data %s"	"Original Translation
 zh_CN: 实体在栏位 %s 中缺少盔甲 %s，数据 %s
-zh_TW: 實體在欄位 %s 中缺少護甲 %s 與資料 %s"	"实体在槽位%2s中缺少盔甲%1s，数据为%3s"
+zh_TW: 實體在欄位 %s 中缺少護甲 %s 與資料 %s"	"实体在槽位%2$s中缺少盔甲%1$s，数据为%3$s"
 "gameTest.assert.missingButton"	"Expected a button"	"Original Translation
 zh_CN: 预期一个按钮
 zh_TW: 預期一個按鈕"	"应为一个按钮"
@@ -13854,7 +13854,7 @@ zh_CN: 默认
 zh_TW: 預設"	"默认"
 "generator.flat"	"Flat"	"Original Translation
 zh_CN: 平坦
-zh_TW: 平地"	"超平坦"
+zh_TW: 平地"	"平坦"
 "generator.infinite"	"Infinite"	"Original Translation
 zh_CN: 无限
 zh_TW: 無限"	"无限"
@@ -14316,7 +14316,7 @@ zh_CN: 依照这个世界的设置，你将无法在游玩时获得成就。现�
 zh_TW: 這個世界的設定方式，導致您無法在此獲得成就。現在修改世界設定也無法改變這一點。您需要前往另一個世界才能獲得成就。"	"部分世界设置导致你无法在此世界中获得成就，该操作不可逆，意味着你只能前往其他世界获得成就。"
 "hbui.AchievementDisabledModal.flatWorld"	"The world is created as a flat world"	"Original Translation
 zh_CN: 世界是以平坦世界的设置创建
-zh_TW: 世界是作為平地世界建立的"	"此世界为超平坦世界"
+zh_TW: 世界是作為平地世界建立的"	"此世界为平坦世界"
 "hbui.AchievementDisabledModal.goBackButton"	"Go back"	"Original Translation
 zh_CN: 返回
 zh_TW: 返回"	"返回"
@@ -14388,7 +14388,7 @@ zh_CN: 测试版功能已启用
 zh_TW: 已啟用 Beta 功能"	"启用了Beta版功能"
 "hbui.AchievementPermanentlyDisabledModal.flat"	"The world is created as a flatworld"	"Original Translation
 zh_CN: 这个世界是以平坦世界的设置创建
-zh_TW: 世界以平坦世界生成"	"此世界为超平坦世界"
+zh_TW: 世界以平坦世界生成"	"此世界为平坦世界"
 "hbui.AchievementPermanentlyDisabledModal.pack"	"A behavior pack is activated"	"Original Translation
 zh_CN: 行为包已激活
 zh_TW: 已啟用行為套件"	"启用了行为包"
@@ -16521,7 +16521,7 @@ zh_CN: 关闭实验性游戏内容
 zh_TW: 關閉實驗性內容"	"关闭实验性玩法"
 "hbui.CreateNewWorld.achievementsDisabledMessages.flatWorld"	"Turn off flat world"	"Original Translation
 zh_CN: 关闭平坦世界
-zh_TW: 關閉「平地世界」"	"关闭超平坦世界"
+zh_TW: 關閉「平地世界」"	"关闭平坦世界"
 "hbui.CreateNewWorld.achievementsDisabledMessages.operator"	"Set player permissions to visitor or member"	"Original Translation
 zh_CN: 将用户权限设置为访客或成员
 zh_TW: 將玩家授權設定為「訪客」或「成員」"	"将玩家权限设置为访客或成员"
@@ -16545,7 +16545,7 @@ zh_CN: 已复制到剪贴板
 zh_TW: 已複製到剪貼簿"	"已复制到剪贴板"
 "hbui.CreateNewWorld.advanced.expandHintNarration"	"More options for flat world expanded below"	"Original Translation
 zh_CN: 下面扩展了关于平坦世界的更多选项
-zh_TW: 更多平地世界的選項已展開如下"	"下方已展开超平坦世界的更多选项"
+zh_TW: 更多平地世界的選項已展開如下"	"下方已展开平坦世界的更多选项"
 "hbui.CreateNewWorld.advanced.exportSettingsDescription"	"Some functionality may be overridden during editing session, but are fully respected when exported"	"Original Translation
 zh_CN: 某些功能可能会在编辑会话期间被覆盖，但在导出时会完全遵循原样
 zh_TW: 在編輯階段，某些功能可能會被覆寫，但在匯出時會完全正常運作"	"某些功能可能会在编辑会话期间被覆盖，但在导出时会保持原样"
@@ -16563,7 +16563,7 @@ zh_CN: 一个延伸到远处的完全平坦的世界
 zh_TW: 一個完全平坦的世界，無遠弗屆"	"一个无限延伸的完全平坦世界"
 "hbui.CreateNewWorld.advanced.flatWorldGeneratorLabel"	"Flat world"	"Original Translation
 zh_CN: 平坦的世界
-zh_TW: 平地世界"	"超平坦世界"
+zh_TW: 平地世界"	"平坦世界"
 "hbui.CreateNewWorld.advanced.friendlyFireDescription"	"Players can damage each other"	"Original Translation
 zh_CN: 玩家可以互相伤害
 zh_TW: 玩家可能會互相傷害"	"玩家可以互相伤害"
@@ -16713,7 +16713,7 @@ zh_CN: 一个可向上建造或向下挖掘的平坦世界
 zh_TW: 能向上建造或向下挖掘的平地世界"	"完全平坦的世界，可以向上建造或向下挖掘"
 "hbui.CreateNewWorld.advanced.useFlatWorldTitle"	"Flat world"	"Original Translation
 zh_CN: 平坦的世界
-zh_TW: 平地世界"	"超平坦世界"
+zh_TW: 平地世界"	"平坦世界"
 "hbui.CreateNewWorld.advanced.vanillaWorldGeneratorDescription"	"Standard Minecraft world creation based on a world seed"	"Original Translation
 zh_CN: 基于世界种子的标准 Minecraft 世界创建
 zh_TW: 根據世界種子創造的標準 Minecraft 世界"	"基于世界种子创建的标准Minecraft世界"
@@ -20565,7 +20565,7 @@ zh_CN: 正在登录
 zh_TW: 登入中"	"正在登录"
 "hbui.FlatWorld.description"	"The layers of blocks that make up your flat world"	"Original Translation
 zh_CN: 构成你的平坦世界的方块层
-zh_TW: 組成你這個平地世界的各個方塊層"	"构建超平坦世界的方块层"
+zh_TW: 組成你這個平地世界的各個方塊層"	"构建平坦世界的方块层"
 "hbui.FlatWorld.designPreviewInputLegend"	"Select"	"Original Translation
 zh_CN: 选择
 zh_TW: 選取"	"选择"
@@ -20589,10 +20589,10 @@ zh_CN: 下面的层材料
 zh_TW: 下方層材質"	"以下是各层的材料"
 "hbui.FlatWorld.narration.dropdownHintEditWorldOff"	"Flat world can’t be switched on"	"Original Translation
 zh_CN: 平坦世界无法开启
-zh_TW: 無法啟用平地世界"	"超平坦世界无法开启"
+zh_TW: 無法啟用平地世界"	"平坦世界无法开启"
 "hbui.FlatWorld.narration.dropdownHintEditWorldOn"	"Flat world can’t be switched off. Layer material below"	"Original Translation
 zh_CN: 平坦世界无法关闭。下面的层材料
-zh_TW: 無法關閉平地世界。下方層材質"	"超平坦世界无法关闭。以下是各层的材料"
+zh_TW: 無法關閉平地世界。下方層材質"	"平坦世界无法关闭。以下是各层的材料"
 "hbui.FlatWorld.narration.height"	"Height"	"Original Translation
 zh_CN: 高度
 zh_TW: 高度"	"高度"
@@ -20604,16 +20604,16 @@ zh_CN: 材料
 zh_TW: 材質"	"材料"
 "hbui.FlatWorld.narration.switchHintOff"	"Flat World Presets dropdown hidden until flat world is enabled"	"Original Translation
 zh_CN: 在启用平坦世界之前，平坦世界预设下拉菜单将隐藏
-zh_TW: 平地世界預設下拉選單在啟用平地世界之前會隱藏"	"超平坦世界开启前，超平坦世界预设下拉菜单将隐藏"
+zh_TW: 平地世界預設下拉選單在啟用平地世界之前會隱藏"	"平坦世界开启前，平坦世界预设下拉菜单将隐藏"
 "hbui.FlatWorld.narration.switchHintOffEditWorld"	"Flat world can’t be switched on"	"Original Translation
 zh_CN: 平坦世界无法开启
-zh_TW: 無法啟用平地世界"	"超平坦世界无法开启"
+zh_TW: 無法啟用平地世界"	"平坦世界无法开启"
 "hbui.FlatWorld.narration.switchHintOn"	"Flat World Presets dropdown is shown"	"Original Translation
 zh_CN: 平坦世界预设下拉菜单已显示
-zh_TW: 已顯示平地世界預設下拉選單"	"已显示超平坦世界预设下拉菜单"
+zh_TW: 已顯示平地世界預設下拉選單"	"已显示平坦世界预设下拉菜单"
 "hbui.FlatWorld.narration.switchHintOnEditWorld"	"Flat world can’t be switched off"	"Original Translation
 zh_CN: 平坦世界无法关闭
-zh_TW: 無法關閉平地世界"	"超平坦世界无法关闭"
+zh_TW: 無法關閉平地世界"	"平坦世界无法关闭"
 "hbui.FlatWorld.preset.bottomlessPit"	"Bottomless Pit"	"Original Translation
 zh_CN: 无底洞
 zh_TW: 無底坑"	"无底深渊"
@@ -20646,7 +20646,7 @@ zh_CN: 水世界
 zh_TW: 水世界"	"水世界"
 "hbui.FlatWorld.title"	"Flat world preset"	"Original Translation
 zh_CN: 平坦世界预设
-zh_TW: 平地世界預設"	"超平坦世界预设"
+zh_TW: 平地世界預設"	"平坦世界预设"
 "hbui.FriendList.favoriteFriendsNumberMultiple"	"%1$s friends favorite"	"Original Translation
 zh_CN: %1$s 位最喜爱的好友
 zh_TW: %1$s 位好友最愛"	"%1$s位特别关注的好友"
@@ -21132,7 +21132,7 @@ zh_CN: 详情
 zh_TW: 詳細資料"	"详细信息"
 "hbui.InboxMessageDetailsRoute.from"	"From"	"Original Translation
 zh_CN: 发件人
-zh_TW: 來自"	"来自"
+zh_TW: 來自"	"发件人"
 "hbui.InboxMessageDetailsRoute.fromSender"	"From %1$s"	"Original Translation
 zh_CN: 发件人：%1$s
 zh_TW: 來自 %1$s"	"来自%1$s"
@@ -21189,7 +21189,7 @@ zh_CN: Realms
 zh_TW: Realms"	"Realms"
 "hbui.InboxMessageDetailsRoute.realmsInvitationRejectedMessage"	"You rejected the invite from %1$s to a Realm named %2$s."	"Original Translation
 zh_CN: 你拒绝了 %1$s 请你加入 %2$s Realm 的邀请。
-zh_TW: 您拒絕了 %1$s 提出的 Realm「%2$s」加入邀請。"	"你已拒绝%1$s的Realm邀请。"
+zh_TW: 您拒絕了 %1$s 提出的 Realm「%2$s」加入邀請。"	"你已拒绝来自%1$s的Realm“%2$s”邀请。"
 "hbui.InboxMessageDetailsRoute.reject"	"Reject"	"Original Translation
 zh_CN: 拒绝
 zh_TW: 拒絕"	"拒绝"
@@ -21798,7 +21798,7 @@ zh_CN: 免费
 zh_TW: 免費"	"免费"
 "hbui.MainMenu.Discovery.Marketplace.price.narration"	"Price: %1$s Minecoins"	"Original Translation
 zh_CN: 价格：%1$s Minecoins
-zh_TW: 價格：%1$s Minecoin"	"价格：%2$s枚Minecoin"
+zh_TW: 價格：%1$s Minecoin"	"价格：%1$s枚Minecoin"
 "hbui.MainMenu.Discovery.Marketplace.price.narrationStrikeThrough"	"Price: %1$s Minecoins . Free with your Marketplace Pass"	"Original Translation
 zh_CN: 价格：%1$s Minecoins。拥有 Marketplace Pass 可免费获取
 zh_TW: 價格：%1$s Minecoin。擁有 Marketplace Pass 即可免費獲得"	"价格：%1$s枚Minecoin。使用Marketplace Pass可免费获取"
@@ -22164,16 +22164,16 @@ zh_CN: 数字商品使用规则
 zh_TW: 數位商品使用規則"	"数字商品使用规则"
 "hbui.Marketplace.Price.narrationMinecoins"	"Price: %1$s Minecoins"	"Original Translation
 zh_CN: 价格：%1$s Minecoins
-zh_TW: 價格：%1$s Minecoin"	"价格：%2$s枚Minecoin"
+zh_TW: 價格：%1$s Minecoin"	"价格：%1$s枚Minecoin"
 "hbui.Marketplace.Price.narrationSaleMinecoins"	"Original price: %1$s Minecoins. Sale price: %2$s Minecoins"	"Original Translation
 zh_CN: 原价：%1$s Minecoins。现价：%2$s Minecoins
 zh_TW: 原價：%1$s Minecoin。特價：%2$s Minecoin"	"原价：%1$s枚Minecoin。特惠价：%2$s枚Minecoin"
 "hbui.Marketplace.Price.narrationSaleTokens"	"Original price: %1$s Tokens. Sale price: %2$s Tokens"	"Original Translation
 zh_CN: 原价：%1$s 令牌。现价：%2$s 令牌
-zh_TW: 原價：%1$s 代幣。特價：%2$s 代幣"	"原价：%2$s枚Token。特惠价：%2$s枚Token"
+zh_TW: 原價：%1$s 代幣。特價：%2$s 代幣"	"原价：%1$s枚Token。特惠价：%2$s枚Token"
 "hbui.Marketplace.Price.narrationTokens"	"Price: %1$s Tokens"	"Original Translation
 zh_CN: 价格：%1$s 令牌
-zh_TW: 價格：%1$s 代幣"	"价格：%2$s枚代币"
+zh_TW: 價格：%1$s 代幣"	"价格：%1$s枚代币"
 "hbui.Marketplace.Price.owned"	"Owned"	"Original Translation
 zh_CN: 已拥有
 zh_TW: 已擁有"	"已拥有"
@@ -22299,7 +22299,7 @@ zh_CN: 附加内容、世界、皮肤及更多
 zh_TW: 附加內容、世界、外觀等更多內容"	"附加包、世界、皮肤，还有更多"
 "hbui.MarketplacePassPDPSubscriptionComparison.marketplacePass.feature2"	"33%% off Marketplace Pass content"	"Original Translation
 zh_CN: Marketplace Pass 内容享33%折扣
-zh_TW: Marketplace Pass 內容可享 33%% 折扣"	"33%折扣Marketplace Pass内容"
+zh_TW: Marketplace Pass 內容可享 33%% 折扣"	"Marketplace Pass内容享33%%折扣"
 "hbui.MarketplacePassPDPSubscriptionComparison.marketplacePass.feature3"	"Exclusive Character Creator sets"	"Original Translation
 zh_CN: 专属角色创建器套装
 zh_TW: 專屬自訂角色套組"	"专属角色创建器集"
@@ -23346,7 +23346,7 @@ zh_CN: 购买 Minecraft
 zh_TW: 購買 Minecraft"	"购买Minecraft"
 "hbui.PlayRealmsTrialModeModal.message"	"Run your own Minecraft server! You set the rules: who can join and how to play. Realm members play for free, even when you’re offline. Easy to set up, manage, and access from any device."	"Original Translation
 zh_CN: 管理自己的 Minecraft 服务器！哪些玩家可以加入、游戏要怎么玩，都由您来定。即使您不在线，Realm 成员也可以免费游玩。轻松设置、管理，并且可在任何设备上游玩。
-zh_TW: 執行你專屬的 Minecraft 伺服器！你能設定規則：誰能加入以及遊玩規則。即使你處於離線狀態，Realm 成員也可以免費遊玩。在任何裝置都能簡單的進行設定，管理和存取。"	"运行属于自己的《Minecraft》服务器！谁能玩、怎么玩，你说了算。Realm成员无需付费就可畅玩，即便在你离线时照样能玩。Realm设置起来简单快捷，管理起来轻而易举，且各类设备都能加入畅玩。"
+zh_TW: 執行你專屬的 Minecraft 伺服器！你能設定規則：誰能加入以及遊玩規則。即使你處於離線狀態，Realm 成員也可以免費遊玩。在任何裝置都能簡單的進行設定，管理和存取。"	"运行属于自己的Minecraft服务器！谁能玩、怎么玩，你说了算。Realm成员无需付费就可畅玩，即便在你离线时照样能玩。Realm设置起来简单快捷，管理起来轻而易举，且各类设备都能加入畅玩。"
 "hbui.PlayRealmsTrialModeModal.select"	"Select"	"Original Translation
 zh_CN: 选择
 zh_TW: 選取"	"选择"
@@ -25059,7 +25059,7 @@ zh_CN: 你已添加此玩家
 zh_TW: 你新增了此玩家"	"你已添加此玩家"
 "hbui.PlayerListItem.narration.additionalActionsHint"	"Navigate right for additional actions"	"Original Translation
 zh_CN: 向右导航以查看更多操作
-zh_TW: 向右移動以使用其他操作"	"向右浏览执行其他操作"
+zh_TW: 向右移動以使用其他操作"	"向右导航以查看更多操作"
 "hbui.PlayerListItem.narration.buttonEnumeration"	"%1$s of %2$s"	"Original Translation
 zh_CN: 第 %1$s 个，共 %2$s 个
 zh_TW: %1$s/%2$s"	"第%1$s个，共%2$s个"
@@ -26742,7 +26742,7 @@ zh_CN: 自动，
 zh_TW: 自動，"	"自动，"
 "hbui.Realms.RealmsHub.Settings.Server.simDistance.description"	"The game loads and applies changes within a range of %1$sx%1$s blocks from the player."	"Original Translation
 zh_CN: 游戏加载并在玩家 %1$sx%1$s 方块范围内应用更改。
-zh_TW: 遊戲會在玩家周圍 %1$sx%1$s 方塊範圍內載入並套用變更。"	"游戏在玩家所处的%1$s×%1$s方块范围内加载并应用更改。"
+zh_TW: 遊戲會在玩家周圍 %1$sx%1$s 方塊範圍內載入並套用變更。"	"游戏会在玩家周围%1$s×%1$s个方块的范围内加载并应用更改。"
 "hbui.Realms.RealmsHub.Settings.Server.simDistance.title"	"Simulation distance"	"Original Translation
 zh_CN: 模拟距离
 zh_TW: 模擬距離"	"模拟距离"
@@ -26817,7 +26817,7 @@ zh_CN: Realms 订阅服务
 zh_TW: Realms 訂閱"	"Realm订阅"
 "hbui.Realms.RealmsHub.Settings.Subscriptions.PlatformWarning"	"You started your subscription in the %1$s. You can only manage your subscription there."	"Original Translation
 zh_CN: 你在 %1$s 上开通的订阅，只能在该平台管理你的订阅。
-zh_TW: 你是在 %1$s 訂閱的，只能在該處管理訂閱。"	"你于%1$s开始订阅，只能按此时间管理订阅。"
+zh_TW: 你是在 %1$s 訂閱的，只能在該處管理訂閱。"	"你是在%1$s上开通订阅的。你只能在那里管理订阅。"
 "hbui.Realms.RealmsHub.Settings.Subscriptions.PlayerCount"	"Player count"	"Original Translation
 zh_CN: 玩家人数
 zh_TW: 玩家人數"	"玩家数"
@@ -27093,7 +27093,7 @@ zh_CN: 建议只将管理员身份分配给你信任的 Realm 成员，这样他
 zh_TW: 建議只將管理員角色指派給你信任的 Realm 成員，讓他們協助你為其他成員打造有趣的遊戲體驗。"	"建议只将系统管理员角色分配给Realm中受信任的成员，以便他们帮助你为其他成员创造有趣的体验。"
 "hbui.Realms.RealmsHub.guides.admins.textTwo"	"Admins cannot manage your subscription or access your Marketplace Pass catalog. Admins can invite/remove members and change the world or its settings."	"Original Translation
 zh_CN: 管理员不能管理你的订阅或访问你的 Marketplace Pass 目录。管理员可以邀请 / 移除成员，并更改世界或其设置。
-zh_TW: 管理員無法管理你的訂閱或存取 Marketplace Pass 目錄。管理員可以邀請或移除成員，並變更世界或其設定。"	"系统管理员无法管理你的订阅或访问你的Marketplace Pass目录。系统管理员可以邀请/移除成员，并更改世界或其设置。"
+zh_TW: 管理員無法管理你的訂閱或存取 Marketplace Pass 目錄。管理員可以邀請或移除成員，並變更世界或其設定。"	"管理员无法管理你的订阅或访问你的Marketplace Pass目录。管理员可以邀请/移除成员，并更改世界或其设置。"
 "hbui.Realms.RealmsHub.guides.changingWorld"	"Changing your World"	"Original Translation
 zh_CN: 更换你的世界
 zh_TW: 更換你的世界"	"更改你的世界"
@@ -28428,7 +28428,7 @@ zh_CN: 创建一个 Realms Plus 服务器
 zh_TW: 建立 Realms Plus 伺服器"	"创建Realms Plus服务器"
 "hbui.RealmsPurchaseSubscriptionRoute.header.renew"	"Renewing Realms Subscription"	"Original Translation
 zh_CN: 正在续订 Realms 订阅
-zh_TW: 正在續訂 Realms"	"正在续期Realm订阅"
+zh_TW: 正在續訂 Realms"	"正在续订Realms订阅"
 "hbui.RealmsPurchaseSubscriptionRoute.header.trial"	"Realms Plus Free Trial"	"Original Translation
 zh_CN: Realms Plus 免费试玩
 zh_TW: 免費試玩 Realms Plus"	"Realms Plus免费试用"
@@ -31245,10 +31245,10 @@ zh_CN: 让我们添加一些好友吧！
 zh_TW: 來新增幾個朋友吧！"	"添加一些好友吧！"
 "hbui.SocialDrawerTutorial.partyTab"	"Go here to check out parties. A party lets you group up with your friends!"	"Original Translation
 zh_CN: 前往此处查看队伍。组队可让你和好友集结！
-zh_TW: 點此查看派對，和好友一起組隊！"	"前往此处查看队伍。你可以通过队伍与好友组队！"
+zh_TW: 點此查看派對，和好友一起組隊！"	"前往此处查看派对。通过派对，你可以与好友组队！"
 "hbui.SocialDrawerTutorial.playerOptions"	"Find more player options here"	"Original Translation
 zh_CN: 在此查看更多玩家选项
-zh_TW: 點此查看更多玩家選項"	"在此寻找更多玩家选项"
+zh_TW: 點此查看更多玩家選項"	"在此查看更多玩家选项"
 "hbui.SocialWorldTab.PlayerOptionsMenu.addToFavorites"	"Add to favorites"	"Original Translation
 zh_CN: 添加到收藏夹
 zh_TW: 新增到我的最愛"	"添加到特别关注"
@@ -34098,13 +34098,13 @@ zh_CN: §e奖励箱子§f：如果启用该设置，则在初始生成位置附�
 zh_TW: §e獎勵箱§f：啟用此設定時，你的起始位置附近會出現裝著一些初期戰利品的箱子。"	"§e奖励箱§f：如果开启此设置，在你的初始出生点附近会有一个装着入门级战利品的箱子。"
 "howtoplay.gameSettings.text.7"	"§eWorld Type§f: This setting controls the way the world is created. Select Infinite or Flat from the drop down menu to change the world type."	"Original Translation
 zh_CN: §e世界类型§f：该设置控制世界的创建方式。通过从下拉菜单中选择无限或平坦来更改世界类型。
-zh_TW: §e世界類型§f：此設定控制了世界的創造方式。你可以在下拉式選單中選擇 [無限]、[平地] 來變更世界類型。"	"§e世界类型§f：此设置控制世界的创建方式。从下拉菜单中选择无限或超平坦来更改世界类型。"
+zh_TW: §e世界類型§f：此設定控制了世界的創造方式。你可以在下拉式選單中選擇 [無限]、[平地] 來變更世界類型。"	"§e世界类型§f：此设置控制世界的创建方式。从下拉菜单中选择无限或平坦来更改世界类型。"
 "howtoplay.gameSettings.text.7.1"	"§eInfinite worlds§f go on and on forever."	"Original Translation
 zh_CN: §e无限世界§f永无止尽。
 zh_TW: §e無限世界§f 永遠止境。"	"§e无限世界§f永无止尽。"
 "howtoplay.gameSettings.text.7.2"	"§eFlat worlds§f do not have any hills or trees, just an infinite flat area to fill with your creations."	"Original Translation
 zh_CN: §e平坦世界§f中没有任何山丘或树木，仅仅是可供你在其中进行创建的无限平坦区域。
-zh_TW: §e平地§f 世界沒有任何山丘或樹木，而是一片完全平坦的區域，讓你能自由放置你的作品。"	"§e超平坦世界§f中没有任何山丘或树木，仅有可供你在其中进行建造的无限平坦区域。"
+zh_TW: §e平地§f 世界沒有任何山丘或樹木，而是一片完全平坦的區域，讓你能自由放置你的作品。"	"§e平坦世界§f中没有任何山丘或树木，仅有可供你在其中进行建造的无限平坦区域。"
 "howtoplay.gameSettings.text.8"	"§eSeed§f: This is a unique number for the world. By entering a seed when you make a new world, you can control how it is created. You can also use a word or phrase for the seed and the game will convert it to a number for you."	"Original Translation
 zh_CN: §e种子§f：这是世界的唯一数字。通过在创造新世界时输入种子，可以控制世界的创建方式。此外，也可以使用字或词组作为种子，游戏会将其转换为数字。
 zh_TW: §e種子§f：這是世界的獨特代碼。在創造新世界時輸入種子碼，就能控制世界的創造方式。你也可以輸入一個單字或單詞，遊戲會自動為你轉換為代碼。"	"§e种子§f：这是世界的唯一代码。通过在创造新的世界时输入种子，你可以控制它的创建方式。你也可以使用字或词组作为种子，游戏会为你将其转换为数字。"
@@ -39972,7 +39972,7 @@ zh_CN: 盔甲
 zh_TW: 護甲"	"盔甲"
 "item.smithing_template.armor_trim.ingredients"	"Ingots & Crystals"	"Original Translation
 zh_CN: 锭和水晶
-zh_TW: 鋼錠和水晶"	"铸锭或晶体"
+zh_TW: 鋼錠和水晶"	"锭或晶体"
 "item.smithing_template.ingredients"	"Ingredients:"	"Original Translation
 zh_CN: 原料：
 zh_TW: 原料："	"所需原材料："
@@ -42738,7 +42738,7 @@ zh_CN: 随心定制键盘和鼠标按键，打造个性化游戏操控体验
 zh_TW: 重新配置所有鍵盤與滑鼠按鍵的對應方式，玩出您的風格"	"按你喜欢的方式来自定义键盘和鼠标按键"
 "menu.keyboardAndMouse.tab.mappings.macro.description"	"Assign keyboard shortcuts to actions for technical scenarios. Shortcuts are used by pressing ALT and the bound key"	"Original Translation
 zh_CN: 为技术性场景中的操作分配键盘快捷键。按下 Alt 键和绑定的按键即可使用快捷键。
-zh_TW: 為技術情境行動指派鍵盤快捷鍵。按下 ALT 和該按鍵即可使用快捷鍵"	"为技术场景中的操作分配键盘快捷键。按下Alt键和绑定键即可使用快捷键"
+zh_TW: 為技術情境行動指派鍵盤快捷鍵。按下 ALT 和該按鍵即可使用快捷鍵"	"为技术场景中的操作分配键盘快捷键。按下ALT和绑定的按键即可使用快捷键"
 "menu.keyboardAndMouse.tab.mappings.macro.placeholder"	"Command to run"	"Original Translation
 zh_CN: 运行命令
 zh_TW: 要執行的指令"	"要执行的命令"
@@ -43365,7 +43365,7 @@ zh_CN: 起床
 zh_TW: 起床"	"起床"
 "multiplayer.texturePrompt.line1"	"This server recommends the use of a custom resource pack."	"Original Translation
 zh_CN: 这个服务器推荐使用自定义的资源包。
-zh_TW: 此伺服器建議使用自訂資源包。"	"此服务器推荐使用自定义资源包。"
+zh_TW: 此伺服器建議使用自訂資源包。"	"这个服务器推荐使用自定义的资源包。"
 "multiplayer.texturePrompt.line2"	"Would you like to download and install it automagically?"	"Original Translation
 zh_CN: 你想要自动下载和安装它吗？
 zh_TW: 您想要下載並且自動安裝嗎？"	"你想要自动下载和安装它吗？"
@@ -43476,7 +43476,7 @@ zh_CN: 由于您 Microsoft 账号的设置问题，您无法进行在线多人�
 zh_TW: 由於 Microsoft 帳戶的設定方式，因此你無法進行線上多人遊戲。"	"由于你的Microsoft账户的设置问题，你无法进行在线多人游戏。"
 "networkWorld.multiplayerPrivilegesUnknown"	"An unknown error occurred which is preventing online play. Please try again later."	"Original Translation
 zh_CN: 发生了未知错误，导致无法在线游玩。请稍后重试。
-zh_TW: 發生未知錯誤，無法線上遊玩。請稍後再試。"	"出现了未知错误，其导致无法在线游戏。请稍后重试。"
+zh_TW: 發生未知錯誤，無法線上遊玩。請稍後再試。"	"发生了未知错误，导致无法在线游玩。请稍后再试。"
 "networkWorld.news"	"News:"	"Original Translation
 zh_CN: 新闻：
 zh_TW: 新聞："	"新闻："
@@ -43881,7 +43881,7 @@ zh_CN: 中
 zh_TW: 中"	"中"
 "options.blockLightQuality.ultra"	"Ultra"	"Original Translation
 zh_CN: 超高
-zh_TW: 超高"	"极高"
+zh_TW: 超高"	"超高"
 "options.bloomStrengthSlider"	"Bloom intensity"	"Original Translation
 zh_CN: 全屏泛光强度
 zh_TW: 光暈強度"	"光晕强度"
@@ -44163,7 +44163,7 @@ zh_CN: 控制器设置
 zh_TW: 控制器設定"	"手柄设置"
 "options.controls"	"Controls..."	"Original Translation
 zh_CN: 控制…
-zh_TW: 控制…"	"控制…"
+zh_TW: 控制…"	"按键控制…"
 "options.copyCoordinateUI"	"Enable Copy Coordinate UI"	"Original Translation
 zh_CN: 启用复制坐标 UI
 zh_TW: 啟用複製座標介面"	"启用复制坐标UI"
@@ -45465,7 +45465,7 @@ zh_CN: 广角
 zh_TW: 超廣角"	"广角"
 "options.fov.min"	"Normal"	"Original Translation
 zh_CN: 普通
-zh_TW: 普通"	"普通"
+zh_TW: 普通"	"中"
 "options.fov.name"	"Field of view"	"Original Translation
 zh_CN: 视野范围
 zh_TW: 視野"	"视场角"
@@ -45765,7 +45765,7 @@ zh_CN: 小
 zh_TW: 小"	"小"
 "options.handSelect"	"Joy-Con 2 Mouse Selection"	"Original Translation
 zh_CN: Joy-Con 2 鼠标选择
-zh_TW: 選擇 Joy-Con 2 滑鼠"	"Joy-Con 2 鼠标选择"
+zh_TW: 選擇 Joy-Con 2 滑鼠"	"Joy-Con 2鼠标选择"
 "options.handSelect.description"	"Choose which Joy-Con 2 to use for mouse input"	"Original Translation
 zh_CN: 请选择用于鼠标输入的 Joy-Con 2
 zh_TW: 選擇要使用哪個 Joy-Con 2 進行滑鼠輸入"	"选择使用Joy-Con 2鼠标输入的方式"
@@ -51432,7 +51432,7 @@ zh_CN: 方块 %s
 zh_TW: 方塊 %s"	"方块 %s"
 "resourcePack.editor.CursorModeControl.cursorTargetMode.block.tooltip"	"The block under the mouse cursor.%sUse %s to cycle through cursor target modes."	"Original Translation
 zh_CN: 鼠标光标下方的方块。%s使用 %s 来循环切换光标目标模式。
-zh_TW: 滑鼠游標下方的方塊。%s使用 %s 循環切換游標目標模式。"	"鼠标光标所指的方块。%s按%s循环光标目标模式。"
+zh_TW: 滑鼠游標下方的方塊。%s使用 %s 循環切換游標目標模式。"	"鼠标光标下方的方块。%s使用%s循环切换光标目标模式。"
 "resourcePack.editor.CursorModeControl.cursorTargetMode.face"	"Face %s"	"Original Translation
 zh_CN: 面 %s
 zh_TW: 面 %s"	"朝向 %s"
@@ -54654,7 +54654,7 @@ zh_CN: 修剪选区（边界）
 zh_TW: 修剪選取範圍 (界限)"	"修剪选区（边框）"
 "resourcePack.editor.selectionTool.keyBinding.trimVolume.tooltip"	"Reduce the Selection so the bounds are touching at least one non-air block on each side."	"Original Translation
 zh_CN: 减小选区，使边界的每一侧都至少接触一个非空气方块。
-zh_TW: 縮小選取範圍，使邊界在每一側都至少接觸一個非空氣方塊。"	"缩小选区使边界在每边上至少会解除一个非空气方块。"
+zh_TW: 縮小選取範圍，使邊界在每一側都至少接觸一個非空氣方塊。"	"缩小选区，使各侧边界至少接触一个非空气方块。"
 "resourcePack.editor.selectionTool.magicSelect.radius.title"	"Radius"	"Original Translation
 zh_CN: 半径
 zh_TW: 半徑"	"半径"
@@ -57924,7 +57924,7 @@ zh_CN: 与生存模式相同，但是方块
 zh_TW: 同生存模式，但不能"	"与生存模式相同，但无法"
 "selectWorld.gameMode.adventure.line2"	"be added or removed"	"Original Translation
 zh_CN: 不能被添加或者移除
-zh_TW: 放置或移除方塊"	"放置或者移除方块"
+zh_TW: 放置或移除方塊"	"放置或破坏方块"
 "selectWorld.gameMode.creative"	"Creative"	"Original Translation
 zh_CN: 创造
 zh_TW: 創造"	"创造"
@@ -60825,7 +60825,7 @@ zh_CN: 请点击这里安装。
 zh_TW: 請按此安裝。"	"请点击这里安装。"
 "stream.unavailable.title"	"Twitch Broadcasting Unavailable"	"Original Translation
 zh_CN: Twitch 直播不可用
-zh_TW: Twitch 轉播無法使用"	"Twitch 直播不可用"
+zh_TW: Twitch 轉播無法使用"	"Twitch直播不可用"
 "stream.unavailable.unknown"	"Unfortunately you cannot broadcast to Twitch at this time. And we don't know why :'("	"Original Translation
 zh_CN: 很不幸，由于未知原因，您现在无法在Twitch上同步直播 :'(
 zh_TW: 很抱歉，現在不可以用 Twitch 直播，而且原因不明。:'("	"很不幸，由于未知原因，你现在无法在Twitch上同步直播。"
@@ -61086,7 +61086,7 @@ zh_CN: 结构方块
 zh_TW: 結構方塊"	"结构方块"
 "structure_block.waterlog_block"	"Waterlog Blocks:"	"Original Translation
 zh_CN: 使方块含水：
-zh_TW: 為方塊注水："	"含水方块："
+zh_TW: 為方塊注水："	"使方块含水："
 "subtitles.ambient.cave"	"Eerie noise"	"Original Translation
 zh_CN: 诡异噪声
 zh_TW: 詭異的聲響"	"怪异的噪声"
@@ -61878,7 +61878,7 @@ zh_CN: 蜜蜂开心地嗡嗡叫
 zh_TW: 蜜蜂開心地嗡嗡叫"	"蜜蜂：高兴地嗡嗡叫"
 "subtitles.entity.bee.sting"	"Bee stings"	"Original Translation
 zh_CN: 蜜蜂蜇痛
-zh_TW: 蜜蜂螫"	"蜜蜂：刺蛰"
+zh_TW: 蜜蜂螫"	"蜜蜂：刺蜇"
 "subtitles.entity.blaze.ambient"	"Blaze breathes"	"Original Translation
 zh_CN: 烈焰人喷火
 zh_TW: 烈焰使者呼吸聲"	"烈焰人：呼吸"
@@ -63174,7 +63174,7 @@ zh_CN: 河豚受伤
 zh_TW: 河豚受傷"	"河豚：受伤"
 "subtitles.entity.puffer_fish.sting"	"Pufferfish stings"	"Original Translation
 zh_CN: 河豚蜇咬
-zh_TW: 河豚螫咬"	"河豚：刺蛰"
+zh_TW: 河豚螫咬"	"河豚：刺蜇"
 "subtitles.entity.rabbit.ambient"	"Rabbit squeaks"	"Original Translation
 zh_CN: 兔子吱吱叫
 zh_TW: 兔子尖聲叫"	"兔子：吱吱叫"
@@ -63612,7 +63612,7 @@ zh_CN: 流浪商人同意
 zh_TW: 流浪商人同意"	"流浪商人：同意"
 "subtitles.entity.warden.agitated"	"Warden groans angrily"	"Original Translation
 zh_CN: 循声守卫愤怒地呻吟
-zh_TW: 循聲守衛憤怒呻吟"	"监守者：愤怒地呻吟"
+zh_TW: 循聲守衛憤怒呻吟"	"监守者：怒吼"
 "subtitles.entity.warden.ambient"	"Warden whines"	"Original Translation
 zh_CN: 循声守卫抱怨
 zh_TW: 循聲守衛嗚咽"	"监守者：呻吟"
@@ -63906,7 +63906,7 @@ zh_CN: 海龟壳咚咚作响
 zh_TW: 海龜殼發出悶響"	"海龟壳：咕咚"
 "subtitles.item.armor.equip_wolf"	"Wolf Armor is fastened"	"Original Translation
 zh_CN: 狼铠被固定
-zh_TW: 穿上狼鎧"	"狼铠：装备"
+zh_TW: 穿上狼鎧"	"狼铠：被装备"
 "subtitles.item.armor.unequip_nautilus"	"Nautilus Armor unequips"	"Original Translation
 zh_CN: 鹦鹉螺盔甲卸下
 zh_TW: 卸下鸚鵡螺護甲"	"鹦鹉螺铠：被卸下"
@@ -63939,16 +63939,16 @@ zh_CN: 瓶子填满
 zh_TW: 瓶子裝滿"	"玻璃瓶：装满"
 "subtitles.item.brush.brushing.generic"	"Brushing"	"Original Translation
 zh_CN: 涂刷
-zh_TW: 刷掃聲"	"刷子：刷扫中"
+zh_TW: 刷掃聲"	"刷扫中"
 "subtitles.item.brush.brushing.gravel"	"Brushing Gravel"	"Original Translation
 zh_CN: 涂刷砂砾
-zh_TW: 刷掃礫石"	"刷子：刷扫沙砾中"
+zh_TW: 刷掃礫石"	"刷扫沙砾中"
 "subtitles.item.brush.brushing.gravel.complete"	"Brushing Gravel completed"	"Original Translation
 zh_CN: 涂刷砂砾已完成
 zh_TW: 刷掃礫石完成"	"刷子：刷扫沙砾完毕"
 "subtitles.item.brush.brushing.sand"	"Brushing Sand"	"Original Translation
 zh_CN: 涂刷沙子
-zh_TW: 刷掃沙子"	"刷子：刷扫沙子中"
+zh_TW: 刷掃沙子"	"刷扫沙子中"
 "subtitles.item.brush.brushing.sand.complete"	"Brushing Sand completed"	"Original Translation
 zh_CN: 涂刷沙子已完成
 zh_TW: 刷掃沙子完成"	"刷子：刷扫沙子完毕"
@@ -66621,7 +66621,7 @@ zh_CN: 熔岩
 zh_TW: 熔岩"	"熔岩"
 "tile.leaf_litter.name"	"Leaf Litter"	"Original Translation
 zh_CN: 落叶堆
-zh_TW: 枯葉"	"枯叶"
+zh_TW: 枯葉"	"枯叶堆"
 "tile.leaves.acacia.name"	"Acacia Leaves"	"Original Translation
 zh_CN: 金合欢树叶
 zh_TW: 相思樹葉"	"金合欢树叶"
