@@ -539,12 +539,13 @@ zh_TW: 欲購清單"	"愿望清单"
 "accessibility.tab.tts.title"	"Tab"	"Original Translation
 zh_CN: 标签
 zh_TW: 標籤"	"标签页"
-"accessibility.text.CurrencyExceptions"	"PLN"	"Original Translation
+"accessibility.text.CurrencyExceptions"	"PLN:USD"	"Original Translation
 zh_CN: PLN
-zh_TW: PLN"	"PLN"
+zh_TW: PLN"	""
 "accessibility.text.PLN"	"Polish Zloty:Groszy:."	"Original Translation
 zh_CN: Polish Zloty:Groszy:.
 zh_TW: Polish Zloty:Groszy:."	"波兰兹罗提:Groszy:。"
+"accessibility.text.USD"	"Dollar:Cent:."	"Original Translation"	""
 "accessibility.text.ampersand"	"And"	"Original Translation
 zh_CN: & 符号
 zh_TW: & 符號"	"And"
@@ -2225,6 +2226,8 @@ zh_TW: 您在此伺服器上已暫時更名為「%s」"	"你已暂时在此服�
 "chat.settings"	"Chat Settings"	"Original Translation
 zh_CN: 聊天设置
 zh_TW: 交談設定"	"聊天设置"
+"chat.settings.chatChannelsHeader"	"Chat Channels"	"Original Translation"	""
+"chat.settings.chatChannelsLabel"	"Customize which channels you wish to see in chat."	"Original Translation"	""
 "chat.settings.chatColor"	"Chat Color"	"Original Translation
 zh_CN: 聊天颜色
 zh_TW: 聊天顏色"	"聊天颜色"
@@ -2249,6 +2252,7 @@ zh_TW: 大小：%s"	"大小：%s"
 "chat.settings.fontSize.disabled"	"Size: Available with %s"	"Original Translation
 zh_CN: 大小：%s 时可用
 zh_TW: 大小：於 %s 提供"	"大小：为%s时可用"
+"chat.settings.globalChannelToggle"	"Global channel"	"Original Translation"	""
 "chat.settings.lineSpacing"	"Line Spacing"	"Original Translation
 zh_CN: 行间距
 zh_TW: 行距"	"行间距"
@@ -2267,12 +2271,14 @@ zh_TW: 聊天全部靜音"	"静音所有聊天"
 "chat.settings.muteEmotes"	"Mute Emote Chat"	"Original Translation
 zh_CN: 静音表情聊天
 zh_TW: 以靜音方式使用表情符號聊天"	"静音表情聊天"
+"chat.settings.partyChannelToggle"	"Party channel"	"Original Translation"	""
 "chat.settings.tts"	"Text To Speech For Chat"	"Original Translation
 zh_CN: 聊天文本转语音
 zh_TW: 為聊天文字轉換語音"	"聊天文本转语音"
 "chat.settings.unmuteAll"	"Unmute All Chat"	"Original Translation
 zh_CN: 取消静音所有聊天
 zh_TW: 聊天全部靜音"	"取消静音所有聊天"
+"chat.settings.worldChannelToggle"	"World channel"	"Original Translation"	""
 "chat.stream.emote"	"(%s) * %s %s"	"Original Translation
 zh_CN: (%s) * %s %s
 zh_TW: (%s) * %s %s"	"(%s) * %s %s"
@@ -11437,6 +11443,7 @@ zh_TW: 有 %1 個佈局實例無法烘焙，已保留在原位。"	"%1个布局�
 "editor.prefabLayoutEditor.pane.bakeAll.progress"	"Baking Layout instances into the world..."	"Original Translation
 zh_CN: 正在将布局实例烘焙到世界中……
 zh_TW: 正在將佈局實例烘焙到世界中……"	"正在将布局实例烘焙到世界中…"
+"editor.prefabLayoutEditor.pane.bakeAll.progressCount"	"Baking Layout instances into the world (%1$s of %2$s)"	"Original Translation"	""
 "editor.prefabLayoutEditor.pane.bakeAll.title"	"Bake All Layouts"	"Original Translation
 zh_CN: 烘焙全部布局
 zh_TW: 烘焙全部佈局"	"烘焙所有布局"
@@ -11923,9 +11930,9 @@ zh_TW: 1 通道圖層影像，或 JSON 中代表統一高度圖的單一值。�
 "editor.texture_set.metalnessEmissiveRoughness.tooltip"	"3-channel image (or 4-channel where the 4th channel is ignored) or a 3 value array for a uniform MER. RGB images map Red to Metalness, Green to Emissive, and Blue to Roughness. Mutually exclusive with the 'metalnessEmissiveRoughnessSubsurface' layer."	"Original Translation
 zh_CN: 三通道图像（或四通道，第四通道会被忽略），或用于统一 MER 的三值数组。RGB 图像将红色映射为金属度，绿色为自发光，蓝色为粗糙度。与 'metalnessEmissiveRoughnessSubsurface' 层互斥。
 zh_TW: 3 通道影像 (若為 4 通道影像，會忽略第 4 個通道)，或由 3 個值組成、代表統一 MER 的陣列。在 RGB 影像中，紅色對應金屬度，綠色對應自發光，藍色對應粗糙度。與「metalnessEmissiveRoughnessSubsurface」圖層互斥。"	"三通道图像（或四通道，其中第四通道被忽略）或用于统一MER的3值数组。RGB图像将红色映射到金属度，绿色映射到自发光，蓝色映射到粗糙度。与“metalnessEmissiveRoughnessSubsurface”层互斥。"
-"editor.texture_set.metalnessEmissiveRoughnessSubsurface.tooltip"	"4-channel image or a 4 value array for a uniform MERS. RGB images map Red to Metalness, Green to Emissive, Blue to Roughness, and Alpha to Subsurface.  Mutually exclusive with the 'metalnessEmissiveRoughness' layer."	"Original Translation
+"editor.texture_set.metalnessEmissiveRoughnessSubsurface.tooltip"	"4-channel image or a 4 value array for a uniform MERS. RGBA images map Red to Metalness, Green to Emissive, Blue to Roughness, and Alpha to Subsurface.  Mutually exclusive with the 'metalnessEmissiveRoughness' layer."	"Original Translation
 zh_CN: 四通道图像或包含 4 个值的数组用于统一 MERS。RGB 图像中，红色通道对应金属度，绿色通道对应自发光，蓝色通道对应粗糙度，Alpha 通道对应次表面。与‘metalnessEmissiveRoughness’图层互斥。
-zh_TW: 4 通道影像，或由 4 個值組成、代表統一 MERS 的陣列。在 RGB 影像中，紅色對應金屬度，綠色對應自發光，藍色對應粗糙度，Alpha 對應次表面。與「metalnessEmissiveRoughness」圖層互斥。"	"四通道图像或用于统一MERS的4值数组。RGB图像将红色映射到金属度，绿色映射到自发光，蓝色映射到粗糙度，Alpha映射到次表面。与“metalnessEmissiveRoughness”层互斥。"
+zh_TW: 4 通道影像，或由 4 個值組成、代表統一 MERS 的陣列。在 RGB 影像中，紅色對應金屬度，綠色對應自發光，藍色對應粗糙度，Alpha 對應次表面。與「metalnessEmissiveRoughness」圖層互斥。"	""
 "editor.texture_set.normal.tooltip"	"3-channel normal map image (or 4-channel where the 4th channel is ignored). Mutually exclusive with the `heightmap` layer."	"Original Translation
 zh_CN: 三通道法线贴图图像（或四通道，第四通道会被忽略）。与 `heightmap` 层互斥。
 zh_TW: 3 通道法線貼圖影像 (若為 4 通道影像，會忽略第 4 個通道)。與「heightmap」圖層互斥。"	"三通道法线贴图图像（或四通道，其中第四通道被忽略）。与“heightmap”层互斥。"
@@ -15067,12 +15074,14 @@ zh_TW: 清除"	"清除"
 "hbui.BaseTextField.deselect"	"Deselect"	"Original Translation
 zh_CN: 取消选择
 zh_TW: 取消選取"	"取消选择"
+"hbui.BaseTextField.disabled"	"Disabled"	"Original Translation"	""
 "hbui.BaseTextField.hint"	"You are currently on a text input. Type to enter %1$s"	"Original Translation
 zh_CN: 您当前处于文本输入状态。键入以输入 %1$s
 zh_TW: 您目前處於文字輸入狀態。請鍵入文字以輸入 %1$s"	"你当前处于文本输入状态。键入以输入%1$s"
 "hbui.BaseTextField.invalidNarration"	"Invalid"	"Original Translation
 zh_CN: 无效
 zh_TW: 無效"	"无效"
+"hbui.BaseTextField.narrationComponentType"	"Text input"	"Original Translation"	""
 "hbui.BaseTextField.removedNarration"	"Removed"	"Original Translation
 zh_CN: 已移除
 zh_TW: 已移除"	"已移除"
@@ -16798,9 +16807,9 @@ zh_TW: 再試一次"	"重试"
 "hbui.CreateNewWorld.behaviorPacksRemoveModal.activateTitle"	"Update world?"	"Original Translation
 zh_CN: 更新世界？
 zh_TW: 是否要更新世界？"	"是否更新世界？"
-"hbui.CreateNewWorld.behaviorPacksRemoveModal.addPackLabel"	"Add the pack anyway"	"Original Translation
+"hbui.CreateNewWorld.behaviorPacksRemoveModal.addPackLabel"	"Add the pack"	"Original Translation
 zh_CN: 仍要添加包
-zh_TW: 仍要新增套件"	"仍然添加包"
+zh_TW: 仍要新增套件"	""
 "hbui.CreateNewWorld.behaviorPacksRemoveModal.continueLabel"	"Just continue"	"Original Translation
 zh_CN: 直接继续
 zh_TW: 單純繼續"	"直接继续"
@@ -16810,9 +16819,9 @@ zh_TW: 複製並繼續"	"复制并继续"
 "hbui.CreateNewWorld.behaviorPacksRemoveModal.deactivateTitle"	"Hold on!"	"Original Translation
 zh_CN: 稍等！
 zh_TW: 等等！"	"等一下！"
-"hbui.CreateNewWorld.behaviorPacksRemoveModal.dontAddPackLabel"	"Don’t add pack"	"Original Translation
+"hbui.CreateNewWorld.behaviorPacksRemoveModal.dontAddPackLabel"	"Don’t add the pack"	"Original Translation
 zh_CN: 不添加包
-zh_TW: 不新增套件"	"取消添加包"
+zh_TW: 不新增套件"	""
 "hbui.CreateNewWorld.behaviorPacksRemoveModal.downloadContinueLabel"	"Download and continue"	"Original Translation
 zh_CN: 下载并继续
 zh_TW: 下載並繼續"	"下载并继续"
@@ -17434,18 +17443,18 @@ zh_TW: 關閉"	"关"
 "hbui.CreateNewWorld.multiplayer.playerWaypointsTitle"	"Player waypoints"	"Original Translation
 zh_CN: 玩家航点
 zh_TW: 玩家路線點"	"玩家路径点"
-"hbui.CreateNewWorld.multiplayer.playstationPlayerAccessFriendsDescription"	"Anyone you’ve added as a PlayStation™Network friend can join"	"Original Translation
+"hbui.CreateNewWorld.multiplayer.playstationPlayerAccessFriendsDescription"	"Anyone you’ve added as a friend on PlayStation® can join"	"Original Translation
 zh_CN: 任何您已添加为 PlayStation™Network 好友的人都可以加入
-zh_TW: 你 PlayStation™Network 上新增的好友都可以加入"	"你添加的PlayStation™Network好友都可以加入"
-"hbui.CreateNewWorld.multiplayer.playstationPlayerAccessFriendsOfFriendsDescription"	"Friends of your PlayStation™Network friends can join"	"Original Translation
+zh_TW: 你 PlayStation™Network 上新增的好友都可以加入"	""
+"hbui.CreateNewWorld.multiplayer.playstationPlayerAccessFriendsOfFriendsDescription"	"Friends of your friends on PlayStation® can join"	"Original Translation
 zh_CN: 您的 PlayStation™Network 好友的好友可以加入
-zh_TW: 你 PlayStation™Network 好友的好友都可以加入"	"你的PlayStation™Network好友都可以加入"
+zh_TW: 你 PlayStation™Network 好友的好友都可以加入"	""
 "hbui.CreateNewWorld.multiplayer.playstationPlayerAccessInvitedDescription"	"Anyone you send a direct invite can join"	"Original Translation
 zh_CN: 任何您发送直接邀请的人都可以加入
 zh_TW: 任何你直接發送邀請的玩家都可以加入"	"你发送直接邀请的人都可以加入"
-"hbui.CreateNewWorld.multiplayer.playstationPlayerAccessTitle"	"PlayStation™Network friends"	"Original Translation
+"hbui.CreateNewWorld.multiplayer.playstationPlayerAccessTitle"	"Friends on PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network 好友
-zh_TW: PlayStation™Network 好友"	"PlayStation™Network好友"
+zh_TW: PlayStation™Network 好友"	""
 "hbui.CreateNewWorld.multiplayer.settingsTitle"	"Settings"	"Original Translation
 zh_CN: 设置
 zh_TW: 設定"	"设置"
@@ -17893,15 +17902,15 @@ zh_TW: 你需要 Microsoft 帳戶才能在 Realms 上遊玩。"	"你需要登录
 "hbui.CreateNewWorld.signInPromptWorldOnRealmModal.platformGuestCreate.nintendo.message"	"You need to be signed in to your Nintendo Account to create a world on Realms."	"Original Translation
 zh_CN: 你需要登录你的 Nintendo 账号才能在 Realms 上创建世界。
 zh_TW: 您需要登入 Nintendo帳號，才能在 Realms 上建立世界。"	"你需要登录到你的Nintendo账户才能在Realm上创建世界。"
-"hbui.CreateNewWorld.signInPromptWorldOnRealmModal.platformGuestCreate.playStation.message"	"You need to be signed in to your account for PlayStation™Network to create a world on Realms."	"Original Translation
+"hbui.CreateNewWorld.signInPromptWorldOnRealmModal.platformGuestCreate.playStation.message"	"You need to be signed in to your account for PlayStation® to create a world on Realms."	"Original Translation
 zh_CN: 您需要登录您的 PlayStation™Network 账号才能在 Realms 上创建世界。
-zh_TW: 你需要登入 PlayStation™Network的帳戶，才能在 Realms 上建立世界。"	"你需要登录到你的PlayStation™Network账户才能在Realm上创建世界。"
+zh_TW: 你需要登入 PlayStation™Network的帳戶，才能在 Realms 上建立世界。"	""
 "hbui.CreateNewWorld.signInPromptWorldOnRealmModal.platformGuestEdit.nintendo.message"	"You need to be signed in to your Nintendo Account to play on Realms."	"Original Translation
 zh_CN: 你需要登录你的 Nintendo 账号才能在 Realms 上游玩。
 zh_TW: 您需要登入 Nintendo帳號，才能在 Realms 上遊玩。"	"你需要登录到你的Nintendo账户才能在Realm上进行游戏。"
-"hbui.CreateNewWorld.signInPromptWorldOnRealmModal.platformGuestEdit.playStation.message"	"You need to be signed in to your account for PlayStation™Network to play on Realms."	"Original Translation
+"hbui.CreateNewWorld.signInPromptWorldOnRealmModal.platformGuestEdit.playStation.message"	"You need to be signed in to your account for PlayStation® to play on Realms."	"Original Translation
 zh_CN: 您需要登录您的 PlayStation™Network 账户才能在 Realms 上游玩。
-zh_TW: 你需要登入 PlayStation™Network的帳戶，才能在 Realms 上遊玩。"	"你需要登录到你的PlayStation™Network账户才能在Realm上进行游戏。"
+zh_TW: 你需要登入 PlayStation™Network的帳戶，才能在 Realms 上遊玩。"	""
 "hbui.CreateNewWorld.signInPromptWorldOnRealmModal.signIn"	"Sign in"	"Original Translation
 zh_CN: 登录
 zh_TW: 登入"	"登录"
@@ -18055,15 +18064,6 @@ zh_TW: 只有 Realm 成員能在此加入你。"	"仅限Realm成员可以加入�
 "hbui.CreateRealmInvitePartyModal.title"	"Invite party to Realms?"	"Original Translation
 zh_CN: 邀请队伍加入 Realms？
 zh_TW: 邀請隊伍加入 Realms 嗎？"	"邀请队伍进入Realm？"
-"hbui.DebugDrawer.closeButtonNarrationHint"	"Use arrow down for additional actions"	"Original Translation
-zh_CN: 使用向下箭头执行其他操作
-zh_TW: 使用向下箭頭選擇其他操作"	"使用下箭头执行其他操作"
-"hbui.DebugDrawer.closeDrawerShortcutInputLegend"	"Close"	"Original Translation
-zh_CN: 关闭
-zh_TW: 關閉"	"关闭"
-"hbui.DebugDrawer.title"	"Debug"	"Original Translation
-zh_CN: 调试
-zh_TW: 偵錯"	"调试"
 "hbui.DescriptionList.progressLabel"	"Progress"	"Original Translation
 zh_CN: 进度
 zh_TW: 進度"	"进度"
@@ -18095,7 +18095,7 @@ zh_TW: 選項"	"选项"
 zh_CN: 已禁用
 zh_TW: 已停用"	"已禁用"
 "hbui.DropdownItem.elementType"	"item"	"Original Translation
-zh_CN: 物品
+zh_CN: 项目
 zh_TW: 物品"	"项目"
 "hbui.DropdownItem.narrationComponentType"	"Option"	"Original Translation
 zh_CN: 选项
@@ -18105,9 +18105,9 @@ zh_CN: 选择
 zh_TW: 選取"	"选择"
 "hbui.DropdownItem.selected"	"selected"	"Original Translation
 zh_CN: 已选择
-zh_TW: 已選擇"	"已选择"
+zh_TW: 已選取"	"已选择"
 "hbui.DropdownItem.unselected"	"not selected"	"Original Translation
-zh_CN: 未选择
+zh_CN: 未当选
 zh_TW: 未選擇"	"未选择"
 "hbui.EditRealmWorld.ConfirmModals.cancel"	"Cancel"	"Original Translation
 zh_CN: 取消
@@ -18673,6 +18673,8 @@ zh_TW: 我的新快捷欄..."	"我的新快捷栏…"
 "hbui.EditorBlockPaletteOperationModal.title"	"New Hotbar name"	"Original Translation
 zh_CN: 新快捷栏名称
 zh_TW: 新快捷欄名稱"	"新快捷栏名称"
+"hbui.EditorBlockTable.changeReplacement"	"Change Replacement Block"	"Original Translation"	""
+"hbui.EditorBlockTable.chooseAction"	"Choose action"	"Original Translation"	""
 "hbui.EditorBlockTable.count"	"item %1$s of %2$s"	"Original Translation
 zh_CN: 项目 %1$s/%2$s
 zh_TW: 第 %1$s/%2$s 項目"	"物品：第%1$s个，共%2$s个"
@@ -18691,6 +18693,7 @@ zh_TW: 選取行動"	"选择操作"
 "hbui.EditorBlockTable.replace"	"Replace"	"Original Translation
 zh_CN: 替换
 zh_TW: 取代"	"替换"
+"hbui.EditorBlockTable.revertReplacement"	"Revert Replacement"	"Original Translation"	""
 "hbui.EditorBlockTable.title"	"Block Table"	"Original Translation
 zh_CN: 方块台
 zh_TW: 方塊表"	"方块列表"
@@ -19819,6 +19822,30 @@ zh_TW: 選擇工具"	"选区工具"
 "hbui.EditorSessionStartModal.title"	"Loading Editor"	"Original Translation
 zh_CN: 正在加载编辑器
 zh_TW: 正在載入編輯器"	"正在加载编辑器"
+"hbui.EditorStatusBar.dragItem"	"Drag to reorder"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.copyValue"	"Copy value to clipboard"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.copyValue.tooltip"	"Copies the value of the status item to the clipboard. Use middle-click on the status item for the same behavior."	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.fixedWidthRatio"	"Fixed width"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.fixedWidthRatio.tooltip"	"Turn on to manually adjust relative space of the status item. Set a fixed width as a fraction of the full status bar."	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.icon"	"Icon"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.icon.tooltip"	"Show or hide the status bar item's icon."	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.label"	"Label"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.label.tooltip"	"Show or hide the status bar item's label."	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.remove"	"Remove"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.remove.tooltip"	"Remove this item from the status bar."	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.title"	"Options"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.value"	"Value/Data"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.value.tooltip"	"Show or hide the status bar item's value."	"Original Translation"	""
+"hbui.EditorStatusBar.manage"	"Manage status bar items"	"Original Translation"	""
+"hbui.EditorStatusBar.manage.tooltip"	"Choose which items appear on the status bar and reorder them."	"Original Translation"	""
+"hbui.EditorStatusBar.moveDown"	"Move down"	"Original Translation"	""
+"hbui.EditorStatusBar.moveUp"	"Move up"	"Original Translation"	""
+"hbui.EditorStatusBar.nextPage"	"Next page"	"Original Translation"	""
+"hbui.EditorStatusBar.previousPage"	"Previous page"	"Original Translation"	""
+"hbui.EditorStatusBar.selectorTitle"	"Status Bar Options"	"Original Translation"	""
+"hbui.EditorStatusBar.temporarilyHidden"	"Temporarily hidden"	"Original Translation"	""
+"hbui.EditorStatusBar.visibility.title"	"Item visibility"	"Original Translation"	""
+"hbui.EditorStatusBar.visibility.tooltip"	"Show or hide this item on the status bar."	"Original Translation"	""
 "hbui.EditorStructurePanel.actionBarIconLarge"	"Large"	"Original Translation
 zh_CN: 大
 zh_TW: 大"	"大"
@@ -20482,9 +20509,9 @@ zh_TW: 帳戶已連結"	"账户已关联"
 "hbui.FirstTimeSignInRoute.signInError.msaLinkedToAnotherPsn.action"	"Learn more"	"Original Translation
 zh_CN: 了解更多
 zh_TW: 深入了解"	"了解更多"
-"hbui.FirstTimeSignInRoute.signInError.msaLinkedToAnotherPsn.body"	"The account you tried to sign in to is already linked to another PlayStation™Network account."	"Original Translation
+"hbui.FirstTimeSignInRoute.signInError.msaLinkedToAnotherPsn.body"	"The account you tried to sign in to is already linked to another account on PlayStation®."	"Original Translation
 zh_CN: 尝试登录的账号已关联至另一个 PlayStation™Network 账号。
-zh_TW: 您嘗試登入的 Microsoft 帳戶已連結至另一個 PlayStation™Network 帳戶。"	"你尝试登录的账户已关联到另一个PlayStation™Network账户。"
+zh_TW: 您嘗試登入的 Microsoft 帳戶已連結至另一個 PlayStation™Network 帳戶。"	""
 "hbui.FirstTimeSignInRoute.signInError.msaLinkedToAnotherPsn.title"	"Account already linked"	"Original Translation
 zh_CN: 账号已关联
 zh_TW: 帳戶已連結"	"账户已关联"
@@ -20506,9 +20533,9 @@ zh_TW: 已連結不同帳戶"	"关联的账户不同"
 "hbui.FirstTimeSignInRoute.signInError.psnLinkedToAnotherMsa.action"	"Unlink"	"Original Translation
 zh_CN: 取消关联
 zh_TW: 解除連結"	"取消关联"
-"hbui.FirstTimeSignInRoute.signInError.psnLinkedToAnotherMsa.body"	"The current PlayStation™Network account is linked to a different Microsoft account than the one you just signed in to."	"Original Translation
+"hbui.FirstTimeSignInRoute.signInError.psnLinkedToAnotherMsa.body"	"The current account on PlayStation® is linked to a different Microsoft account than the one you just signed in to."	"Original Translation
 zh_CN: 当前 PlayStation™Network 账号关联的 Microsoft 账户与你刚刚登录的 Microsoft 账户不同。
-zh_TW: 目前的 PlayStation™Network 帳戶已連結至另一個 Microsoft 帳戶，而非您剛才登入的帳戶。"	"当前PlayStation™Network账户关联的Microsoft账户与你刚刚登录的账户不同。"
+zh_TW: 目前的 PlayStation™Network 帳戶已連結至另一個 Microsoft 帳戶，而非您剛才登入的帳戶。"	""
 "hbui.FirstTimeSignInRoute.signInError.psnLinkedToAnotherMsa.title"	"Different account linked"	"Original Translation
 zh_CN: 已关联至不同账号
 zh_TW: 已連結不同帳戶"	"关联的账户不同"
@@ -20686,9 +20713,9 @@ zh_TW: %s 位可加入的好友在線上"	"%s位可加入的好友在线"
 "hbui.FriendList.narration.offline"	"Offline Friends"	"Original Translation
 zh_CN: 离线好友
 zh_TW: 離線好友"	"离线好友"
-"hbui.FriendList.narration.offline.playstation"	"Offline PlayStation™Network friends"	"Original Translation
+"hbui.FriendList.narration.offline.playstation"	"Offline friends on PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network 离线好友
-zh_TW: PlayStation™Network 離線好友"	"离线PlayStation™Network好友"
+zh_TW: PlayStation™Network 離線好友"	""
 "hbui.FriendList.narration.offline.switch"	"Offline Friends"	"Original Translation
 zh_CN: 离线好友
 zh_TW: 離線好友"	"离线好友"
@@ -20698,9 +20725,9 @@ zh_TW: 此頁面上的 %1$s"	"此页面上的%1$s"
 "hbui.FriendList.narration.online"	"Online Friends"	"Original Translation
 zh_CN: 在线好友
 zh_TW: 線上好友"	"在线好友"
-"hbui.FriendList.narration.online.playstation"	"Online PlayStation™Network Friends"	"Original Translation
+"hbui.FriendList.narration.online.playstation"	"Online Friends on PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network 在线好友
-zh_TW: PlayStation™Network 線上好友"	"在线PlayStation™Network好友"
+zh_TW: PlayStation™Network 線上好友"	""
 "hbui.FriendList.narration.online.switch"	"Online Nintendo Friends"	"Original Translation
 zh_CN: Nintendo 在线好友
 zh_TW: Nintendo 線上好友"	"在线Nintendo好友"
@@ -20713,9 +20740,9 @@ zh_TW: 沒有朋友在線上"	"没有好友在线"
 "hbui.FriendList.offline"	"Offline (%1$s)"	"Original Translation
 zh_CN: 离线 (%1$s)
 zh_TW: 離線 (%1$s)"	"离线（%1$s）"
-"hbui.FriendList.offline.playstation"	"Offline PSN™ friends (%1$s)"	"Original Translation
+"hbui.FriendList.offline.playstation"	"Offline friends on PlayStation® (%1$s)"	"Original Translation
 zh_CN: PSN™ 离线好友 (%1$s)
-zh_TW: PSN™ 離線好友 (%1$s)"	"离线PSN™好友（%1$s）"
+zh_TW: PSN™ 離線好友 (%1$s)"	""
 "hbui.FriendList.offline.switch"	"Offline Nintendo friends (%1$s)"	"Original Translation
 zh_CN: Nintendo 离线好友 (%1$s)
 zh_TW: Nintendo 離線好友 (%1$s)"	"离线Nintendo好友（%1$s）"
@@ -20728,12 +20755,15 @@ zh_TW: %1$s 位好友已離線"	"%1$s位好友离线"
 "hbui.FriendList.online"	"Online (%1$s)"	"Original Translation
 zh_CN: 在线 (%1$s)
 zh_TW: 線上 (%1$s)"	"在线（%1$s）"
-"hbui.FriendList.online.playstation"	"Online PSN™ friends (%1$s)"	"Original Translation
+"hbui.FriendList.online.noCount"	"Online"	"Original Translation"	""
+"hbui.FriendList.online.playstation"	"Online PlayStation® friends (%1$s)"	"Original Translation
 zh_CN: PSN™ 在线好友 (%1$s)
-zh_TW: PSN™ 線上好友(%1$s)"	"在线PSN™好友（%1$s）"
+zh_TW: PSN™ 線上好友(%1$s)"	""
+"hbui.FriendList.online.playstation.noCount"	"Online PlayStation® friends"	"Original Translation"	""
 "hbui.FriendList.online.switch"	"Online Nintendo friends (%1$s)"	"Original Translation
 zh_CN: Nintendo 在线好友 (%1$s)
 zh_TW: Nintendo 線上好友 (%1$s)"	"在线Nintendo好友（%1$s）"
+"hbui.FriendList.online.switch.noCount"	"Online Nintendo friends"	"Original Translation"	""
 "hbui.FriendList.onlineFriendsNumberMultiple"	"%1$s friends online"	"Original Translation
 zh_CN: %1$s 位好友在线
 zh_TW: %1$s 位好友在線上"	"%1$s位好友在线"
@@ -21823,6 +21853,7 @@ zh_TW: Realms"	"Realms"
 "hbui.MainMenu.Discovery.narration.screenName"	"Discovery screen"	"Original Translation
 zh_CN: 发现界面
 zh_TW: 探索畫面"	"探索屏幕"
+"hbui.MainMenu.Discovery.offlineSnackbar"	"Internet access lost. Discovery unavailable."	"Original Translation"	""
 "hbui.MainMenu.Discovery.platformSignIn.button.nsa"	"Sign in"	"Original Translation
 zh_CN: 登录
 zh_TW: 登入"	"登录"
@@ -21907,6 +21938,7 @@ zh_TW: 社交"	"社交"
 "hbui.MainMenu.SocialButton.label"	"Social (%1$s)"	"Original Translation
 zh_CN: 社交 (%1$s)
 zh_TW: 社交 (%1$s)"	"社交（%1$s）"
+"hbui.MainMenu.SocialButton.label.noCount"	"Social"	"Original Translation"	""
 "hbui.MainMenu.SocialButton.labelNarrow"	"(%1$s)"	"Original Translation
 zh_CN: (%1$s)
 zh_TW: (%1$s)"	"（%1$s）"
@@ -22231,6 +22263,7 @@ zh_TW: 搜尋結果"	"搜索结果"
 "hbui.MarketplaceFilterModal.apply"	"Apply"	"Original Translation
 zh_CN: 应用
 zh_TW: 套用"	"应用"
+"hbui.MarketplaceFilterModal.applyError"	"Couldn't apply filters. Try again."	"Original Translation"	""
 "hbui.MarketplaceFilterModal.clear"	"Clear"	"Original Translation
 zh_CN: 清除
 zh_TW: 清除"	"清除"
@@ -22273,6 +22306,11 @@ zh_TW: 現已推出！"	"现已推出！"
 "hbui.MarketplacePassBanner.bannerText.trialAvailable"	"Start free trial!"	"Original Translation
 zh_CN: 开始免费试玩！
 zh_TW: 啟動免費試玩！"	"开始免费试用！"
+"hbui.MarketplacePassBundleClaimedModal.close"	"Close"	"Original Translation"	""
+"hbui.MarketplacePassBundleClaimedModal.description"	"Equip everything now or visit the Dressing Room to check out your new outfit."	"Original Translation"	""
+"hbui.MarketplacePassBundleClaimedModal.dressingRoom"	"Dressing room"	"Original Translation"	""
+"hbui.MarketplacePassBundleClaimedModal.equipAll"	"Equip all"	"Original Translation"	""
+"hbui.MarketplacePassBundleClaimedModal.title"	"%1$s claimed!"	"Original Translation"	""
 "hbui.MarketplacePassPDPFAQAccordion.clickToExpand"	"Click to expand"	"Original Translation
 zh_CN: 点击展开
 zh_TW: 按一下即可展開"	"点击展开"
@@ -22330,6 +22368,36 @@ zh_TW: (左邊已列出所有相關項目)"	"（左边的列表就这些了！�
 "hbui.MarketplacePassPDPSubscriptionComparison.realmsPlus.marketplacePassPrefix"	"Includes"	"Original Translation
 zh_CN: 包含
 zh_TW: 包含"	"包含"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.offerPrefix"	"Subscribe for only"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.price30Days"	"/30 days"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.price30DaysNarration"	"%1$s per 30 days"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.priceMonthly"	"/month"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.priceMonthlyNarration"	"%1$s per month"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.title"	"Marketplace Pass Subscription"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.trialPrefix"	"Free 30-day trial, then"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.trialPrefix.nx"	"Free 28-day trial, then"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.checkboxLabel"	"I agree to the above subscription terms. Subscriptions continue automatically unless canceled."	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.checkboxUncheckedHint"	"Accept the subscription terms to subscribe to Marketplace Pass"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.description.trial"	"Start your trial to Marketplace Pass, a monthly subscription to a wide variety of premium Minecraft content. After your trial, you’ll be billed %1$s/month (subject to change) and can cancel to stop future charges at any time."	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.description.trial.nx"	"A free trial of Marketplace Pass, a 30-day subscription to a wide variety of premium Minecraft content. After your trial, you’ll be billed %1$s/30 days (subject to change) and can cancel to stop future charges at any time."	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.link.eula"	"EULA"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.link.privacyPolicy"	"Privacy policy"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.link.servicesAgreement"	"Services agreement"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.disabled"	"disabled"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.disabled.hint"	"You need to accept the subscription terms above to subscribe to Marketplace Pass"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.subscribe"	"Subscribe"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseError.body"	"Sorry, we were unable to complete that action. Maybe check your internet connection?"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseError.title"	"Something went wrong"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseInProgress"	"Purchase in progress"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.select"	"Select"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.terms.hint"	"Press again to enter and read Terms & Conditions"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.terms.name"	"Terms and conditions"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.terms.role"	"text block"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.title"	"MARKETPLACE PASS"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.body"	"Thank you for subscribing. You can now enjoy premium, curated content!"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.close"	"Close"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.title"	"Welcome to Marketplace Pass!"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.viewCatalog"	"View catalog"	"Original Translation"	""
 "hbui.MarketplaceRoute.title"	"Marketplace"	"Original Translation
 zh_CN: 市场
 zh_TW: 市集"	"市场"
@@ -22510,12 +22578,6 @@ zh_TW: 我的伺服器"	"我的服务器"
 "hbui.Narration.enumeration"	"%1$s of %2$s"	"Original Translation
 zh_CN: 第 %1$s 个，共 %2$s 个
 zh_TW: %1$s/%2$s"	"第%1$s个，共%2$s个"
-"hbui.NavigationBarLayout.DebugButton.inputLegend"	"Debug"	"Original Translation
-zh_CN: 调试
-zh_TW: 偵錯"	"调试"
-"hbui.NavigationBarLayout.DebugButton.narration"	"Debug Button"	"Original Translation
-zh_CN: 调试按钮
-zh_TW: 偵錯按鈕"	"调试按钮"
 "hbui.NavigationBarLayout.DeleteButton.inputLegend"	"Delete"	"Original Translation
 zh_CN: 删除
 zh_TW: 刪除"	"删除"
@@ -22534,9 +22596,10 @@ zh_TW: 好友按鈕"	"好友按钮"
 "hbui.NavigationBarLayout.FriendsButton.narration.social"	"Social Button"	"Original Translation
 zh_CN: 社交按钮
 zh_TW: 社交按鈕"	"社交按钮"
-"hbui.NavigationBarLayout.FriendsButton.social"	"Social"	"Original Translation
+"hbui.NavigationBarLayout.FriendsButton.social"	"Social (%1$s)"	"Original Translation
 zh_CN: 社交
-zh_TW: 社交"	"社交"
+zh_TW: 社交"	""
+"hbui.NavigationBarLayout.FriendsButton.social.noCount"	"Social"	"Original Translation"	""
 "hbui.NavigationBarLayout.MenuButton.inputLegend"	"Menu"	"Original Translation
 zh_CN: 菜单
 zh_TW: 選單"	"菜单"
@@ -23410,18 +23473,18 @@ zh_TW: 登入"	"登录"
 "hbui.PlayScreen.GuestAccountMessage.nintendo.text"	"Sign in to a Nintendo Account to see what's here."	"Original Translation
 zh_CN: 登录至 Nintendo 账号查看此处的内容。
 zh_TW: 登入 Nintendo帳號，即可查看此處內容。"	"登录到Nintendo账户以查看此处的内容。"
-"hbui.PlayScreen.GuestAccountMessage.playstation.button"	"Log in to PlayStation™Network"	"Original Translation
+"hbui.PlayScreen.GuestAccountMessage.playstation.button"	"Log in to PlayStation®"	"Original Translation
 zh_CN: 登录至 PlayStation™Network
-zh_TW: 登入 PlayStation™Network"	"登录到PlayStation™Network"
-"hbui.PlayScreen.GuestAccountMessage.playstation.text"	"Log in to the PlayStation™Network to see what's here."	"Original Translation
+zh_TW: 登入 PlayStation™Network"	""
+"hbui.PlayScreen.GuestAccountMessage.playstation.text"	"Log in to PlayStation® to see what's here."	"Original Translation
 zh_CN: 登录至 PlayStation™Network 查看此处的内容。
-zh_TW: 登入 PlayStation™Network 以查看這裡有什麼。"	"登录到PlayStation™Network以查看此处的内容。"
+zh_TW: 登入 PlayStation™Network 以查看這裡有什麼。"	""
 "hbui.PlayScreen.PlatformMultiplayerDisabledMessage.text"	"Access these and other social features by enabling multiplayer in your account."	"Original Translation
 zh_CN: 在你的账号中启用多人游戏，访问上述及其他社交功能。
 zh_TW: 透過在你的帳號中啟用多人遊戲，來存取這些和其他社交功能。"	"请在你的账户中启用多人游戏以访问该功能及其他社交功能。"
-"hbui.PlayScreen.PlatformMultiplayerDisabledMessage.textForPlayStation"	"Communication features are disabled in your PlayStation™Network account. Access communication features by enabling it in your PlayStation™Network account."	"Original Translation
+"hbui.PlayScreen.PlatformMultiplayerDisabledMessage.textForPlayStation"	"Communication features are disabled in your account on PlayStation®. Access communication features by enabling it in your account on PlayStation®."	"Original Translation
 zh_CN: 通信功能已在 PlayStation™Network 账号中禁用。请在 PlayStation™Network 账号中启用通信功能进行访问。
-zh_TW: PlayStation™Network 帳號已停用通訊功能。請在 PlayStation™Network 帳戶中啟用通訊功能。"	"社交功能在你的PlayStation™Network账户中已被禁用。请在你的PlayStation™Network账户中启用社交功能。"
+zh_TW: PlayStation™Network 帳號已停用通訊功能。請在 PlayStation™Network 帳戶中啟用通訊功能。"	""
 "hbui.PlayScreen.PlatformMultiplayerDisabledMessage.title"	"You shall not pass"	"Original Translation
 zh_CN: 你不能通过
 zh_TW: 休想過去"	"你不能通过"
@@ -23605,9 +23668,9 @@ zh_TW: 你需要 Microsoft 帳戶才能在 Realms 上遊玩。"	"你需要登录
 "hbui.PlayScreen.guestAccountMessage.realmsNoPlatformAccountNintendo"	"You need a Nintendo Account to play on Realms"	"Original Translation
 zh_CN: 你需要一个 Nintendo 账号才能在 Realms 上游玩
 zh_TW: 您需要 Nintendo帳號才能在 Realms 遊玩"	"你需要登录到Nintendo账户才能在Realm上进行游戏"
-"hbui.PlayScreen.guestAccountMessage.realmsNoPlatformAccountPlaystation"	"You need a PlayStation™Network account to play on Realms"	"Original Translation
+"hbui.PlayScreen.guestAccountMessage.realmsNoPlatformAccountPlaystation"	"You need an account on PlayStation® to play on Realms"	"Original Translation
 zh_CN: 您需要一个 PlayStation™Network 账号才能在 Realms 上游玩
-zh_TW: 你需要 PlayStation™Network 帳號才能在 Realms 上遊玩"	"你需要登录到PlayStation™Network账户才能在Realm上进行游戏"
+zh_TW: 你需要 PlayStation™Network 帳號才能在 Realms 上遊玩"	""
 "hbui.PlayScreen.guestAccountMessage.realmsPlaystationGuest"	"You need a Microsoft account to play on Realms."	"Original Translation
 zh_CN: 您需要一个 Microsoft 账号才能在 Realms 上游玩。
 zh_TW: 你需要 Microsoft 帳號才能在 Realms 上遊玩。"	"你需要登录到Microsoft账户才能在Realm上进行游戏。"
@@ -23620,9 +23683,9 @@ zh_TW: 你需要帳號才能在伺服器上遊玩。"	"你需要登录到Microso
 "hbui.PlayScreen.guestAccountMessage.serversNoPlatformAccountNintendo"	"You need a Nintendo Account to play on servers"	"Original Translation
 zh_CN: 你需要一个 Nintendo 账号才能在服务器上游玩
 zh_TW: 您需要 Nintendo帳號才能在伺服器上遊玩"	"你需要登录到Nintendo账户才能在服务器上进行游戏"
-"hbui.PlayScreen.guestAccountMessage.serversNoPlatformAccountPlaystation"	"You need a PlayStation™Network account to play on servers"	"Original Translation
+"hbui.PlayScreen.guestAccountMessage.serversNoPlatformAccountPlaystation"	"You need an account on PlayStation® to play on servers"	"Original Translation
 zh_CN: 您需要一个 PlayStation™Network 账号才能在服务器上游玩
-zh_TW: 你需要 PlayStation™Network 帳號才能在伺服器上遊玩"	"你需要登录到PlayStation™Network账户才能在服务器上进行游戏"
+zh_TW: 你需要 PlayStation™Network 帳號才能在伺服器上遊玩"	""
 "hbui.PlayScreen.guestAccountMessage.serversPlaystationGuest"	"You need a Microsoft account and to play on servers."	"Original Translation
 zh_CN: 您需要一个 Microsoft 账号并且在服务器上游玩。
 zh_TW: 你需要 Microsoft 帳號才能在伺服器上遊玩。"	"你需要登录到Microsoft账户才能在服务器上进行游戏。"
@@ -24922,9 +24985,9 @@ zh_TW: 更衣室"	"更衣室"
 "hbui.PlayerCard.friendOfFriendPlaying"	"Mutual friend playing"	"Original Translation
 zh_CN: 共同好友正在游玩
 zh_TW: 共同的好友遊玩"	"好友的好友正在游戏"
-"hbui.PlayerCard.friendOfFriendPlaying.playstation"	"PSN™ - Mutual friend playing"	"Original Translation
+"hbui.PlayerCard.friendOfFriendPlaying.playstation"	"PlayStation® - Mutual friend playing"	"Original Translation
 zh_CN: PSN™ - 共同好友正在游玩
-zh_TW: PSN™ - 共同好友遊玩"	"PSN™ - 好友的好友正在游戏"
+zh_TW: PSN™ - 共同好友遊玩"	""
 "hbui.PlayerCard.friendsButton"	"Friends"	"Original Translation
 zh_CN: 好友
 zh_TW: 好友"	"好友"
@@ -24946,9 +25009,9 @@ zh_TW: 離線"	"离线"
 "hbui.PlayerCard.online"	"Online"	"Original Translation
 zh_CN: 在线
 zh_TW: 線上"	"在线"
-"hbui.PlayerCard.online.playstation"	"Online on PSN™"	"Original Translation
+"hbui.PlayerCard.online.playstation"	"Online on PlayStation®"	"Original Translation
 zh_CN: PSN™ 在线
-zh_TW: 在 PSN™ 上連線"	"PSN™在线"
+zh_TW: 在 PSN™ 上連線"	""
 "hbui.PlayerCard.operator"	"Operator"	"Original Translation
 zh_CN: 操作员
 zh_TW: 操作者"	"管理员"
@@ -25009,9 +25072,9 @@ zh_TW: 刪除"	"删除"
 "hbui.PlayerListItem.friendOfFriendPlaying"	"Mutual friend playing"	"Original Translation
 zh_CN: 共同好友正在游玩
 zh_TW: 共同的好友遊玩"	"好友的好友正在游戏"
-"hbui.PlayerListItem.friendOfFriendPlaying.playstation"	"PSN™ - Mutual friend playing"	"Original Translation
+"hbui.PlayerListItem.friendOfFriendPlaying.playstation"	"PlayStation® - Mutual friend playing"	"Original Translation
 zh_CN: PSN™ - 共同好友正在游玩
-zh_TW: PSN™ - 共同好友遊玩"	"PSN™ - 好友的好友正在游戏"
+zh_TW: PSN™ - 共同好友遊玩"	""
 "hbui.PlayerListItem.friends"	"Friends"	"Original Translation
 zh_CN: 好友
 zh_TW: 好友"	"好友"
@@ -25129,9 +25192,9 @@ zh_TW: 離線"	"离线"
 "hbui.PlayerListItem.online"	"Online"	"Original Translation
 zh_CN: 在线
 zh_TW: 線上"	"在线"
-"hbui.PlayerListItem.online.playstation"	"Online on PSN™"	"Original Translation
+"hbui.PlayerListItem.online.playstation"	"Online on PlayStation®"	"Original Translation
 zh_CN: PSN™ 在线
-zh_TW: 在 PSN™ 上連線"	"PSN™在线"
+zh_TW: 在 PSN™ 上連線"	""
 "hbui.PlayerListItem.operator"	"Operator"	"Original Translation
 zh_CN: 操作员
 zh_TW: 操作者"	"管理员"
@@ -25447,9 +25510,8 @@ zh_TW: 訪客"	"访客"
 "hbui.PlayerPermissionsRoute.title"	"Player Permissions for %1$s"	"Original Translation
 zh_CN: %1$s 的玩家权限
 zh_TW: %1$s 的玩家權限"	"%1$s的玩家权限"
-"hbui.PlayerTag.hint"	"Press to access player profile"	"Original Translation
-zh_CN: 按下以访问玩家档案
-zh_TW: 按下以存取玩家個人檔案"	"点击以访问玩家档案"
+"hbui.PlayerTag.hint.multi"	"Press to access player profile. Move up or down to select a different player. Move right for timeline data for this player."	"Original Translation"	""
+"hbui.PlayerTag.hint.single"	"Press to access player profile. Move right for timeline data for this player."	"Original Translation"	""
 "hbui.PlayerTag.role"	"Button"	"Original Translation
 zh_CN: 按钮
 zh_TW: 按鈕"	"按钮"
@@ -25549,9 +25611,9 @@ zh_TW: 更多選項"	"更多选项"
 "hbui.PreStartScreen.platformSignIn.body.nsa"	"Sign in to your Nintendo Account to create a link to this console, access online services, and collect My Nintendo points."	"Original Translation
 zh_CN: 登录 Nintendo 账号以关联此主机、访问在线服务并领取 My Nintendo 积分。
 zh_TW: 登入 Nintendo 帳號，將帳戶連結至這台主機、使用線上服務，並獲得 My Nintendo 點數。"	"登录你的Nintendo账户以关联此主机、访问在线服务并收集My Nintendo积分。"
-"hbui.PreStartScreen.platformSignIn.body.psn"	"Sign in to the PlayStation™Network to play online with friends, access social features, and discover games from the store."	"Original Translation
+"hbui.PreStartScreen.platformSignIn.body.psn"	"Sign in to PlayStation® to play online with friends, access social features, and discover games from the store."	"Original Translation
 zh_CN: 登录 PlayStation™Network，与好友在线游玩，体验社交功能，并在商店发现新游戏。
-zh_TW: 登入 PlayStation™Network，即可與好友線上遊玩、使用社交功能，並探索商店中的遊戲。"	"登录PlayStation™Network与好友在线游戏、使用社交功能，并从商店发现游戏。"
+zh_TW: 登入 PlayStation™Network，即可與好友線上遊玩、使用社交功能，並探索商店中的遊戲。"	""
 "hbui.PreStartScreen.platformSignIn.buttons.enumeration"	"%1$s of %2$s"	"Original Translation
 zh_CN: 第 %1$s 个，共 %2$s 个
 zh_TW: %1$s/%2$s"	"第%1$s个，共%2$s个"
@@ -25567,9 +25629,9 @@ zh_TW: 登入中"	"正在登录"
 "hbui.PreStartScreen.platformSignIn.title.nsa"	"Nintendo Account"	"Original Translation
 zh_CN: Nintendo 账号
 zh_TW: Nintendo 帳號"	"Nintendo账户"
-"hbui.PreStartScreen.platformSignIn.title.psn"	"PlayStation™Network"	"Original Translation
+"hbui.PreStartScreen.platformSignIn.title.psn"	"PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network
-zh_TW: PlayStation™Network"	"PlayStation™Network"
+zh_TW: PlayStation™Network"	""
 "hbui.PreStartScreen.screenSize.buttons.enumeration"	"%1$s of %2$s"	"Original Translation
 zh_CN: 第 %1$s 个，共 %2$s 个
 zh_TW: %1$s/%2$s"	"第%1$s个，共%2$s个"
@@ -25783,9 +25845,9 @@ zh_TW: 總覽"	"概览"
 "hbui.ProfileRoute.platformOnlyProfileErrorMessage"	"Player profiles require a Microsoft account."	"Original Translation
 zh_CN: 玩家档案需要一个 Microsoft 账户。
 zh_TW: 玩家個人資料需要有 Microsoft 帳戶。"	"玩家档案需要登录到Microsoft账户。"
-"hbui.ProfileRoute.playStationAccount"	"PlayStation™Network"	"Original Translation
+"hbui.ProfileRoute.playStationAccount"	"PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network
-zh_TW: PlayStation™Network"	"PlayStation™Network"
+zh_TW: PlayStation™Network"	""
 "hbui.ProfileRoute.profileUnavailableErrorTitle"	"Profile Unavailable"	"Original Translation
 zh_CN: 档案不可用
 zh_TW: 設定檔不可用"	"玩家档案不可用"
@@ -26038,6 +26100,66 @@ zh_TW: 此邀請已失效。"	"此邀请已失效。"
 "hbui.Realms.InviteExpiredModals.ok"	"Ok"	"Original Translation
 zh_CN: 好的
 zh_TW: 確定"	"确定"
+"hbui.Realms.InviteLinks.DeleteModal.body"	"This will remove the invite link from the Realm. Anyone who has already joined will stay, but no one new can join using this link."	"Original Translation"	""
+"hbui.Realms.InviteLinks.DeleteModal.cancel"	"Cancel"	"Original Translation"	""
+"hbui.Realms.InviteLinks.DeleteModal.title"	"Delete confirmation"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.activate"	"Activate link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.activateDescription"	"Activate this link to allow people to join with it."	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.deactivatedBanner"	"This link is currently deactivated."	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expiration.day"	"1 day"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expiration.halfDay"	"12 hours"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expiration.halfHour"	"30 min"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expiration.hour"	"1 hour"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expiration.quarterDay"	"6 hours"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expiration.week"	"7 days"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expirationDescription"	"Link expires %1$s"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expirationLabel"	"Set expiration date"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expirationPlaceholder"	"Set expiration"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.header"	"%1$s edit link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.inviteLink"	"Invite link:"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.inviteLinkDescription"	"This link will let people join your Realm. You can share it anywhere."	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.inviteLinkDetails"	"Invite link details"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.neverExpire"	"Set link to never expire"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.saving"	"Saving"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.share"	"Share"	"Original Translation"	""
+"hbui.Realms.InviteLinks.Options.editLink"	"Edit link settings"	"Original Translation"	""
+"hbui.Realms.InviteLinks.Options.shareLink"	"Share link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.activeLinks"	"Active links"	"Original Translation"	""
+"hbui.Realms.InviteLinks.copied"	"Invite link copied to your clipboard."	"Original Translation"	""
+"hbui.Realms.InviteLinks.copyLink"	"Copy link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.createLink"	"Create new link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.dateTime"	"%1$s, %2$s %3$s at %4$s"	"Original Translation"	""
+"hbui.Realms.InviteLinks.deactivated"	"Deactivated"	"Original Translation"	""
+"hbui.Realms.InviteLinks.deleteLink"	"Delete link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.deleted"	"Invite link deleted"	"Original Translation"	""
+"hbui.Realms.InviteLinks.edit"	"Edit"	"Original Translation"	""
+"hbui.Realms.InviteLinks.emptyText"	"You can add up to %1$s invite links and share them so people can join your Realm."	"Original Translation"	""
+"hbui.Realms.InviteLinks.emptyTitle"	"No invite links found"	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.createBody"	"There was an error adding a link to this Realm, please try again."	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.createTitle"	"Error adding link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.deleteBody"	"There was an error deleting this link, please try again."	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.deleteTitle"	"Error deleting link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.updateBody"	"There was an error updating this link, please try again."	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.updateTitle"	"Error updating link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.expired"	"Expired %1$s"	"Original Translation"	""
+"hbui.Realms.InviteLinks.expires"	"Expires %1$s"	"Original Translation"	""
+"hbui.Realms.InviteLinks.header"	"%1$s invite links (%2$s/%3$s)"	"Original Translation"	""
+"hbui.Realms.InviteLinks.inactiveLinks"	"Inactive links"	"Original Translation"	""
+"hbui.Realms.InviteLinks.linkOptions"	"Link options"	"Original Translation"	""
+"hbui.Realms.InviteLinks.maxLinksReached"	"You have reached the maximum number of invite links. You must remove an existing link before adding a new one."	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.actionsHint"	"Use arrow right for additional actions"	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.copyHint"	"Copy the link to share it"	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.disabled"	"Disabled"	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.editHint"	"Press to edit invite link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.group"	"Group"	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.list"	"List"	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.lowercase"	"Lowercase"	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.uppercase"	"Uppercase"	"Original Translation"	""
+"hbui.Realms.InviteLinks.neverExpires"	"Never expires"	"Original Translation"	""
+"hbui.Realms.InviteLinks.shareText"	"Come join me in this Realm!"	"Original Translation"	""
+"hbui.Realms.InviteLinks.shareTitle"	"Realms Invitation"	"Original Translation"	""
+"hbui.Realms.InviteLinks.timeAM"	"%1$s:%2$sam"	"Original Translation"	""
+"hbui.Realms.InviteLinks.timePM"	"%1$s:%2$spm"	"Original Translation"	""
 "hbui.Realms.JoinRealmModals.fetchRealmInProgress"	"Fetching Realm"	"Original Translation
 zh_CN: 正在提取 Realm 信息
 zh_TW: 正在擷取 Realm"	"正在提取Realm"
@@ -26128,18 +26250,18 @@ zh_TW: 重設所有玩家權限"	"重置所有玩家权限"
 "hbui.Realms.Modals.RealmRestartRequired.playersOnline"	"Online"	"Original Translation
 zh_CN: 在线
 zh_TW: 線上"	"在线"
-"hbui.Realms.Modals.SaveSettingsWarningModal.restart"	"Restart now"	"Original Translation
+"hbui.Realms.Modals.SaveSettingsWarningModal.restart"	"Restart"	"Original Translation
 zh_CN: 立刻重新启动
-zh_TW: 立即重新啟動"	"立即重启"
+zh_TW: 立即重新啟動"	""
 "hbui.Realms.Modals.SaveSettingsWarningModal.restartWarning"	"Some of the changes you made require the Realm to restart. Anyone currently playing will be temporarily disconnected."	"Original Translation
 zh_CN: 你所做的某些更改需要重新启动 Realm 才能生效。当前正在游戏的玩家将会暂时断开连接。
 zh_TW: 部分變更需重新啟動 Realm 才能生效。目前線上的玩家將暫時斷線。"	"你所做的部分更改需要重启Realm才能生效。正在游戏中的玩家将会暂时断开连接。"
-"hbui.Realms.Modals.SaveSettingsWarningModal.title"	"Realm restart required"	"Original Translation
+"hbui.Realms.Modals.SaveSettingsWarningModal.title"	"Restart Realm?"	"Original Translation
 zh_CN: 需要重新启动 Realm
-zh_TW: 需重新啟動 Realm"	"需要重启Realm"
-"hbui.Realms.Modals.SaveSettingsWarningModal.undo"	"Undo change"	"Original Translation
+zh_TW: 需重新啟動 Realm"	""
+"hbui.Realms.Modals.SaveSettingsWarningModal.undo"	"Undo"	"Original Translation
 zh_CN: 撤消更改
-zh_TW: 復原變更內容"	"撤销更改"
+zh_TW: 復原變更內容"	""
 "hbui.Realms.RealmsHub.Banner.RealmsClosed"	"Realm is temporarily closed. Re-open in Realm Settings."	"Original Translation
 zh_CN: Realm 已暂时关闭。在 Realm 设置中重新打开。
 zh_TW: Realm 暫時關閉。請於 Realm 設定中重新開啟。"	"Realm已暂时关闭。请在Realm设置中重新打开。"
@@ -26560,9 +26682,6 @@ zh_TW: 關閉 Realm？"	"关闭Realm？"
 "hbui.Realms.RealmsHub.Settings.Server.CloseRealm.Button.Close"	"Temporarily close Realm"	"Original Translation
 zh_CN: 暂时关闭 Realm
 zh_TW: 暫時關閉 Realm"	"暂时关闭Realm"
-"hbui.Realms.RealmsHub.Settings.Server.Dropdown.Description"	"Changes to server region will be applied on next restart of the server."	"Original Translation
-zh_CN: 服务器区域的更改将在服务器下一次重新启动时应用。
-zh_TW: 伺服器區域變更將於下次伺服器重啟時生效。"	"对服务器地区的更改将会在下次重启服务器时应用。"
 "hbui.Realms.RealmsHub.Settings.Server.Dropdown.Title"	"Server region preference"	"Original Translation
 zh_CN: 服务器区域首选项
 zh_TW: 伺服器區域喜好設定"	"服务器地区偏好"
@@ -26860,9 +26979,8 @@ zh_TW: 這些設定僅套用至您在此 Realm 的個人體驗。"	"对于此Rea
 "hbui.Realms.RealmsHub.Settings.warnings.SetByOwner"	"These settings are set by the owner and apply to all members of this Realm."	"Original Translation
 zh_CN: 这些设置由所有者设置，并应用于此 Realm 的所有成员。
 zh_TW: 這些設定由擁有者指定，並適用於此 Realm 所有成員。"	"这些设置由Realm所有者设置，并应用于此Realm的所有成员。"
-"hbui.Realms.RealmsHub.SlotsScreen.Accordion.description"	"Edit world to manage resource and behavior packs."	"Original Translation
-zh_CN: 编辑世界以管理资源包和行为包。
-zh_TW: 編輯世界以管理資源與行為套件。"	"编辑世界以管理资源包和行为包。"
+"hbui.Realms.RealmsHub.SlotsScreen.Accordion.description.empty"	"Edit world to manage resource and behavior packs."	"Original Translation"	""
+"hbui.Realms.RealmsHub.SlotsScreen.Accordion.description.withPacks"	"Manage packs below"	"Original Translation"	""
 "hbui.Realms.RealmsHub.SlotsScreen.Accordion.header"	"Active packs"	"Original Translation
 zh_CN: 已激活的包
 zh_TW: 啟用中的套件"	"启用的包"
@@ -26878,9 +26996,8 @@ zh_TW: 此世界尚未套用任何套件"	"此世界没有应用任何包"
 "hbui.Realms.RealmsHub.SlotsScreen.Accordion.narrationHintNoPacks.canEdit"	"There are no packs applied to this world . Edit world to manage resource and behavior packs"	"Original Translation
 zh_CN: 当前世界未应用任何包。编辑世界以管理资源包和行为包
 zh_TW: 此世界尚未套用任何套件。編輯世界以管理資源與行為套件"	"此世界没有应用任何包。编辑世界以管理资源包和行为包"
-"hbui.Realms.RealmsHub.SlotsScreen.Accordion.onExpandNarrationHint"	"Navigate down to access active packs"	"Original Translation
-zh_CN: 向下导航以访问已激活的包
-zh_TW: 向下導覽以存取啟用中的套件"	"向下浏览访问启用的包"
+"hbui.Realms.RealmsHub.SlotsScreen.Accordion.onExpandNarrationHint.empty"	"There are no packs applied to this world . Edit world to manage resource and behavior packs"	"Original Translation"	""
+"hbui.Realms.RealmsHub.SlotsScreen.Accordion.onExpandNarrationHint.withPacks"	"Navigate down to access active packs"	"Original Translation"	""
 "hbui.Realms.RealmsHub.SlotsScreen.AccordionItem.behavior"	"Behavior"	"Original Translation
 zh_CN: 行为
 zh_TW: 行為"	"行为包"
@@ -27652,9 +27769,9 @@ zh_TW: 隊伍無法跟隨"	"队伍无法跟随"
 "hbui.RealmsMultiplayerPrivilegeBlockedModal.Platform_NintendoSwitch"	"You cannot play online multiplayer because of a Parental Control restriction. View and manage your multiplayer settings with “Communicating With Others” in the Parental Controls."	"Original Translation
 zh_CN: 由于家长监护设置的限制，你无法进行在线多人游戏。使用家长监护设置中的“与他人交流”查看并管理你的多人游戏设置。
 zh_TW: 由於有「家長監護設定」的限制，因此你無法玩線上多人遊戲。請在「家長監護設定」的「可與他人通訊」中檢視和管理你的多人遊戲設定。"	"由于家长控制限制，你无法进行在线多人游戏。请在家长控制中查看并管理多人游戏设置的“与他人交流”。"
-"hbui.RealmsMultiplayerPrivilegeBlockedModal.Platform_PlayStation"	"Communication features are disabled in your PlayStation™Network account. Access communication features by enabling it in your PlayStation™Network account."	"Original Translation
+"hbui.RealmsMultiplayerPrivilegeBlockedModal.Platform_PlayStation"	"Communication features are disabled in your account on PlayStation®. Access communication features by enabling it in your account on PlayStation®."	"Original Translation
 zh_CN: 通信功能已在 PlayStation™Network 账号中禁用。请在 PlayStation™Network 账号中启用通信功能进行访问。
-zh_TW: PlayStation™Network的帳戶已停用通訊功能。請在 PlayStation™Network的帳戶中啟用通訊功能。"	"社交功能在你的PlayStation™Network账户中已被禁用。请在你的PlayStation™Network账户中启用社交功能。"
+zh_TW: PlayStation™Network的帳戶已停用通訊功能。請在 PlayStation™Network的帳戶中啟用通訊功能。"	""
 "hbui.RealmsMultiplayerPrivilegeBlockedModal.getHelp"	"Get help fixing this"	"Original Translation
 zh_CN: 获取关于解决此问题的帮助
 zh_TW: 取得修復此問題的說明"	"获取帮助以修复此问题"
@@ -29845,6 +29962,12 @@ zh_TW: 畫面照片相簿"	"截图库"
 "hbui.RealmsStoryCommentsRoute.header"	"%1$s Comments: World Title"	"Original Translation
 zh_CN: %1$s 评论：世界名称
 zh_TW: %1$s 留言：世界冠軍"	"%1$s评论：世界名称"
+"hbui.RealmsTerms.Core"	"Realms is a subscription for a personal Realms server, and if applicable includes additional content and features, to be used with supported versions of Minecraft (game is required and sold separately).  An active subscription is required to use your personal Realms server, and any applicable additional content and features. Service, content, features, availability, requirements, and performance vary over time, by region, by Realms subscription plan, by platform and by device, and may change or be retired. Play on console requires a platform specific online subscription (sold separately). For recurring subscriptions, and for promotional trials (if any) after the trial period: subscription automatically continues to be charged at the then-current regular price (subject to change; plus applicable taxes) unless cancelled. Discounts are based on retail price, are not combinable with other offers, and are not redeemable for cash.\n\nBy subscribing you are authorizing recurring payments at the intervals you selected, until cancelled or recurring billing is turned off. To stop being charged, cancel your subscription or turn off recurring billing on the platform from which you originally subscribed, before the next billing date.  If your subscription terminates or a content item is removed from the catalog, e.g., Marketplace Pass catalog, (if content is included in your subscription), you must reactivate your subscription or buy the content separately to continue using it.  Charges may be increased with at least 30 days notice. This does not affect your additional rights under applicable law. If a third party console platform or a mobile app store platform is billing you for your subscription, contact them for information about billing, cancellation, and refunds.\n\nPlease back up your Worlds; once you apply Add-ons to your World(s), you may experience bugs if the Add-ons are removed from the catalog or due to expiration of your subscription. If your subscription is inactive for more than 18 months, Microsoft may permanently delete your Realm’s data. Realms requires continuous Internet access, download(s) (sufficient storage, broadband, and ISP fees apply) and a Microsoft account. If you play Minecraft through Game Pass, Realms is a separate subscription, so if your Game Pass subscription terminates, you must reactivate your Game Pass subscription or purchase Minecraft separately to continue using Realms. Subject to the Minecraft EULA, Microsoft Services Agreement, and Microsoft Privacy Statement.\n\nMinecraft Bedrock & Java Edition cross-play is not supported."	"Original Translation
+zh_CN: Realms 是个人 Realms 服务器的订阅，如果适用，则包括其他内容和功能，用于受支持的 Minecraft 版本（游戏是必需项，单独出售）。 使用个人 Realms 服务器以及任何适用的其他内容和功能需要有效的订阅。服务、内容、功能、可用性、要求和性能随时间、区域、Realms 订阅计划、平台和设备而异，并且可能会更改或停用。在主机上玩游戏需要特定于平台的在线订阅（单独出售）。对于定期订阅和试用期后的促销试用版（如果有）：除非取消，否则会自动继续按当时的常规价格（可能会更改；外加适用税款）向订阅收费。折扣基于零售价格，不与其他优惠一起使用，无法兑换现金。\n\n通过订阅，你将按所选间隔授权定期付款，直到取消或定期计费关闭。要停止收费，请在下一个计费日期之前取消订阅或在最初订阅的平台上关闭定期计费。 如果订阅终止或内容项从目录中删除，例如 Marketplace Pass 目录（如果订阅中包含内容），则必须重新激活订阅或单独购买内容才能继续使用。 费用可能会提高，至少提前 30 天通知。这不会影响适用法律下的其他权利。如果第三方主机平台或移动应用商店平台向你收取订阅费用，请与他们联系以获取有关计费、取消和退款的信息。\n\n请备份世界；将加载项应用到世界后，如果加载项从目录中删除或订阅过期，则可能会遇到 bug。如果订阅处于非活动状态超过 18 个月，则 Microsoft 可能会永久删除 Realm 数据。Realms 需要持续的 Internet 访问、下载（应用足够的存储空间、宽带和 ISP 费用）和 Microsoft 帐户。如果通过 Game Pass 玩《我的世界》，则 Realms 是单独订阅，因此，如果 Game Pass 订阅终止，则必须重新激活 Game Pass 订阅或单独购买《我的世界》才能继续使用 Realms。受《我的世界》EULA、Microsoft 服务协议和Microsoft 隐私声明的约束。\n\n不支持《我的世界：基岩版》和 Java 版跨平台游戏。
+zh_TW: Realms 是個人 Realms 伺服器的訂閱，如果適用，則包含其他內容和功能，以與支援的 Minecraft 版本一起使用 (需要遊戲並另行購買)。 需要有效的訂閱才能使用您的個人 Realms 伺服器，以及任何適用的額外內容與功能。服務、內容、功能、可用性、需求和績效會隨著時間、地區、Realms 訂閱方案、平台和裝置而不同，而且可能會變更或淘汰。在主機上玩遊戲需要平台特定的線上訂閱 (需另行購買)。對於週期性訂閱，以及試用期後促銷試用版 (如果有的話): 除非取消，否則訂閱會自動以當時一般價格 (可能有所變更；加上適用稅金) 繼續收費。折扣是以零售價格為基礎，不可與其他優惠同時使用，且無法兌換現金。\n\n一旦訂閱，您即會以您選取的間隔授權定期付款，直到取消或週期性計費關閉。若要停止收費，請取消您的訂閱，或在下次計費日期之前，在您原先訂閱的平台上關閉週期性計費。 如果您的訂閱終止或內容項目 (例如 Marketplace Pass 目錄) 中移除 (如果您的訂閱包含內容)，您必須重新啟用訂閱或另行購買內容，以繼續使用。 在至少 30 天通知後，費用可能會增加。這不會影響您根據適用法律享有的其他權利。如果第三方控制台平台或行動應用程式商店平台正在針對您的訂閱計費，請聯絡他們以了解帳單、取消和退款的資訊。\n\n請備份您的世界;一旦將附加元件應用至您的世界，如果附加元件從目錄移除或因訂閱到期而遇到錯誤。如果您的訂閱停用達 18 個月以上，Microsoft 可能會永久刪除您的 Realm‘s 資料。Realms 需要持續存取因特網、下載 (需要足夠的儲存空間、寬頻和 ISP 費用) 以及 Microsoft 帳戶。如果您透過 Game Pass 玩 Minecraft，Realms 是個別的訂閱，因此如果您的 Game Pass 訂閱終止，您必須重新啟用 Game Pass 訂閱或另外購買 Minecraft，以繼續使用 Realms。同意 Microsoft EULA、Microsoft 服務合約和 Microsoft 隱私權聲明。\n\n不支援 Minecraft Bedrock 和 Java Edition 跨平台遊戲。"	""
+"hbui.RealmsTerms.Plus"	"Realms is a subscription for a personal Realms server, and if applicable includes additional content and features, to be used with supported versions of Minecraft (game is required and sold separately).  An active subscription is required to use your personal Realms server, and any applicable additional content and features. Service, content, features, availability, requirements, and performance vary over time, by region, by Realms subscription plan, by platform and by device, and may change or be retired. Play on console requires a platform specific online subscription (sold separately). For recurring subscriptions, and for promotional trials (if any) after the trial period: subscription automatically continues to be charged at the then-current regular price (subject to change; plus applicable taxes) unless cancelled. Discounts are based on retail price, are not combinable with other offers, and are not redeemable for cash.\n\nBy subscribing you are authorizing recurring payments at the intervals you selected, until cancelled or recurring billing is turned off. To stop being charged, cancel your subscription or turn off recurring billing on the platform from which you originally subscribed, before the next billing date.  If your subscription terminates or a content item is removed from the catalog, e.g., Marketplace Pass catalog, (if content is included in your subscription), you must reactivate your subscription or buy the content separately to continue using it.  Charges may be increased with at least 30 days notice. This does not affect your additional rights under applicable law. If a third party console platform or a mobile app store platform is billing you for your subscription, contact them for information about billing, cancellation, and refunds.\n\nPlease back up your Worlds; once you apply Add-ons to your World(s), you may experience bugs if the Add-ons are removed from the catalog or due to expiration of your subscription. If your subscription is inactive for more than 18 months, Microsoft may permanently delete your Realm’s data. Realms requires continuous Internet access, download(s) (sufficient storage, broadband, and ISP fees apply) and a Microsoft account. If you play Minecraft through Game Pass, Realms is a separate subscription, so if your Game Pass subscription terminates, you must reactivate your Game Pass subscription or purchase Minecraft separately to continue using Realms. Subject to the Minecraft EULA, Microsoft Services Agreement, and Microsoft Privacy Statement.\n\nMinecraft Bedrock & Java Edition cross-play is not supported."	"Original Translation
+zh_CN: Realms 是个人 Realms 服务器的订阅，如果适用，则包括其他内容和功能，用于受支持的 Minecraft 版本（游戏是必需项，单独出售）。 使用个人 Realms 服务器以及任何适用的其他内容和功能需要有效的订阅。服务、内容、功能、可用性、要求和性能随时间、区域、Realms 订阅计划、平台和设备而异，并且可能会更改或停用。在主机上玩游戏需要特定于平台的在线订阅（单独出售）。对于定期订阅和试用期后的促销试用版（如果有）：除非取消，否则会自动继续按当时的常规价格（可能会更改；外加适用税款）向订阅收费。折扣基于零售价格，不与其他优惠一起使用，无法兑换现金。\n\n通过订阅，你将按所选间隔授权定期付款，直到取消或定期计费关闭。要停止收费，请在下一个计费日期之前取消订阅或在最初订阅的平台上关闭定期计费。 如果订阅终止或内容项从目录中删除，例如 Marketplace Pass 目录（如果订阅中包含内容），则必须重新激活订阅或单独购买内容才能继续使用。 费用可能会提高，至少提前 30 天通知。这不会影响适用法律下的其他权利。如果第三方主机平台或移动应用商店平台向你收取订阅费用，请与他们联系以获取有关计费、取消和退款的信息。\n\n请备份世界；将加载项应用到世界后，如果加载项从目录中删除或订阅过期，则可能会遇到 bug。如果订阅处于非活动状态超过 18 个月，则 Microsoft 可能会永久删除 Realm 数据。Realms 需要持续的 Internet 访问、下载（应用足够的存储空间、宽带和 ISP 费用）和 Microsoft 帐户。如果通过 Game Pass 玩《我的世界》，则 Realms 是单独订阅，因此，如果 Game Pass 订阅终止，则必须重新激活 Game Pass 订阅或单独购买《我的世界》才能继续使用 Realms。受《我的世界》EULA、Microsoft 服务协议和Microsoft 隐私声明的约束。\n\n不支持《我的世界：基岩版》和 Java 版跨平台游戏。
+zh_TW: Realms 是個人 Realms 伺服器的訂閱，如果適用，則包含其他內容和功能，以與支援的 Minecraft 版本一起使用 (需要遊戲並另行購買)。 需要有效的訂閱才能使用您的個人 Realms 伺服器，以及任何適用的額外內容與功能。服務、內容、功能、可用性、需求和績效會隨著時間、地區、Realms 訂閱方案、平台和裝置而不同，而且可能會變更或淘汰。在主機上玩遊戲需要平台特定的線上訂閱 (需另行購買)。對於週期性訂閱，以及試用期後促銷試用版 (如果有的話): 除非取消，否則訂閱會自動以當時一般價格 (可能有所變更；加上適用稅金) 繼續收費。折扣是以零售價格為基礎，不可與其他優惠同時使用，且無法兌換現金。\n\n一旦訂閱，您即會以您選取的間隔授權定期付款，直到取消或週期性計費關閉。若要停止收費，請取消您的訂閱，或在下次計費日期之前，在您原先訂閱的平台上關閉週期性計費。 如果您的訂閱終止或內容項目 (例如 Marketplace Pass 目錄) 中移除 (如果您的訂閱包含內容)，您必須重新啟用訂閱或另行購買內容，以繼續使用。 在至少 30 天通知後，費用可能會增加。這不會影響您根據適用法律享有的其他權利。如果第三方控制台平台或行動應用程式商店平台正在針對您的訂閱計費，請聯絡他們以了解帳單、取消和退款的資訊。\n\n請備份您的世界;一旦將附加元件應用至您的世界，如果附加元件從目錄移除或因訂閱到期而遇到錯誤。如果您的訂閱停用達 18 個月以上，Microsoft 可能會永久刪除您的 Realm‘s 資料。Realms 需要持續存取因特網、下載 (需要足夠的儲存空間、寬頻和 ISP 費用) 以及 Microsoft 帳戶。如果您透過 Game Pass 玩 Minecraft，Realms 是個別的訂閱，因此如果您的 Game Pass 訂閱終止，您必須重新啟用 Game Pass 訂閱或另外購買 Minecraft，以繼續使用 Realms。同意 Microsoft EULA、Microsoft 服務合約和 Microsoft 隱私權聲明。\n\n不支援 Minecraft Bedrock 和 Java Edition 跨平台遊戲。"	""
 "hbui.RealmsUploadWorldRoute.header"	"Select existing world"	"Original Translation
 zh_CN: 选择已有世界
 zh_TW: 選取目前世界"	"选择现有世界"
@@ -30217,15 +30340,6 @@ zh_TW: 無論如何都要檢舉"	"仍然举报"
 "hbui.ReportPlayerRoute.warningTitle"	"Report %1$s?"	"Original Translation
 zh_CN: 是否举报 %1$s？
 zh_TW: 是否要檢舉 %1$s？"	"举报%1$s？"
-"hbui.ReportPlayerRoute.whereReport"	"Where did you observe the bad behavior?"	"Original Translation
-zh_CN: 您在哪里观察到了不好的行为？
-zh_TW: 你在哪裡觀察到了不良行為？"	"你在哪里观察到了不良行为？"
-"hbui.ReportPlayerRoute.whereReportDescription"	"Please let us know where the incident took place. This will help us in researching your case."	"Original Translation
-zh_CN: 请告知我们事件发生的地方。这能帮助我们研究你的案例。
-zh_TW: 請讓我們知道事件發生在哪裡。這將有助於我們研究你的案例。"	"请告知我们事件发生的位置。这有助于我们调查你的案例。"
-"hbui.ReportPlayerRoute.whyReport"	"Why are you reporting %1$s?"	"Original Translation
-zh_CN: 您为什么要举报 %1$s？
-zh_TW: 你為什麼要檢舉 %1$s？"	"你为什么要举报%1$s？"
 "hbui.ReportPlayerRoute.xbox.report.area.chat"	"Chat message"	"Original Translation
 zh_CN: 聊天消息
 zh_TW: 聊天訊息"	"聊天信息"
@@ -30790,18 +30904,6 @@ zh_TW: %1$s 縮圖已更新"	"%1$s缩略图已更新"
 "hbui.Settings.button.narration.role"	"Button"	"Original Translation
 zh_CN: 按钮
 zh_TW: 按鈕"	"按钮"
-"hbui.Settings.feedbackPanel.buttonLabel"	"Give feedback"	"Original Translation
-zh_CN: 提供反馈
-zh_TW: 提供意見回饋"	"提供反馈"
-"hbui.Settings.feedbackPanel.description"	"We would love to hear what you think of this new design. Keep in mind that it's still work in progress and some functionality might be missing"	"Original Translation
-zh_CN: 我们想听听您对这个新设计的意见。请注意新设计还未完工，一些功能可能缺失
-zh_TW: 我們很想聽聽您對這個新設計的看法。請注意，此功能仍在開發中，部分內容可能尚未實裝"	"我们想听听你对这个新设计的意见。请注意新设计还未完工，一些功能可能缺失"
-"hbui.Settings.feedbackPanel.narration.role"	"Button"	"Original Translation
-zh_CN: 按钮
-zh_TW: 按鈕"	"按钮"
-"hbui.Settings.feedbackPanel.title"	"Welcome to design preview!"	"Original Translation
-zh_CN: 欢迎观看设计预览！
-zh_TW: 歡迎來到設計預覽！"	"欢迎来到设计预览！"
 "hbui.Settings.inputBindingButton.captureMode.narration"	"Select input to bind for %1$s"	"Original Translation
 zh_CN: 为 %1$s 选择要绑定的输入
 zh_TW: 為 %1$s 選擇要綁定的輸入"	"为%1$s选择要绑定的输入"
@@ -32122,6 +32224,24 @@ zh_TW: 已使用 %1$s/%2$s"	"已使用%1$s，共%2$s"
 "hbui.StorageIndicator.terabytes"	"%1$sTB"	"Original Translation
 zh_CN: %1$s TB
 zh_TW: %1$sTB"	"%1$sTB"
+"hbui.StorageMigrationModal.allDoneDescription"	"Your files have been copied successfully. Please restart Minecraft."	"Original Translation"	""
+"hbui.StorageMigrationModal.allDoneTitle"	"All done"	"Original Translation"	""
+"hbui.StorageMigrationModal.continueButton"	"Continue"	"Original Translation"	""
+"hbui.StorageMigrationModal.copyingTitle"	"Copying files"	"Original Translation"	""
+"hbui.StorageMigrationModal.errorDescription"	"We couldn't copy all your files. We encountered the following error: (%1$s)."	"Original Translation"	""
+"hbui.StorageMigrationModal.errorTitle"	"Trouble copying files!"	"Original Translation"	""
+"hbui.StorageMigrationModal.exitButton"	"Exit"	"Original Translation"	""
+"hbui.StorageMigrationModal.filesLeft"	"Files left: %1$s"	"Original Translation"	""
+"hbui.StorageMigrationModal.freeUpSpace"	"Please free up at least %1$s to continue."	"Original Translation"	""
+"hbui.StorageMigrationModal.gatheringInformation"	"Gathering information..."	"Original Translation"	""
+"hbui.StorageMigrationModal.newLocationDescription"	"We need to copy your files to a different location on your device."	"Original Translation"	""
+"hbui.StorageMigrationModal.newLocationTitle"	"New storage location"	"Original Translation"	""
+"hbui.StorageMigrationModal.outOfSpaceDescription"	"You don't have enough free space to copy your files to a new location."	"Original Translation"	""
+"hbui.StorageMigrationModal.outOfSpaceTitle"	"Not enough free space"	"Original Translation"	""
+"hbui.StorageMigrationModal.progress"	"%1$s / %2$s"	"Original Translation"	""
+"hbui.StorageMigrationModal.retryButton"	"Retry"	"Original Translation"	""
+"hbui.StorageMigrationModal.startCopyingButton"	"Start copying files"	"Original Translation"	""
+"hbui.StorageMigrationModal.totalFileSize"	"Total file size: %1$s"	"Original Translation"	""
 "hbui.Switch.elementType"	"Switch"	"Original Translation
 zh_CN: 开关
 zh_TW: 開關"	"开关"
@@ -32344,6 +32464,8 @@ zh_TW: %1$s/%2$s"	"第%1$s个，共%2$s个"
 "hbui.Timeline.fromTo"	"Between %1$s and %2$s"	"Original Translation
 zh_CN: 介于 %1$s 和 %2$s 之间
 zh_TW: 介於 %1$s 和 %2$s 之間"	"%1$s至%2$s之间"
+"hbui.Timeline.hint.multi"	"Move right for the next day, or up or down to select a different player row on this day."	"Original Translation"	""
+"hbui.Timeline.hint.single"	"Move right for the next day"	"Original Translation"	""
 "hbui.Timeline.month00"	"January"	"Original Translation
 zh_CN: 一月
 zh_TW: 一月"	"1月"
@@ -32875,9 +32997,9 @@ zh_TW: 您死亡了！"	"你死了！"
 "hbui.gamma.buttons.enumeration"	"%1$s of %2$s"	"Original Translation
 zh_CN: 第 %1$s 个，共 %2$s 个
 zh_TW: %1$s/%2$s"	"第%1$s个，共%2$s个"
-"hbui.gamma.captionLong"	"Use the slider to adjust brightness until the image is clearly visible."	"Original Translation
+"hbui.gamma.captionLong"	"Adjust the slider until you can barely see the darkest image."	"Original Translation
 zh_CN: 使用滑块调整亮度，直到图像清晰可见。
-zh_TW: 使用滑桿調整亮度，直到影像變清楚。"	"使用滑块调整亮度，直到图像清晰可见。"
+zh_TW: 使用滑桿調整亮度，直到影像變清楚。"	""
 "hbui.gamma.confirmButton"	"Confirm"	"Original Translation
 zh_CN: 确认
 zh_TW: 確認"	"确认"
@@ -33136,9 +33258,6 @@ zh_TW: 鐵護甲、鎖鏈護甲和黃金護甲可以在熔爐中熔煉成鐵塊�
 "howtoplay.armor.text.5.gamepad"	"The Shield will block incoming damage. The Shield can be equipped in the offhand slot as well as the hotbar. Press :_input_key.sneak: or press :_gamepad_stick_right: to toggle block with the Shield."	"Original Translation
 zh_CN: 盾牌可以格挡来袭的伤害。盾牌可以装备在便捷槽位以及热键中。按 :_input_key.sneak: 或按 :_gamepad_stick_right: 可以切换成使用盾牌进行格挡。
 zh_TW: 護盾可以格擋傷害，還可以裝備在副手物品欄以及物品快捷欄。按下 :_input_key.sneak: 按鈕或按 :_gamepad_stick_right: 可切換使用護盾來格擋。"	"盾牌能够抵挡受到的伤害。它可以装备在副手槽或快捷栏中。按下:_input_key.sneak:或:_gamepad_stick_right:切换为盾牌进行格挡。"
-"howtoplay.armor.text.5.gamepad_and_mouse"	"The Shield will block incoming damage. The Shield can be equipped in the offhand slot as well as the hotbar. Press :_input_key.sneak: or press :_gamepad_stick_right:/:_gamepad_stick_left: to toggle block with the Shield."	"Original Translation
-zh_CN: 盾牌会格挡来袭伤害。盾牌既可装备在副手栏，也可放在快捷栏中。按 :_input_key.sneak: 或 :_gamepad_stick_right:/:_gamepad_stick_left: 来切换盾牌的格挡状态。
-zh_TW: 護盾可以格擋傷害，還可以裝備在副手物品欄以及物品快捷欄。按下 :_input_key.sneak: 按鈕或按 :_gamepad_stick_right:/:_gamepad_stick_left: 可切換使用護盾來格擋。"	"盾牌能够抵挡受到的伤害。它可以装备在副手槽或快捷栏中。按下:_input_key.sneak:或:_gamepad_stick_right:/:_gamepad_stick_left:切换为盾牌进行格挡。"
 "howtoplay.armor.text.5.keyboard"	"The Shield will block incoming damage. The Shield can be equipped in the offhand slot as well as the hotbar. Press and hold :_input_key.sneak: to block with the Shield."	"Original Translation
 zh_CN: 盾牌可以格挡来袭的伤害。盾牌可以装备在便捷槽位以及热键中。按住 :_input_key.sneak: 以使用盾牌进行格挡。
 zh_TW: 護盾可以格擋即將到來的傷害。護盾可以裝備在副手物品欄以及物品快捷欄。按住 :_input_key.sneak: 可使用護盾來格擋。"	"盾牌能够抵挡受到的伤害。它可以装备在副手槽或快捷栏中。按住:_input_key.sneak:使用盾牌进行格挡。"
@@ -33682,9 +33801,6 @@ zh_TW: 如果您在創造模式中建立、載入或儲存世界，該世界的�
 "howtoplay.creativeMode.text.4.gamepad"	"To fly when in Creative Mode, press :_input_key.jump: twice quickly. To exit flying, repeat the action. To fly faster, push :_gamepad_stick_left: forward twice in rapid succession while flying. When in flying mode, you can hold down :_input_key.jump: to move up and :_input_key.sneak: to move down."	"Original Translation
 zh_CN: 若要在创造模式下飞行，请快速按两次 :_input_key.jump:。若要退出飞行，请重复上述操作。若要加快飞行，请在飞行期间快速连续按两次 :_gamepad_stick_left:。在飞行模式下时，按住 :_input_key.jump: 可向上移动，按住 :_input_key.sneak: 可向下移动。
 zh_TW: 如要在創造模式中飛行，請快速按 :_input_key.jump: 兩次；如要結束飛行，請重複相同的動作。要加快飛行速度，請在飛行過程中快速往前推動 :_gamepad_stick_left: 兩次。在飛行模式中，按住 :_input_key.jump:  可向上移動，按住 :_input_key.sneak: 則能向下移動。"	"若要在创造模式下飞行，请快速连按两次:_input_key.jump:。若要退出飞行，请重复上述操作。若要加快飞行，请在飞行期间快速连按两次:_gamepad_stick_left:。在飞行模式下，按住:_input_key.jump:可向上移动，按住:_input_key.sneak:可向下移动。"
-"howtoplay.creativeMode.text.4.gamepad_and_mouse"	"To fly when in Creative Mode, press :_input_key.jump: twice quickly. To exit flying, repeat the action. To fly faster, push :_gamepad_stick_left:/:_gamepad_stick_right: forward twice in rapid succession while flying. When in flying mode, you can hold down :_input_key.jump: to move up and :_input_key.sneak: to move down."	"Original Translation
-zh_CN: 在创造模式下飞行，请快速按两次 :_input_key.jump:。要退出飞行，重复该操作。想要飞得更快，请在飞行时快速连续向前推两次 :_gamepad_stick_left:/:_gamepad_stick_right:。在飞行模式下，你可以按住 :_input_key.jump: 向上移动，按住 :_input_key.sneak: 向下移动。
-zh_TW: 如要在創造模式中飛行，請快速按 :_input_key.jump: 兩次；如要結束飛行，請重複相同的動作。要加快飛行速度，請在飛行過程中快速往前推動 :_gamepad_stick_left:/:_gamepad_stick_right: 兩次。在飛行模式中，按住 :_input_key.jump: 可向上移動，按住 :_input_key.sneak: 則能向下移動。"	"若要在创造模式下飞行，请快速连按两次:_input_key.jump:。若要退出飞行，请重复上述操作。若要加快飞行，请在飞行期间快速连按两次:_gamepad_stick_left:/:_gamepad_stick_right:。在飞行模式下，按住:_input_key.jump:可向上移动，按住:_input_key.sneak:可向下移动。"
 "howtoplay.creativeMode.text.4.keyboard"	"To fly when in Creative Mode, press :_input_key.jump: twice quickly. To exit flying, repeat the action. To fly faster, push :_input_key.forward: twice in rapid succession or press :_input_key.sprint: while flying. When in flying mode, you can hold down :_input_key.jump: to move up and :_input_key.sneak: to move down."	"Original Translation
 zh_CN: 若要在创造模式下飞行，请快速按两次 :_input_key.jump:。若要退出飞行，请重复上述操作。若要加快飞行，请在飞行期间快速连续按两次 :_input_key.forward: 或按 :_input_key.sprint:。当处于飞行模式时，按住 :_input_key.jump: 可向上移动，按住 :_input_key.sneak: 可向下移动。
 zh_TW: 如要在創造模式中飛行，請快速按 :_input_key.jump: 兩次；如要結束飛行，請重複相同的動作。要加快飛行速度，請在飛行過程中快速連按 :_input_key.forward: 兩次，或按 :_input_key.sprint:。在飛行模式中，按住 :_input_key.jump: 可向上移動，按住 :_input_key.sneak: 則能向下移動。"	"若要在创造模式下飞行，请快速连按两次:_input_key.jump:。若要退出飞行，请重复上述操作。若要加快飞行，请在飞行期间快速连按两次:_input_key.forward:或按下:_input_key.sprint:。在飞行模式下，按住:_input_key.jump:可向上移动，按住:_input_key.sneak:可向下移动。"
@@ -34192,9 +34308,9 @@ zh_TW: 收集到更多資源時，你的快捷欄就會填滿。輕觸 :tip_touc
 "howtoplay.inventory.text.2.gamepad"	"Want to move something between your §ehotbar§f and your inventory? Use the cursor to select an item and press :_gamepad_face_button_down:. Then, move your cursor to an empty item slot and press again to drop the item."	"Original Translation
 zh_CN: 想要在§e快捷栏§f和物品栏之间移动物品吗？用光标选择物品，按下 :_gamepad_face_button_down: 按钮。然后，将光标移至空的物品栏位，再按一次按钮即可放下物品。
 zh_TW: 想在§e快捷欄§f與物品欄之間移動物品？使用游標選擇物品並按下:_gamepad_face_button_down:。接著移動游標至空物品槽，再按一下將物品放進去。"	"想在§e快捷栏§f和物品栏之间移动物品吗？打开你的物品栏，使用光标选择一个物品，按:_gamepad_face_button_down:拿起，然后将光标移动到一个空物品槽中，再次按下放置该物品。"
-"howtoplay.inventory.text.2.gamepad_and_mouse"	"Want to move something between your §ehotbar§f and your inventory? Use the cursor to select an item and press :_gamepad_bumper_right:/:_gamepad_bumper_left:. Then, move your cursor to an empty item slot and press again to drop the item."	"Original Translation
+"howtoplay.inventory.text.2.gamepad_and_mouse"	"Want to move something between your §ehotbar§f and your inventory? Use the cursor to select an item and press :_gamepad_bumper_right:. Then, move your cursor to an empty item slot and press again to drop the item."	"Original Translation
 zh_CN: 想在§e快捷栏§f和物品栏之间移动物品吗？用光标选中物品，然后按 :_gamepad_bumper_right:/:_gamepad_bumper_left:。接着将光标移到空物品栏，再次按下以丢弃物品。
-zh_TW: 想在§e快捷欄§f和物品欄之間移動一些物品嗎？用游標選擇物品，然後按下 :_gamepad_bumper_right:/:_gamepad_bumper_left:。接著將游標移到空白物品欄位，再按一次放下物品。"	"想在§e快捷栏§f和物品栏之间移动物品吗？打开你的物品栏，使用光标选择一个物品，按:_gamepad_bumper_right:/:_gamepad_bumper_left:拿起，然后将光标移动到一个空物品槽中，再次按下放置该物品。"
+zh_TW: 想在§e快捷欄§f和物品欄之間移動一些物品嗎？用游標選擇物品，然後按下 :_gamepad_bumper_right:/:_gamepad_bumper_left:。接著將游標移到空白物品欄位，再按一次放下物品。"	""
 "howtoplay.inventory.text.2.keyboard"	"Want to move something between your §ehotbar§f and your inventory? Open your inventory, click the item of your choice, then drag it to the empty item slot you'd like to move it to."	"Original Translation
 zh_CN: 想要在§e快捷栏§f和物品栏之间移动物品吗？打开物品栏，点击选择的物品，然后将其拖放到想要移至的空物品栏位上。
 zh_TW: 想在§e快捷欄§f與物品欄之間移動物品嗎？開啟物品欄，按一下所選的物品，然後將其拖曳到你想移動的空物品槽中。"	"想在§e快捷栏§f和物品栏之间移动物品吗？打开你的物品栏，点击你选择的物品，然后拖动到你想要移动到的空物品槽位。"
@@ -34435,9 +34551,6 @@ zh_TW: 觸碰並拖曳畫面以環顧四周。"	"触摸并拖动屏幕来环顾�
 "howtoplay.movingAround.text.3.gamepad"	"Move around the world using :_gamepad_stick_left:."	"Original Translation
 zh_CN: 使用 :_gamepad_stick_left: 在世界中四处移动。
 zh_TW: 使用 :_gamepad_stick_left: 在世界中到處移動。"	"使用:_gamepad_stick_left:在世界中四处移动。"
-"howtoplay.movingAround.text.3.gamepad_and_mouse"	"Move around the world using :_gamepad_stick_left:/:_gamepad_stick_right:."	"Original Translation
-zh_CN: 使用 :_gamepad_stick_left:/:_gamepad_stick_right: 在世界中移动。
-zh_TW: 使用 :_gamepad_stick_left:/:_gamepad_stick_right: 在世界中到處移動。"	"使用:_gamepad_stick_left:/:_gamepad_stick_right:在世界中四处移动。"
 "howtoplay.movingAround.text.3.touch.joystick_crosshair"	"Move around the world using the on-screen joystick:tip_virtual_joystick: ."	"Original Translation
 zh_CN: 使用屏幕上的 joystick:tip_virtual_joystick: 在世界中四处移动。
 zh_TW: 使用螢幕上的搖桿 :tip_virtual_joystick: 在世界中四處走動。"	"使用屏幕上的摇杆:tip_virtual_joystick:在世界中四处移动。"
@@ -35050,9 +35163,6 @@ zh_TW: 在結構方塊畫面的右邊，視方塊所處的模式而定，會顯�
 "howtoplay.structureBlocks.text.9.gamepad"	"Use :_gamepad_stick_right: to rotate the 3D preview."	"Original Translation
 zh_CN: 使用 :_gamepad_stick_right: 旋转 3D 预览。
 zh_TW: 使用 :_gamepad_stick_right: 可旋轉 3D 預覽。"	"使用:_gamepad_stick_right:来旋转3D预览。"
-"howtoplay.structureBlocks.text.9.gamepad_and_mouse"	"Use :_gamepad_stick_right:/:_gamepad_stick_left: to rotate the 3D preview."	"Original Translation
-zh_CN: 用 :_gamepad_stick_right:/:_gamepad_stick_left: 旋转 3D 预览。
-zh_TW: 使用 :_gamepad_stick_right:/:_gamepad_stick_left: 可旋轉 3D 預覽。"	"使用:_gamepad_stick_right:/:_gamepad_stick_left:来旋转3D预览。"
 "howtoplay.structureBlocks.text.9.keyboard"	"Press :_input_key.attack: and drag, to rotate the 3D preview."	"Original Translation
 zh_CN: 按 :_input_key.attack: 并拖动，以旋转 3D 预览。
 zh_TW: 按 :_input_key.attack: 並拖曳，即可旋轉 3D 預覽。"	"按:_input_key.attack:并拖动来旋转3D预览。"
@@ -35194,9 +35304,6 @@ zh_TW: 礦車是在軌道上行駛的可乘坐小車，你可以搭乘一台礦�
 "howtoplay.transportation.text.3.gamepad"	"Press :_input_key.use: while looking at a Minecart to hop in and ride. Push :_gamepad_stick_left: forward to roll forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
 zh_CN: 在看到矿车时按 :_input_key.use: 跃上并乘坐。向前推 :_gamepad_stick_left: 可向前滚动。按 :_input_key.jump: 或 :_input_key.sneak: 可跃下。
 zh_TW: 在望向礦車時按 :_input_key.use:，即可進入並搭乘礦車。向前推動 :_gamepad_stick_left: 可往前行駛，按 :_input_key.jump: 或 :_input_key.sneak: 則能離開礦車。"	"在看向矿车时按:_input_key.use:乘坐。向前推:_gamepad_stick_left:可向前行驶。按:_input_key.jump:或:_input_key.sneak:可跃下。"
-"howtoplay.transportation.text.3.gamepad_and_mouse"	"Press :_input_key.use: while looking at a Minecart to hop in and ride. Push :_gamepad_stick_left:/:_gamepad_stick_right: forward to roll forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
-zh_CN: 目视矿车时按 :_input_key.use: 即可跳进去乘坐。向前推 :_gamepad_stick_left:/:_gamepad_stick_right: 即可前进。按 :_input_key.jump: 或 :_input_key.sneak: 下车。
-zh_TW: 在望向礦車時按 :_input_key.use:，即可進入並搭乘礦車。向前推動 :_gamepad_stick_left:/:_gamepad_stick_right: 可往前行駛，按 :_input_key.jump: 或 :_input_key.sneak: 則能離開礦車。"	"在看向矿车时按:_input_key.use:乘坐。向前推:_gamepad_stick_left:/:_gamepad_stick_right:可向前行驶。按:_input_key.jump:或:_input_key.sneak:可跃下。"
 "howtoplay.transportation.text.3.keyboard"	"Press :_input_key.use: while looking at a Minecart to hop in and ride. Press :_input_key.forward: to roll forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
 zh_CN: 在看着矿车时按 :_input_key.use: 跃上并乘坐。按 :_input_key.forward: 向前滚动。按 :_input_key.jump: 或 :_input_key.sneak: 跃下。
 zh_TW: 在望向礦車時按 :_input_key.use:，即可進入並搭乘礦車。按 :_input_key.forward: 可往前行駛，按 :_input_key.jump: 或 :_input_key.sneak: 則能離開礦車。"	"在看向矿车时按:_input_key.use:乘坐。按:_input_key.forward:向前行驶。按:_input_key.jump:或:_input_key.sneak:跃下。"
@@ -35218,9 +35325,6 @@ zh_TW: 船隻可讓你在水上航行。只要將船隻放在水方塊上，就�
 "howtoplay.transportation.text.5.gamepad"	"Press :_input_key.use: while looking at a Boat to board it. Push :_gamepad_stick_left: left or right to turn. Push :_gamepad_stick_left: forward to move forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
 zh_CN: 在看到船时按 :_input_key.use: 可上船。按 :_gamepad_stick_left: 左键或右键可调整方向。按 :_gamepad_stick_left: 前键可向前移动。按 :_input_key.jump: 或 :_input_key.sneak: 可下船。
 zh_TW: 在視野朝向小船時按 :_input_key.use: 即可上船。往左或往右推動 :_gamepad_stick_left: 轉向，往前推動 :_gamepad_stick_left: 則可前進。按 :_input_key.jump: 或 :_input_key.sneak: 即可下船。"	"在看向船时按:_input_key.use:可上船。按:_gamepad_stick_left:左键或右键可调整方向。按:_gamepad_stick_left:前键可向前移动。按:_input_key.jump:或:_input_key.sneak:可下船。"
-"howtoplay.transportation.text.5.gamepad_and_mouse"	"Press :_input_key.use: while looking at a Boat to board it. Push :_gamepad_stick_left:/:_gamepad_stick_right: left or right to turn. Push :_gamepad_stick_left:/:_gamepad_stick_right: forward to move forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
-zh_CN: 目视船时按 :_input_key.use: 即可登船。向左或向右推 :_gamepad_stick_left:/:_gamepad_stick_right: 来转向。向前推 :_gamepad_stick_left:/:_gamepad_stick_right: 来前进。按 :_input_key.jump: 或 :_input_key.sneak: 下船。
-zh_TW: 在視野朝向小船時按 :_input_key.use: 即可上船。往左或往右推動 :_gamepad_stick_left:/:_gamepad_stick_right: 轉向，往前推動 :_gamepad_stick_left:/:_gamepad_stick_right: 則可前進。按 :_input_key.jump: 或 :_input_key.sneak: 即可下船。"	"在看向船时按:_input_key.use:可上船。按:_gamepad_stick_left:/:_gamepad_stick_right:左键或右键可调整方向。按:_gamepad_stick_left:/:_gamepad_stick_right:前键可向前移动。按:_input_key.jump:或:_input_key.sneak:可下船。"
 "howtoplay.transportation.text.5.keyboard"	"Press :_input_key.use: while looking at a Boat to board it. Press :_input_key.left: or :_input_key.right: to turn left or right. Press :_input_key.forward: to move forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
 zh_CN: 在看到船时按 :_input_key.use: 可上船。按 :_input_key.left: 或 :_input_key.right: 可向左或向右转。按 :_input_key.forward: 可向前移动。按 :_input_key.jump: 或 :_input_key.sneak: 可下船。
 zh_TW: 在望向小船時按 :_input_key.use: 即可上船。按 :_input_key.left: 或 :_input_key.right: 可向左或向右轉。按 :_input_key.forward: 可往前移動。按 :_input_key.jump: 或 :_input_key.sneak: 就能下船。"	"在看向船时按:_input_key.use:可上船。按:_input_key.left:或:_input_key.right:可向左或向右转。按:_input_key.forward:可向前移动。按:_input_key.jump:或:_input_key.sneak:可下船。"
@@ -42349,9 +42453,9 @@ zh_TW: 管理帳戶"	"管理账户"
 "menu.account.managePlaystationAuthorization.buttonLabel"	"Manage"	"Original Translation
 zh_CN: 管理
 zh_TW: 管理"	"管理"
-"menu.account.managePlaystationAuthorization.title"	"Manage PlayStation™Network Authorisation"	"Original Translation
+"menu.account.managePlaystationAuthorization.title"	"Manage PlayStation® Authorization"	"Original Translation
 zh_CN: 管理 PlayStation™Network 授权
-zh_TW: 管理 PlayStation™Network 授權"	"管理PlayStation™Network授权"
+zh_TW: 管理 PlayStation™Network 授權"	""
 "menu.account.privacyAndSafety.buttonLabel"	"Open"	"Original Translation
 zh_CN: 打开
 zh_TW: 開啟"	"打开"
@@ -42814,9 +42918,9 @@ zh_TW: 與連線至相同 Wi-Fi 或區域網路的人一起遊玩。不需線上
 "menu.multiplayer.serverVisible.name"	"Enable LAN play"	"Original Translation
 zh_CN: 启用局域网游戏
 zh_TW: 啟用區域網路遊玩"	"启用局域网游戏"
-"menu.multiplayer.sony.broadcast.name"	"Settings for PlayStation™Network"	"Original Translation
+"menu.multiplayer.sony.broadcast.name"	"Settings for PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network 设置
-zh_TW: PlayStation™Network 的設定"	"PlayStation™Network设置"
+zh_TW: PlayStation™Network 的設定"	""
 "menu.multiplayer.tab.description"	"Enjoy Minecraft with friends"	"Original Translation
 zh_CN: 与朋友一起享受《Minecraft》
 zh_TW: 與朋友一起享受 Minecraft"	"与好友一起畅玩Minecraft"
@@ -42949,6 +43053,7 @@ zh_TW: 你世界中的玩家名單現在可以在這裡找到了！"	"现在可�
 "menu.socialfriends"	"Social (%s)"	"Original Translation
 zh_CN: 社交 (%s)
 zh_TW: 社交 (%s)"	"社交（%s）"
+"menu.socialfriends.noCount"	"Social"	"Original Translation"	""
 "menu.start"	"Start"	"Original Translation
 zh_CN: 开始
 zh_TW: 開始"	"开始"
@@ -44422,12 +44527,6 @@ zh_TW: 調整在「黑暗效果」(由生物和其他原因所造成的效果) �
 "options.dcast_character.Title"	"New Characters for character Creation"	"Original Translation
 zh_CN: 用于角色创建的新角色
 zh_TW: 新的角色創建特質"	"用于角色创建的新角色"
-"options.debug"	"Debug"	"Original Translation
-zh_CN: 调试
-zh_TW: 偵錯"	"调试"
-"options.debugTitle"	"Developer Options"	"Original Translation
-zh_CN: 开发者选项
-zh_TW: 開發商選項"	"开发者选项"
 "options.default.format"	"%s"	"Original Translation
 zh_CN: %s
 zh_TW: %s"	"%s"
@@ -44488,111 +44587,12 @@ zh_TW: 啟用挖掘與其他破壞行為的震動回饋"	"开启挖矿及其他�
 "options.destroyvibration.Touch.name"	"Vibrate when breaking blocks"	"Original Translation
 zh_CN: 破坏方块时振动
 zh_TW: 破壞方塊時震動"	"破坏方块时振动"
-"options.dev.stores"	"Currently Active Stores:"	"Original Translation
-zh_CN: 当前激活的商店:
-zh_TW: 目前啟用的商店："	"当前启用的商店："
-"options.dev.timeZoneType"	"Override Editor Timezone Type"	"Original Translation
-zh_CN: 替代编辑器时区类型
-zh_TW: 覆寫編輯時區類型"	"覆盖编辑器时区类型"
-"options.dev.timeZoneType.local"	"Edit in Local Time"	"Original Translation
-zh_CN: 在当地时间下编辑
-zh_TW: 以當地時間編輯"	"在当地时间下编辑"
-"options.dev.timeZoneType.utc"	"Edit in UTC"	"Original Translation
-zh_CN: 在 UTC 时间下编辑
-zh_TW: 以 UTC 編輯"	"在UTC时间下编辑"
-"options.dev.windowsStore"	"Select Windows Store (Restart Required)"	"Original Translation
-zh_CN: 选择 Windows Store（需要重启）
-zh_TW: 選擇 Windows Store (需要重啟動)"	"选择Windows Store（需要重启）"
-"options.dev.windowsStore.auto"	"Automatic"	"Original Translation
-zh_CN: 自动
-zh_TW: 自動"	"自动"
-"options.dev.windowsStore.v6"	"Legacy Windows Store - V6"	"Original Translation
-zh_CN: 旧版 Windows Store - V6
-zh_TW: 舊版 Windows Store - V6"	"旧版Windows Store - V6"
-"options.dev.windowsStore.v8"	"OneStore - V8"	"Original Translation
-zh_CN: OneStore - V8
-zh_TW: OneStore - V8"	"OneStore - V8"
-"options.dev_achievementsAlwaysEnabled"	"Achievements always enabled (Requires to be outside a game world)"	"Original Translation
-zh_CN: 成就总是处于启用状态（需要在游戏世界之外设置）
-zh_TW: 成就永遠啟用 (需要在遊戲世界之外)"	"始终启用成就（需要退出世界）"
-"options.dev_ad_edu_max_graph_token_refresh"	"EDU Max Graph Token Refresh (Minutes)"	"Original Translation
-zh_CN: EDU 最大图像令牌刷新数（分钟）
-zh_TW: EDU 最大圖形代幣重新整理 (分鐘)"	"EDU最大图形令牌刷新时间（分钟）"
-"options.dev_ad_edu_max_signin_token_refresh"	"EDU Max Sign In Token Refresh (Minutes)"	"Original Translation
-zh_CN: EDU 最大登录令牌刷新数（分钟）
-zh_TW: EDU 最大登入代幣重新整理 (分鐘)"	"EDU最大登录令牌刷新时间（分钟）"
-"options.dev_ad_show_debug_panel"	"Show EDU Sign In Debug Panel"	"Original Translation
-zh_CN: 在调试界面中显示教育符号
-zh_TW: 顯示「EDU 登入除錯面板」"	"在调试面板中显示EDU标记"
-"options.dev_ad_token_refresh_threshold"	"EDU Sign In Token Refresh Threshold Seconds"	"Original Translation
-zh_CN: EDU 登录 Token 刷新阀值秒数
-zh_TW: EDU 登入代幣重新整理閾值秒數"	"EDU登录令牌刷新阀值（秒）"
-"options.dev_addCoinTitle"	"Add Coins"	"Original Translation
-zh_CN: 添加硬币
-zh_TW: 新增錢幣"	"添加Minecoin"
-"options.dev_addCoins"	"Add %s Coins"	"Original Translation
-zh_CN: 添加 %s 个硬币
-zh_TW: 加入 %s 枚錢幣"	"添加%s枚Minecoin"
-"options.dev_addConfigurationId"	"Add Configuration Id"	"Original Translation
-zh_CN: 添加配置 ID
-zh_TW: 新增組態 Id"	"添加配置ID"
-"options.dev_addLabel"	"Add"	"Original Translation
-zh_CN: 添加
-zh_TW: 新增"	"添加"
-"options.dev_addRealmsFeatureId"	"Add Realms Feature Id"	"Original Translation
-zh_CN: 添加 Realms 功能 ID
-zh_TW: 新增 Realms 功能 ID"	"添加Realm功能ID"
-"options.dev_addTreatmentId"	"Add Treatment Id"	"Original Translation
-zh_CN: 添加处理 ID
-zh_TW: 新增處理 ID"	"添加处理ID"
-"options.dev_allowlist_failure"	"Error! Operation has failed, double check to make sure this account is on the Allow List."	"Original Translation
-zh_CN: 错误！操作失败，请仔细检查以确保此账号位于允许列表中。
-zh_TW: 錯誤！操作失敗，請仔細檢查以確保此帳戶在允許清單上。"	"错误！未能完成操作，请检查以确保该账户在白名单上。"
-"options.dev_apply"	"Apply"	"Original Translation
-zh_CN: 应用
-zh_TW: 套用"	"应用"
-"options.dev_applyTreatments"	"Rebuild Treatment Pack Stack"	"Original Translation
-zh_CN: 重建处理包堆叠
-zh_TW: 重建處理套件堆疊"	"重建处理包堆栈"
-"options.dev_applyTreatmentsDisabled"	"We cannot change treatment packs while in a world"	"Original Translation
-zh_CN: 我们无法在世界中更改处理包
-zh_TW: 無法在世界中變更處理套件"	"在世界中不能更改处理包"
-"options.dev_assertions_debug_break"	"Assertions break in the debugger"	"Original Translation
-zh_CN: 调试器中的断言中断
-zh_TW: 偵錯工具中的判斷提示分隔設定"	"调试器中的断点调试"
-"options.dev_assertions_show_dialog"	"Assertions show a modal dialog"	"Original Translation
-zh_CN: 断言显示一个模式对话
-zh_TW: 判斷提示會顯示模態對話方塊"	"断点显示日志"
-"options.dev_attachPosRenderLevel"	"Render Attach Positions"	"Original Translation
-zh_CN: 渲染连接位置
-zh_TW: 轉譯連接位置"	"渲染连接位置"
-"options.dev_chunkMapMode"	"Chunk Map View Mode"	"Original Translation
-zh_CN: 区块地图查看模式
-zh_TW: 區塊地圖檢視模式"	"区块地图查看模式"
-"options.dev_chunk_map_mode_full"	"Full"	"Original Translation
-zh_CN: 已满
-zh_TW: 已滿"	"完整"
-"options.dev_chunk_map_mode_legend"	"Legend"	"Original Translation
-zh_CN: Legend
-zh_TW: 傳奇"	"图例"
-"options.dev_chunk_map_mode_limited"	"Limited"	"Original Translation
-zh_CN: 限制
-zh_TW: 限量"	"有限"
-"options.dev_chunk_map_mode_off"	"Off"	"Original Translation
-zh_CN: 关闭
-zh_TW: 關閉"	"关"
-"options.dev_clearAllCache"	"Clear All Cache"	"Original Translation
-zh_CN: 清除所有缓存
-zh_TW: 清除所有快取"	"清除所有缓存"
 "options.dev_clearDownloadeCache"	"Clear Download Cache"	"Original Translation
 zh_CN: 清除下载存储
 zh_TW: 清除下載快取"	"清除下载缓存"
 "options.dev_clearDownloadeCache.name"	"Clear download cache"	"Original Translation
 zh_CN: 清除下载存储
 zh_TW: 清除下載快取"	"清除下载缓存"
-"options.dev_clearFlights"	"Clear"	"Original Translation
-zh_CN: 清除
-zh_TW: 清澈"	"清除"
 "options.dev_clearLibraryCache"	"Clear Library Cache"	"Original Translation
 zh_CN: 清除库缓存
 zh_TW: 清除資料庫快取"	"清除库缓存"
@@ -44608,597 +44608,12 @@ zh_TW: 清除市集快取"	"清除市场缓存"
 "options.dev_clearStoreCache.name"	"Clear Marketplace cache"	"Original Translation
 zh_CN: 清除市场缓存
 zh_TW: 清除市集快取"	"清除市场缓存"
-"options.dev_connectionQuality"	"Connection Quality"	"Original Translation
-zh_CN: 连接质量
-zh_TW: 連線品質"	"连接质量"
-"options.dev_connection_3g"	"3G - 1.5Mbps, 200ms latency, 2% packet loss"	"Original Translation
-zh_CN: 3G - 1.5MB 每秒，200 毫秒延迟，2% 的包丢失
-zh_TW: 3G - 1.5Mbps，200ms 延遲，2% 封包遺失"	"3G - 1.5MB/s，200ms延迟，2%丢包率"
-"options.dev_connection_4g"	"4G - 15Mbps, 100ms latency, 1% packet loss"	"Original Translation
-zh_CN: 4G - 15MB 每秒，100 毫秒延迟，1% 的包丢失
-zh_TW: 4G - 15Mbps，100ms 延遲，1% 封包遺失"	"4G - 15MB/s，100ms延迟，1%丢包率"
-"options.dev_connection_nolimit"	"Full network stack enabled - No limits"	"Original Translation
-zh_CN: 完整的网络堆栈已开启 - 无限制
-zh_TW: 已啟用完整網路堆疊 - 沒有限制"	"完整的网络堆栈已启用 - 无限制"
-"options.dev_connection_off"	"Off - In-memory connection enabled for local play"	"Original Translation
-zh_CN: 关闭 - 本地游戏的内存连接已开启
-zh_TW: 關 - 在已針對本機遊戲啟用的記憶體連接中"	"关闭 - 本地游戏的内存连接已启用"
-"options.dev_connection_quality"	"Network conditioner (simulate bad connections)"	"Original Translation
-zh_CN: 网络调节器（模拟不良连接）
-zh_TW: 網路調節器 (模擬不良連接)"	"网络调节器（模拟不良连接）"
-"options.dev_connection_quality.no_limit"	"Unlimited"	"Original Translation
-zh_CN: 无限制
-zh_TW: 無限"	"无限制"
-"options.dev_connection_quality.phone_3g"	"3G"	"Original Translation
-zh_CN: 3G
-zh_TW: 3G"	"3G"
-"options.dev_connection_quality.phone_4g"	"4G"	"Original Translation
-zh_CN: 4G
-zh_TW: 4G"	"4G"
-"options.dev_connection_quality.slow"	"Slow"	"Original Translation
-zh_CN: 慢
-zh_TW: 慢"	"慢"
-"options.dev_connection_quality.very_slow"	"Very Slow"	"Original Translation
-zh_CN: 非常慢
-zh_TW: 非常慢"	"非常慢"
-"options.dev_connection_slow"	"Slow - 400Kbps, 300ms latency, 3% packet loss"	"Original Translation
-zh_CN: 慢 - 400KB 每秒，300 毫秒延迟，3% 的包丢失
-zh_TW: 慢 - 400Kbps，300ms 延遲，3% 封包遺失"	"慢 - 400KB/s，300ms延迟，3%丢包率"
-"options.dev_connection_veryslow"	"Very slow - 200Kbps, 400ms latency, 4% packet loss"	"Original Translation
-zh_CN: 非常慢 - 200KB 每秒，400 毫秒延迟，4% 的包丢失
-zh_TW: 非常慢 - 200Kbps，400ms 延遲，4% 封包遺失"	"非常慢 - 200KB/s，400ms延迟，4%丢包率"
-"options.dev_createRealmWithoutPurchase"	"Create Realm without purchase"	"Original Translation
-zh_CN: 无购买创建 Realm
-zh_TW: 未購買下建立 Realm"	"无需购买创建Realm"
-"options.dev_currencyFailureWarning"	"The network call failed. Error: %s"	"Original Translation
-zh_CN: 网络呼叫失败。错误：%s
-zh_TW: 網路呼叫失敗。錯誤：%s"	"网络呼叫失败。错误代码：%s"
-"options.dev_currencyFailureWarningGeneric"	"The network call failed. Make sure you are logged into an allow-listed account."	"Original Translation
-zh_CN: 网络呼叫失败。确保您已登录到列入允许列表的帐户。
-zh_TW: 網路呼叫失敗。請確認你已登入允許清單上的帳戶。"	"网络呼叫失败。请确保你已登录到拥有白名单的账户。"
-"options.dev_currentRealmsFeaturesTitle"	"Enabled Realms Feature Flags"	"Original Translation
-zh_CN: 已启用 Realms 功能标志
-zh_TW: 已啟用 Realms 功能旗幟"	"已启用的Realm功能"
-"options.dev_currentTreatmentsTitle"	"Current Treatments"	"Original Translation
-zh_CN: 当前治疗
-zh_TW: 目前處理"	"当前处理"
-"options.dev_deleteAllPersonas"	"Delete All Personas"	"Original Translation
-zh_CN: 删除所有角色
-zh_TW: 刪除所有角色"	"删除所有角色"
-"options.dev_deleteLegacyPersona"	"Delete Legacy Persona Slot"	"Original Translation
-zh_CN: 删除历史个性化槽位
-zh_TW: 刪除舊人物插槽"	"删除历史个性化槽位"
 "options.dev_deleteLocalScreenshots"	"Delete Local Screenshots"	"Original Translation
 zh_CN: 删除本地截图
 zh_TW: 刪除本機畫面照片"	"删除本地截图"
 "options.dev_deleteLocalScreenshots.name"	"Delete local screenshots"	"Original Translation
 zh_CN: 删除本地截图
 zh_TW: 刪除本機畫面照片"	"删除本地截图"
-"options.dev_disableRenderBlockEntities"	"Disable Block Entities Drawing"	"Original Translation
-zh_CN: 禁用方块实体绘制
-zh_TW: 停用方塊實體繪製"	"禁用方块实体渲染"
-"options.dev_disableRenderEntities"	"Disable Entities Drawing"	"Original Translation
-zh_CN: 禁用实体绘制
-zh_TW: 停用實體繪製"	"禁用实体渲染"
-"options.dev_disableRenderHud"	"Disable Hud Drawing"	"Original Translation
-zh_CN: 禁用 Hud 绘制
-zh_TW: 停用抬頭顯示器繪製"	"禁用HUD渲染"
-"options.dev_disableRenderItemInHand"	"Disable Item-in-Hand Drawing"	"Original Translation
-zh_CN: 禁用手中物品绘制
-zh_TW: 停用手中物品繪製"	"禁用手中物品渲染"
-"options.dev_disableRenderMainMenuCubeMap"	"Disable Main Menu CubeMap Drawing"	"Original Translation
-zh_CN: 禁用主菜单立方体贴图绘制
-zh_TW: 停用主選單立方體貼圖繪圖"	"禁用主菜单立方体贴图绘制"
-"options.dev_disableRenderMainMenuPaperdollAnimation"	"Disable Main Menu Paperdoll Animation"	"Original Translation
-zh_CN: 禁用主菜单纸娃娃动画
-zh_TW: 停用主選單紙娃娃動畫"	"禁用主菜单纸娃娃动画"
-"options.dev_disableRenderParticles"	"Disable Particles Drawing"	"Original Translation
-zh_CN: 禁用粒子绘制
-zh_TW: 停用像素繪製"	"禁用粒子渲染"
-"options.dev_disableRenderSky"	"Disable Sky Drawing"	"Original Translation
-zh_CN: 禁用天空绘制
-zh_TW: 停用天空繪製"	"禁用天空渲染"
-"options.dev_disableRenderTerrain"	"Disable Terrain Drawing"	"Original Translation
-zh_CN: 禁用地形绘制
-zh_TW: 停用地形繪製"	"禁用地形渲染"
-"options.dev_disableRenderWeather"	"Disable Weather Drawing"	"Original Translation
-zh_CN: 禁用天气绘制
-zh_TW: 停用天氣繪製"	"禁用天气渲染"
-"options.dev_disable_client_blob_cache"	"Disable Client Blob Cache"	"Original Translation
-zh_CN: 禁用客户端 Blob 缓存
-zh_TW: 停用 Client Blob 快取"	"禁用客户端Blob缓存"
-"options.dev_discoveryOverrideServiceBranch"	"Branch"	"Original Translation
-zh_CN: 分支
-zh_TW: 分支"	"分支"
-"options.dev_discoveryOverrideServiceCustom"	"URL"	"Original Translation
-zh_CN: URL
-zh_TW: URL"	"URL"
-"options.dev_discoveryOverrideServiceName"	"Service Name (safety, persona, etc.)"	"Original Translation
-zh_CN: 服务名称（安全、角色等）
-zh_TW: 服務名稱 (安全、角色等)"	"服务名称（安全性、角色等）"
-"options.dev_displayConfigurationsPanel"	"Display Configurations"	"Original Translation
-zh_CN: 显示配置
-zh_TW: 顯示設定"	"显示配置"
-"options.dev_displayMarketplaceDocumentId"	"Show Marketplace Document Id"	"Original Translation
-zh_CN: 显示市场文档 ID
-zh_TW: 顯示市集文件 ID"	"显示市场文档ID"
-"options.dev_displayOverrideDatetime"	"Display Datetime"	"Original Translation
-zh_CN: 显示日期时间
-zh_TW: 顯示日期時間"	"显示日期时间"
-"options.dev_displayRealmsFeaturesPanel"	"Display Realms Features"	"Original Translation
-zh_CN: 显示 Realms 功能
-zh_TW: 顯示 Realms 功能"	"显示Realm功能"
-"options.dev_displayTreatmentsPanel"	"Display Treatments"	"Original Translation
-zh_CN: 显示治疗
-zh_TW: 顯示處理"	"显示处理"
-"options.dev_eduDemo"	"Edu Demo (Requires re-sign-in)"	"Original Translation
-zh_CN: 教育演示（需要重新登录）
-zh_TW: 教育版試玩 (需重新登入)"	"教育版演示（需要重新登录）"
-"options.dev_education_environment.dev"	"Development"	"Original Translation
-zh_CN: 开发
-zh_TW: 開發"	"开发"
-"options.dev_education_environment.local"	"Local"	"Original Translation
-zh_CN: 本地
-zh_TW: 本機"	"本地"
-"options.dev_education_environment.preprod"	"Pre-Production"	"Original Translation
-zh_CN: 前期制作
-zh_TW: 前期製作"	"预生产"
-"options.dev_education_environment.prod"	"Production"	"Original Translation
-zh_CN: 生产
-zh_TW: 製作"	"生产"
-"options.dev_education_environment.staging"	"Staging"	"Original Translation
-zh_CN: 预备
-zh_TW: 預備"	"临时"
-"options.dev_education_services_environment"	"Education Services (MESS) Environment (requires restart)"	"Original Translation
-zh_CN: 教育服务 (MESS) 环境（需要重新启动）
-zh_TW: 教育版服務 (MESS) 環境 (需要重新啟動)"	"教育版服务器（MESS）环境（需要重启）"
-"options.dev_enableDebugHudOverlay"	"Enable debug HUD"	"Original Translation
-zh_CN: 启用调试 HUD
-zh_TW: 啟用偵錯 HUD"	"启用调试HUD"
-"options.dev_enableDebugHudOverlay.audio"	"Audio"	"Original Translation
-zh_CN: 音频
-zh_TW: 音訊"	"音频"
-"options.dev_enableDebugHudOverlay.basic"	"Basic"	"Original Translation
-zh_CN: 基本
-zh_TW: 基本"	"基本"
-"options.dev_enableDebugHudOverlay.buffermemory"	"Buffer Memory"	"Original Translation
-zh_CN: 缓冲存储器
-zh_TW: 緩衝區記憶"	"缓冲存储器"
-"options.dev_enableDebugHudOverlay.cachestorageusage"	"LRU Cache Usage"	"Original Translation
-zh_CN: LRU 缓存使用情况
-zh_TW: LRU 快取使用量"	"LRU缓存使用情况"
-"options.dev_enableDebugHudOverlay.camera"	"Camera"	"Original Translation
-zh_CN: 摄像机
-zh_TW: 相機"	"相机视角"
-"options.dev_enableDebugHudOverlay.client_network"	"Client Network"	"Original Translation
-zh_CN: 客户端网络
-zh_TW: 用戶網路"	"客户端网络"
-"options.dev_enableDebugHudOverlay.debugtextures"	"Debug textures"	"Original Translation
-zh_CN: 调试纹理
-zh_TW: 偵錯材質"	"调试纹理"
-"options.dev_enableDebugHudOverlay.hbui"	"Gameface"	"Original Translation
-zh_CN: 游戏脸
-zh_TW: Gameface"	"Gameface"
-"options.dev_enableDebugHudOverlay.imagememory"	"Image Memory"	"Original Translation
-zh_CN: 图像存储
-zh_TW: 影像記憶體"	"图像内存"
-"options.dev_enableDebugHudOverlay.imgui"	"ImGui"	"Original Translation
-zh_CN: ImGui
-zh_TW: ImGui"	"ImGui"
-"options.dev_enableDebugHudOverlay.lock_contention"	"Lock Contention"	"Original Translation
-zh_CN: 锁竞争
-zh_TW: 鎖定競爭"	"锁定内容"
-"options.dev_enableDebugHudOverlay.off"	"Off"	"Original Translation
-zh_CN: 关闭
-zh_TW: 關閉"	"关"
-"options.dev_enableDebugHudOverlay.perimagememory"	"Per Image Memory"	"Original Translation
-zh_CN: 每图像内存
-zh_TW: 每個影像記憶"	"分图内存"
-"options.dev_enableDebugHudOverlay.profiler"	"Profiler"	"Original Translation
-zh_CN: 分析器
-zh_TW: 分析工具"	"分析器"
-"options.dev_enableDebugHudOverlay.renderchunks"	"Render chunks"	"Original Translation
-zh_CN: 能见度区块
-zh_TW: 呈現區塊"	"渲染区块"
-"options.dev_enableDebugHudOverlay.server_network"	"Server Network"	"Original Translation
-zh_CN: 服务器网络
-zh_TW: 伺服器網路"	"服务器网络"
-"options.dev_enableDebugHudOverlay.spatial_packet_optimizations"	"Spatial Packet Optimizations"	"Original Translation
-zh_CN: 空间数据包优化
-zh_TW: 空間封包最佳化"	"Spatial数据包优化"
-"options.dev_enableDebugHudOverlay.texturememory"	"Texture Memory"	"Original Translation
-zh_CN: 材质内存
-zh_TW: 材質記憶"	"纹理内存"
-"options.dev_enableDebugHudOverlay.workerthreads"	"Worker threads"	"Original Translation
-zh_CN: 工作线程
-zh_TW: 背景工作執行緒"	"工作线程"
-"options.dev_enableDebugUI"	"Enable Debug UI"	"Original Translation
-zh_CN: 启用调试 UI
-zh_TW: 啟用偵錯 UI"	"启用调试UI"
-"options.dev_enableMixerInteractive"	"Enable Mixer interactive commands"	"Original Translation
-zh_CN: 启用 Mixer 交互性命令
-zh_TW: 啟用 Mixer 互動功能指令"	"启用Mixer交互命令"
-"options.dev_enableProfiler"	"Enable profiler"	"Original Translation
-zh_CN: 启用分析器
-zh_TW: 啟用分析工具"	"启用分析器"
-"options.dev_enable_texture_hot_reloader"	"Enable Texture Hot Reloader"	"Original Translation
-zh_CN: 启用材质热重载器
-zh_TW: 啟用材質 Hot Reloader"	"启用纹理热加载器"
-"options.dev_experimentalConfigurations"	"Override Configurations"	"Original Translation
-zh_CN: 覆盖配置
-zh_TW: 覆寫設定"	"覆盖配置"
-"options.dev_experimentalTreatment"	"Override Experimental Treatments"	"Original Translation
-zh_CN: 替代实验处理
-zh_TW: 覆寫實驗性處理"	"实验性处理"
-"options.dev_file_watcher"	"Enable File Watcher"	"Original Translation
-zh_CN: 开启文件监视器
-zh_TW: 啟用檔案監看員"	"启用文件监视器"
-"options.dev_flushOrphanedRealmsPurchases"	"Flush orphaned Realms purchases"	"Original Translation
-zh_CN: 清理被遗弃的 Realms 购买
-zh_TW: 清除無主的 Realms 購買"	"清理废弃的Realm购买记录"
-"options.dev_folders_portSettingsFolder"	"Export Settings Folder"	"Original Translation
-zh_CN: 导出设置文件夹
-zh_TW: 匯出設定資料夾"	"导出设置文件夹"
-"options.dev_force_client_blob_cache"	"Force Client Blob Cache On For Local Games"	"Original Translation
-zh_CN: 为本地游戏强制打开客户端 Blob 缓存
-zh_TW: 本機遊戲強制開啟 Client Blob 快取"	"为本地游戏强制打开客户端Blob缓存"
-"options.dev_force_trial_mode"	"Force enable Trial Mode"	"Original Translation
-zh_CN: 强制启用试用模式
-zh_TW: 強制啟用試用模式"	"强制启用试玩模式"
-"options.dev_game_tip"	"Gameplay Tips"	"Original Translation
-zh_CN: 游戏提示
-zh_TW: 遊戲秘訣"	"游戏提示"
-"options.dev_grantRealmsDebugSubscription"	"Grant %s Debug Entitlement"	"Original Translation
-zh_CN: 授予 %s 调试权限
-zh_TW: 授予 %s 偵錯使用權"	"授予%s调试权限"
-"options.dev_grantRealmsDebugSubscription.failure"	"The Realms %s debug entitlement grant failed. Verify that the account is signed in and allow-listed, then try again.\nTo request that your account be allow-listed, go to the #ask-services-marketplace Slack channel and use the ""Minecoin Debug and Subscription Allowlist"" workflow."	"Original Translation
-zh_CN: Realms %s 调试权限授予失败。请确认账号已登录且已加入允许名单，然后重试。\n如需申请将账号加入允许列表，请前往Slack频道 #ask-services-marketplace，使用“Minecoin 调试和订阅允许列表”工作流提交申请。
-zh_TW: 無法授予 Realms %s 偵錯使用權。請確認帳戶已登入且列入允許清單，然後再試一次。\n如果想申請將帳戶加進允許清單，請至 #ask-services-marketplace Slack 頻道，並使用「Minecoin 偵錯與訂閱與允許清單」工作流程。"	"Realm“%s”调试权限授予失败。确认账户已登录并在白名单内，然后重试。\n若要请求你的账户加入白名单，请前往"
-"options.dev_grantRealmsDebugSubscription.goToRealms"	"Go to Realms"	"Original Translation
-zh_CN: 前往 Realms
-zh_TW: 前往 Realms"	"前往Realm"
-"options.dev_grantRealmsDebugSubscription.subscriptionDataUnavailable"	"Unable to get subscription data at the moment. Check your internet connection and try again later."	"Original Translation
-zh_CN: 当前无法获取订阅数据。请检查你的网络连接，并稍后重试。
-zh_TW: 目前無法取得訂閱資料。請檢查你的網路連線並稍後再試。"	"目前无法获取订阅数据。检查你的网络连接并稍后重试。"
-"options.dev_grantRealmsDebugSubscription.success"	"Realms %s entitlement granted successfully. Go to the Realms Tab to create your Realm."	"Original Translation
-zh_CN: Realms %s 权限授予成功。请前往 Realms 标签页创建你的 Realm。
-zh_TW: 已成功授予 Realms %s 使用權。請前往 Realms 索引標籤建立你的 Realm。"	"Realm“%s”权限授予成功。前往Realm标签页创建你的Realm。"
-"options.dev_grantRealmsDebugSubscription.title"	"Debug Entitlement Grant"	"Original Translation
-zh_CN: 调试权限授予
-zh_TW: 授予偵錯使用權"	"调试权限授予"
-"options.dev_grantRealmsDebugSubscription.unavailable"	"No debug offer is available for Realms %s. This account is either not allow-listed or has reached the maximum number of debug Realms for this tier.\nTo request that your account be allow-listed, go to the #ask-services-marketplace Slack channel and use the ""Minecoin Debug and Subscription Allowlist"" workflow."	"Original Translation
-zh_CN: Realms %s 没有可用的调试优惠。此账号可能未被列入许可名单，或已达到该档位调试 Realms 的数量上限。\n如需申请将账号加入允许名单，请前往Slack频道 #ask-services-marketplace，使用“Minecoin 调试和订阅允许列表”工作流提交申请。
-zh_TW: Realms %s 沒有可用的偵錯方案。此帳戶可能未列入允許清單，或已達到此層級的偵錯 Realms 數量上限。\n如果想申請將帳戶加進允許清單，請至 #ask-services-marketplace Slack 頻道，並使用「Minecoin 偵錯與訂閱與允許清單」工作流程。"	"Realm“%s”没有可用的调试优惠。此账户未加入白名单，或此层级下的调试Realm数量已达上限。\n要请求你的账户加入白名单，请前往"
-"options.dev_importPacksAsZip"	"Import Packs as Zip"	"Original Translation
-zh_CN: 将包导入为 Zip 压缩包
-zh_TW: 以 ZIP 壓縮檔案形式匯入套件"	"导入Zip压缩包"
-"options.dev_loadOverrideDate"	"Load Override Date At Launch"	"Original Translation
-zh_CN: 在午餐时加载替代日期时间
-zh_TW: 啟動時載入覆寫日期"	"在启动时加载替代日期时间"
-"options.dev_loadUnitTestAutocomplete"	"Load Unit Test Command Autocomplete"	"Original Translation
-zh_CN: 加载单元测试命令自动补全
-zh_TW: 載入單元測試指令自動完成"	"加载单元测试命令自动补全"
-"options.dev_multithreadedRendering"	"Enable multithreaded rendering"	"Original Translation
-zh_CN: 启用多线程渲染
-zh_TW: 啟用多執行緒轉譯"	"启用多线程渲染"
-"options.dev_nethernet_logging_verbosity"	"NetherNet Logging Verbosity"	"Original Translation
-zh_CN: NetherNet 日志记录详细程度
-zh_TW: NetherNet 日誌紀錄詳細程度"	"NetherNet记录详细程度"
-"options.dev_nethernet_logging_verbosity.criticalonly"	"Critical Only"	"Original Translation
-zh_CN: 仅关键
-zh_TW: 僅限重大"	"仅关键信息"
-"options.dev_nethernet_logging_verbosity.disabled"	"Disabled"	"Original Translation
-zh_CN: 已禁用
-zh_TW: 已停用"	"已禁用"
-"options.dev_nethernet_logging_verbosity.error"	"Error"	"Original Translation
-zh_CN: 错误
-zh_TW: 錯誤"	"错误"
-"options.dev_nethernet_logging_verbosity.information"	"Information"	"Original Translation
-zh_CN: 信息
-zh_TW: 資訊"	"信息"
-"options.dev_nethernet_logging_verbosity.verbose"	"Verbose"	"Original Translation
-zh_CN: 详细
-zh_TW: 詳細資訊"	"详细"
-"options.dev_nethernet_logging_verbosity.warning"	"Warning"	"Original Translation
-zh_CN: 警告
-zh_TW: 警告"	"警告"
-"options.dev_newCuller"	"Use new culler"	"Original Translation
-zh_CN: 使用新的害兽驱除业者
-zh_TW: 使用新剔除器"	"使用新的culler"
-"options.dev_newParticleSystem"	"Enable New Particle System"	"Original Translation
-zh_CN: 启用新粒子系统
-zh_TW: 啟用新顆粒系統"	"启用新的粒子效果系统"
-"options.dev_openDevConsoleOnAppLaunch"	"Open Dev Console Automatically On App Launch"	"Original Translation
-zh_CN: 应用启动时自动打开开发控制者
-zh_TW: 應用程式啟動時自動開啟開發者控制台"	"应用启动时自动打开开发控制台"
-"options.dev_overrideDateDay"	"Day"	"Original Translation
-zh_CN: 日
-zh_TW: 日"	"天"
-"options.dev_overrideDateHour"	"Hour"	"Original Translation
-zh_CN: 时
-zh_TW: 小時"	"时"
-"options.dev_overrideDateMinute"	"Minute"	"Original Translation
-zh_CN: 分
-zh_TW: 分鐘"	"分"
-"options.dev_overrideDateMonth"	"Month"	"Original Translation
-zh_CN: 月
-zh_TW: 月"	"月"
-"options.dev_overrideDateYear"	"Year"	"Original Translation
-zh_CN: 年
-zh_TW: 年"	"年"
-"options.dev_overrideDayLength"	"Override Day Length In Minutes (Min: 1)"	"Original Translation
-zh_CN: 替代日长度，以分钟为单位（分钟：1）
-zh_TW: 覆寫日長以分鐘計算 (分鐘：1)"	"替代日长度，以分钟为单位（分钟：1）"
-"options.dev_overrideRealmsFeatures"	"Override Realms Features"	"Original Translation
-zh_CN: 覆盖 Realms 功能
-zh_TW: 覆寫 Realms 功能"	"覆盖Realm功能"
-"options.dev_overrideTimeScale"	"Scale Speed That Time Passes (Min: 1, Default: 1)"	"Original Translation
-zh_CN: 时间流逝的刻度速度（最小：1，默认：1）
-zh_TW: 調整時間的速度 (最小：1，預設：1)"	"时间流逝的刻速率（最小：1，默认：1）"
-"options.dev_overrideVersionMajor"	"Major"	"Original Translation
-zh_CN: 主要
-zh_TW: 主要"	"主版本号"
-"options.dev_overrideVersionMinor"	"Minor"	"Original Translation
-zh_CN: 次要
-zh_TW: 次要"	"次版本号"
-"options.dev_overrideVersionPatch"	"Patch"	"Original Translation
-zh_CN: 补丁
-zh_TW: 修補"	"修正版本号"
-"options.dev_overrideXboxEnvironment"	"Override Xbox Sandbox (requires restart)"	"Original Translation
-zh_CN: 覆盖 Xbox 沙盒（需要重新启动）
-zh_TW: 覆蓋 Xbox 沙箱 (需要重新開機)"	"覆盖Xbox沙盒环境（需要重启）"
-"options.dev_overrideXboxEnvironmentWindows"	"Override Xbox Sandbox (OS controlled on Windows)"	"Original Translation
-zh_CN: 覆盖 Xbox 沙盒（在 Windows 上控制的操作系统）
-zh_TW: 覆蓋 Xbox 沙箱 (在 Windows 上控制的作業系統)"	"覆盖Xbox沙盒环境（Windows上控制的系统）"
-"options.dev_playfab_token_refresh_threshold"	"Playfab Token Refresh Threshold Minutes"	"Original Translation
-zh_CN: Playfab 令牌刷新阈值分钟数
-zh_TW: Playfab 代幣重新整理閾值分鐘數"	"Playfab令牌刷新阈值（分钟）"
-"options.dev_realmsCommerceV2"	"Realms Commerce V2"	"Original Translation
-zh_CN: Realms Commerce V2
-zh_TW: Realms 商務 V2"	"Realm商城V2"
-"options.dev_realmsCommerceV2.enabled"	"Enable Commerce V2"	"Original Translation
-zh_CN: 启用 Commerce V2
-zh_TW: 啟用商務 V2"	"启用商城V2"
-"options.dev_realmsEndpoint"	"Realms Endpoint"	"Original Translation
-zh_CN: Realms 端点
-zh_TW: Realms 端點"	"Realm终端"
-"options.dev_realmsEndpointPayment"	"Realms Endpoint Payment"	"Original Translation
-zh_CN: Realms 端点支付
-zh_TW: Realms 端點付款"	"Realm终端支付"
-"options.dev_realmsEnvironment"	"Realms Environment"	"Original Translation
-zh_CN: Realms 环境
-zh_TW: Realms 環境"	"Realm环境"
-"options.dev_realmsPermissionsEnabledButton"	"Show Realms permissions"	"Original Translation
-zh_CN: 显示 Realms 许可
-zh_TW: 顯示 Realms 權限"	"显示Realm权限"
-"options.dev_realmsRelyingParty"	"Realms Relying Party"	"Original Translation
-zh_CN: Realms 信任方
-zh_TW: 倚賴 Realms 的一方"	"Realm信任方"
-"options.dev_realmsRelyingPartyPayment"	"Realms Relying Party Payment"	"Original Translation
-zh_CN: Realms 信任方支付
-zh_TW: 倚賴 Realms 的一方付款"	"Realm信任方支付"
-"options.dev_realmsSku"	"Realms SKU"	"Original Translation
-zh_CN: Realms SKU
-zh_TW: Realms SKU"	"Realms SKU"
-"options.dev_realms_environment.dev"	"Dev"	"Original Translation
-zh_CN: 开发
-zh_TW: 開發"	"开发"
-"options.dev_realms_environment.local"	"Local"	"Original Translation
-zh_CN: 本地
-zh_TW: 本機"	"本地"
-"options.dev_realms_environment.production"	"Production"	"Original Translation
-zh_CN: 生产
-zh_TW: 製作"	"生产环境"
-"options.dev_realms_environment.staging"	"Staging"	"Original Translation
-zh_CN: 预备
-zh_TW: 預備"	"模拟环境"
-"options.dev_realms_sku.default"	"Default"	"Original Translation
-zh_CN: 默认
-zh_TW: 預設"	"默认"
-"options.dev_realms_sku.fiveday"	"Five Days"	"Original Translation
-zh_CN: 五天
-zh_TW: 五天"	"五天"
-"options.dev_realms_sku.production"	"Production"	"Original Translation
-zh_CN: 生产
-zh_TW: 製作"	"生产"
-"options.dev_renderBoundingBox"	"Render bounding box"	"Original Translation
-zh_CN: 能见度边界框
-zh_TW: 呈現週框方塊"	"渲染边界框"
-"options.dev_renderGoalState"	"Render goal state"	"Original Translation
-zh_CN: 能见度目标状态
-zh_TW: 呈現目標狀態"	"渲染目标状态"
-"options.dev_renderMobInfoState"	"Render mob info state"	"Original Translation
-zh_CN: 渲染生物信息状态
-zh_TW: 轉譯生物資訊狀態"	"渲染生物信息状态"
-"options.dev_renderPaths"	"Render paths"	"Original Translation
-zh_CN: 能见度路径
-zh_TW: 呈現路徑"	"渲染路径"
-"options.dev_render_attach_pos.all"	"All"	"Original Translation
-zh_CN: 全部
-zh_TW: 全部"	"全部"
-"options.dev_render_attach_pos.body_pos"	"Body Position"	"Original Translation
-zh_CN: 身体位置
-zh_TW: 身體位置"	"身体位置"
-"options.dev_render_attach_pos.breath_pos"	"Breathing Position"	"Original Translation
-zh_CN: 呼吸位置
-zh_TW: 呼吸位置"	"呼吸位置"
-"options.dev_render_attach_pos.eyes_pos"	"Eyes Position"	"Original Translation
-zh_CN: 眼睛位置
-zh_TW: 眼睛位置"	"眼睛位置"
-"options.dev_render_attach_pos.feet_pos"	"Feet Position"	"Original Translation
-zh_CN: 足部位置
-zh_TW: 腳部位置"	"脚部位置"
-"options.dev_render_attach_pos.head_pos"	"Head Position"	"Original Translation
-zh_CN: 头颅位置
-zh_TW: 頭顱位置"	"头颅位置"
-"options.dev_render_attach_pos.none"	"Off"	"Original Translation
-zh_CN: 关闭
-zh_TW: 關閉"	"关"
-"options.dev_resetAllEndpointOverrides"	"Reset All Endpoints"	"Original Translation
-zh_CN: 重置所有端点
-zh_TW: 重設所有端點"	"重置所有端点"
-"options.dev_resetClientId"	"Reset client ID"	"Original Translation
-zh_CN: 重置客户端 ID
-zh_TW: 重置用戶端 ID"	"重置客户端ID"
-"options.dev_resetOverrideDate"	"Reset Override Date"	"Original Translation
-zh_CN: 重置替代日期时间
-zh_TW: 重設覆寫日期"	"重置替代日期时间"
-"options.dev_resetToDefault"	"Reset To Default"	"Original Translation
-zh_CN: 重置为默认值
-zh_TW: 重設為預設值"	"重置为默认"
-"options.dev_reset_day_one_experience"	"Reset Day One Experience"	"Original Translation
-zh_CN: 重置第一天游戏内容
-zh_TW: 重設第一天體驗"	"重置第一天游戏体验内容"
-"options.dev_reset_entitlements"	"Reset All Entitlements"	"Original Translation
-zh_CN: 重设所有权利
-zh_TW: 重設所有權限"	"重置所有权限"
-"options.dev_reset_entitlements_error_unfinished"	"Warning, not all entitlements were properly deleted. Try running the command again, possibly after restarting the client."	"Original Translation
-zh_CN: 警告，未正确删除所有权限。请尝试再次运行该命令，如有可能，请在重启客户端之后尝试。
-zh_TW: 警告，並非所有權限都被正確刪除。請嘗試再次執行指令，可能需要在重新啟動用戶端後執行。"	"警告：部分权限未成功删除。请尝试再次运行该命令，推荐在此之前重启客户端。"
-"options.dev_reset_entitlements_loading"	"Resetting Entitlements, this dialog will close once the process finishes. You can close this window, but closing the game before this command finishes may result in unexpected behavior."	"Original Translation
-zh_CN: 重设权限，该对话框将在处理完成后关闭。您可以关闭此窗口，但在此命令完成前关闭游戏可能会导致意想不到的结果。
-zh_TW: 正在重設權限，此對話方塊將在處理完成後關閉。你可以關閉此視窗，但在指令完成前關閉遊戲可能會導致意外行為。"	"重置权限，这个对话框将在进程结束后关闭。你可以关闭此窗口，但在进程结束之前关闭游戏可能会导致意外结果。"
-"options.dev_reset_entitlements_success"	"Entitlements successfully deleted."	"Original Translation
-zh_CN: 权限删除成功。
-zh_TW: 權限已成功刪除。"	"权限删除成功。"
-"options.dev_reset_entitlements_warning"	"Warning! This will delete all of your entitlements, including legacy entitlements that you may not be able to get back! This operation may take a while if you have a large number of entitlements. Are you sure you want to continue?"	"Original Translation
-zh_CN: 警告！这将删除您的所有权限，包括可能无法恢复的旧版权限！如果您有大量权限，此操作可能需要一段时间。确定要继续吗？
-zh_TW: 警告！這將刪除你的所有權限，包括你可能無法取回的舊版權限！如果你有大量權限，此操作可能需要一些時間。你確定要繼續嗎？"	"警告：此操作将删除你的所有权限，包括可能无法恢复的旧版权限！若权限较多，则可能需要一些时间。你确定要继续吗？"
-"options.dev_reset_new_player_flow"	"Reset New Player Flow (must delete worlds and packs)"	"Original Translation
-zh_CN: 重置新玩家流程（必须删除世界和包）
-zh_TW: 重設新玩家流程 (必須刪除世界和套件)"	"重置新玩家流（必须删除世界和包）"
-"options.dev_reset_wallet"	"Reset Wallet"	"Original Translation
-zh_CN: 重置电子钱包
-zh_TW: 重設電子錢包"	"重置Minecon数量"
-"options.dev_serverInstanceThread"	"Server Instance Thread"	"Original Translation
-zh_CN: 服务器实例线程
-zh_TW: 伺服器執行個體執行緒"	"服务器实例线程"
-"options.dev_serviceOverrideType"	"Override Type"	"Original Translation
-zh_CN: 替代类型
-zh_TW: 覆寫類型"	"覆盖类型"
-"options.dev_serviceOverrideTypeCustom"	"Custom"	"Original Translation
-zh_CN: 自定义
-zh_TW: 自訂"	"自定义"
-"options.dev_serviceOverrideTypeMultibranch"	"Multi-branch Deployment"	"Original Translation
-zh_CN: 多分支部署
-zh_TW: 多重分支部署"	"多分支部署"
-"options.dev_showBuildInfo"	"Show build info"	"Original Translation
-zh_CN: 显示版本信息
-zh_TW: 顯示建造資訊"	"显示构建信息"
-"options.dev_showChatMessageAttribution"	"Show chat message attribution tags"	"Original Translation
-zh_CN: 显示聊天信息属性标签
-zh_TW: 顯示聊天訊息屬性標籤"	"显示聊天消息属性标签"
-"options.dev_showDevConsoleButton"	"Show dev console button"	"Original Translation
-zh_CN: 显示开发控制台按钮
-zh_TW: 顯示開發控制台按鈕"	"显示开发控制台按钮"
-"options.dev_showDiscoveryOverridePanel"	"Override Service Endpoints"	"Original Translation
-zh_CN: 覆盖服务端点
-zh_TW: 覆寫服務端點"	"覆盖服务端点"
-"options.dev_show_display_logged_error"	"Display logged errors"	"Original Translation
-zh_CN: 显示记录的错误
-zh_TW: 顯示登入錯誤"	"显示已记录的错误"
-"options.dev_show_display_logged_error_marketplace"	"Marketplace errors"	"Original Translation
-zh_CN: 市场错误
-zh_TW: 市集錯誤"	"市场错误"
-"options.dev_show_display_logged_error_osi"	"OSI errors"	"Original Translation
-zh_CN: OSI 错误
-zh_TW: OSI 錯誤"	"OSI错误"
-"options.dev_show_display_logged_error_other"	"Other errors"	"Original Translation
-zh_CN: 其他错误
-zh_TW: 其他錯誤"	"其他错误"
-"options.dev_show_display_logged_error_ui"	"UI errors"	"Original Translation
-zh_CN: UI 错误
-zh_TW: UI 錯誤"	"UI错误"
-"options.dev_side_by_side_comparison_rate"	"Side By Side Comparison Rate"	"Original Translation
-zh_CN: 并排比较率
-zh_TW: 角色比較評價"	"并排比较率"
-"options.dev_storeOfferQueryRequiresXbl"	"Require XBL for Store Offers"	"Original Translation
-zh_CN: 需要 XBL 才能享受商店特惠
-zh_TW: 商店優惠需要 XBL"	"需要XBL才能享受商店特惠"
-"options.dev_sunset_overrides"	"Enable sunset overrides"	"Original Translation
-zh_CN: 启用日落覆盖
-zh_TW: 啟用日落覆寫"	"启用落后淘汰"
-"options.dev_sunset_status"	"Treat device as fully sunset"	"Original Translation
-zh_CN: 将设备视为完全淘汰
-zh_TW: 將裝置視為完全日落"	"将设备视为完全淘汰"
-"options.dev_sunsetting_tier"	"Sunsetting Tier"	"Original Translation
-zh_CN: 淘汰阶段
-zh_TW: 日落階段"	"淘汰批次"
-"options.dev_sunsetting_tier.five"	"Tier 5 - iOS 12 & Nougat"	"Original Translation
-zh_CN: 第 5 级 - iOS 和 Nougat
-zh_TW: 第 5 層 - iOS 12 和牛軋糖"	"第5批 - iOS 12 & Nougat"
-"options.dev_sunsetting_tier.four"	"Tier 4 - 1024MB"	"Original Translation
-zh_CN: 阶段 4 - 1024MB
-zh_TW: 第 4 層 - 1024MB"	"第4批 - 1024MB"
-"options.dev_sunsetting_tier.not_pending"	"Not Pending"	"Original Translation
-zh_CN: 未搁置
-zh_TW: 未擱置"	"非待定"
-"options.dev_sunsetting_tier.one"	"Tier 1 - Initial"	"Original Translation
-zh_CN: 阶段 1 - 初始
-zh_TW: 第 1 層 - 起始"	"第1批 - 初始"
-"options.dev_sunsetting_tier.six"	"Tier 6 - iOS 13, Android 8, VR devices"	"Original Translation
-zh_CN: 第 6 级·- iOS 13、Android 8 和 VR 设备
-zh_TW: 第 6 層 - iOS 13、Android 8、VR 裝置"	"第6批 - iOS 13、Android 8、VR设备"
-"options.dev_sunsetting_tier.three"	"Tier 3 - FireTV"	"Original Translation
-zh_CN: 阶段 3 - FireTV
-zh_TW: 第 3 層 - 火焰電視"	"第3批 - FireTV"
-"options.dev_sunsetting_tier.two"	"Tier 2 - KitKat"	"Original Translation
-zh_CN: 阶段 2 - KitKat
-zh_TW: 第 2 層 - KitKat"	"第2批 - KitKat"
-"options.dev_transport_layer"	"Transport Layer Type"	"Original Translation
-zh_CN: 传输层类型
-zh_TW: 運輸層類型"	"传输层类型"
-"options.dev_transport_layer.nethernet_mpsd"	"NetherNet (MPSD)"	"Original Translation
-zh_CN: NetherNet (MPSD)
-zh_TW: NetherNet (MPSD)"	"NetherNet（MPSD）"
-"options.dev_transport_layer.nethernet_websockets"	"NetherNet (WebSockets)"	"Original Translation
-zh_CN: NetherNet (WebSockets)
-zh_TW: NetherNet (WebSocket)"	"NetherNet (WebSockets)"
-"options.dev_transport_layer.raknet"	"RakNet"	"Original Translation
-zh_CN: RakNet
-zh_TW: RakNet"	"RakNet"
-"options.dev_unusedRealmsFeaturesTitle"	"Disabled Realms Feature Flags"	"Original Translation
-zh_CN: 已禁用 Realms 功能标志
-zh_TW: 已停用 Realms 功能旗幟"	"已禁用的Realm功能"
-"options.dev_unusedTreatmentsTitle"	"Unused Treatments"	"Original Translation
-zh_CN: 未使用的治疗方法
-zh_TW: 未使用的處理"	"未使用的处理"
-"options.dev_updateOverrideDate"	"Update Override Date"	"Original Translation
-zh_CN: 更新替代日期
-zh_TW: 更新覆寫日期"	"更新替代日期"
-"options.dev_updateVersionOverride"	"Update Client Version Override"	"Original Translation
-zh_CN: 更新客户端版本覆盖
-zh_TW: 更新用戶端版本覆寫"	"更新客户端版本覆盖"
-"options.dev_useIPv6Only"	"Use IPv6 Only"	"Original Translation
-zh_CN: 仅使用 IPv6
-zh_TW: 僅使用 IPv6"	"仅使用IPv6"
-"options.dev_useLocalServer"	"Use local server"	"Original Translation
-zh_CN: 使用本地服务器
-zh_TW: 使用本機伺服器"	"使用本地服务器"
-"options.dev_useOverrideDate"	"Use Override Date"	"Original Translation
-zh_CN: 使用替代日期
-zh_TW: 使用覆寫日期"	"使用替代日期"
-"options.dev_useZippedInPackagePacks"	"Use Zipped In-package Packs"	"Original Translation
-zh_CN: 使用压缩包内的包
-zh_TW: 使用經過 ZIP 壓縮的封裝套件"	"使用压缩包内的包"
-"options.dev_use_fast_chunk_culling"	"Use Fast Chunk Culling"	"Original Translation
-zh_CN: 使用快速区块精选
-zh_TW: 使用快速區塊選擇"	"使用快速区块表面剪裁"
-"options.dev_use_fps_independent_turning"	"Use FPS-independent Turning"	"Original Translation
-zh_CN: 使用 FPS 独立转弯
-zh_TW: 使用獨立於 FPS 的迴轉"	"使用FPS独立转弯"
-"options.dev_xboxEnvironment"	"Xbox Sandbox Environment (requires restart)"	"Original Translation
-zh_CN: Xbox 沙盒环境（需要重新启动）
-zh_TW: Xbox 沙箱環境 (需要重新開機)"	"Xbox沙盒环境（需要重启）"
-"options.dev_xbox_environment.dev"	"Dev"	"Original Translation
-zh_CN: 开发
-zh_TW: 開發"	"开发版"
-"options.dev_xbox_environment.dev_achievement"	"Dev achievement"	"Original Translation
-zh_CN: 开发成就
-zh_TW: 開發成就"	"开发版成就"
-"options.dev_xbox_environment.retail"	"Retail"	"Original Translation
-zh_CN: 零售
-zh_TW: 零售"	"零售版"
 "options.difficulty"	"Difficulty"	"Original Translation
 zh_CN: 难度
 zh_TW: 難易度"	"难度"
@@ -45232,30 +44647,9 @@ zh_TW: 普通"	"普通"
 "options.difficulty.peaceful"	"Peaceful"	"Original Translation
 zh_CN: 和平
 zh_TW: 和平"	"和平"
-"options.discoveryEnvironment"	"Discovery Environment (Requires Restart)"	"Original Translation
-zh_CN: Discovery 环境（需要重新启动）
-zh_TW: 發現環境 (需要重新啟動)"	"Discovery环境（需要重启）"
-"options.discoveryEnvironment.dev"	"Dev [Unstable]"	"Original Translation
-zh_CN: 开发 [Unstable]
-zh_TW: 開發 [不穩定]"	"开发 [不稳定]"
-"options.discoveryEnvironment.local"	"Local"	"Original Translation
-zh_CN: 本地
-zh_TW: 本機"	"本地"
-"options.discoveryEnvironment.perf"	"Perf [Very Unstable]"	"Original Translation
-zh_CN: 性能 [非常不稳定]
-zh_TW: 效能 [非常不穩定]"	"性能 [非常不稳定]"
-"options.discoveryEnvironment.production"	"Production"	"Original Translation
-zh_CN: 生产
-zh_TW: 製作"	"生产"
-"options.discoveryEnvironment.staging"	"Staging"	"Original Translation
-zh_CN: 预备
-zh_TW: 預備"	"预备"
 "options.dpadscale"	"D-Pad Size"	"Original Translation
 zh_CN: 方向键大小
 zh_TW: 方向鍵大小"	"方向键大小"
-"options.dwellbeforedragtime"	"Dwell Time Before Dragging(ms)"	"Original Translation
-zh_CN: 拖动前的停留时间 (ms)
-zh_TW: 拖動前的停留時間(ms)"	"拖动前停留时间 (ms)"
 "options.ecoMode"	"Power-Saving Features"	"Original Translation
 zh_CN: 节能功能
 zh_TW: 省電功能"	"节能模式"
@@ -45385,15 +44779,6 @@ zh_TW: 以呈現「遠」的距離 (目前使用的是 32 位元的)"	"选项“
 "options.fboEnable"	"Enable FBOs"	"Original Translation
 zh_CN: 启用帧缓冲器
 zh_TW: 啟用 FBOs"	"启用FBO"
-"options.feedback"	"Give feedback"	"Original Translation
-zh_CN: 提供反馈
-zh_TW: 提供意見回饋"	"提供反馈"
-"options.feedback.description"	"We would love to hear what you think of this new design. Keep in mind that it's still work in progress and some functionality might be missing"	"Original Translation
-zh_CN: 我们想听听你对这个新设计的意见。请注意新设计还未完工，一些功能可能缺失
-zh_TW: 我們很想聽聽您對這個新設計的看法。請注意，此功能仍在開發中，部分內容可能尚未實裝"	"我们想听听你对这个新设计的意见。请注意新设计还未完工，一些功能可能缺失"
-"options.feedback.title"	"Welcome to design preview!"	"Original Translation
-zh_CN: 欢迎观看设计预览！
-zh_TW: 歡迎來到設計預覽！"	"欢迎来到设计预览！"
 "options.fileLocation.title.name"	"File storage location"	"Original Translation
 zh_CN: 文件存储位置
 zh_TW: 檔案儲存位置"	"文件存储位置"
@@ -45430,9 +44815,6 @@ zh_TW: 篩選不雅字詞"	"过滤不雅用语"
 "options.filterProfanity.tooltip"	"Turns on profanity filtering. When on, a text filter is applied to what you see. When off, you can see most text unfiltered."	"Original Translation
 zh_CN: 打开不雅词汇过滤器。打开时，文本过滤器将应用于所看到的内容。关闭时，可以看到大多数未过滤的文本。
 zh_TW: 開啟不雅字詞篩選。開啟後，文字篩選器會套用在你看到的內容上。關閉後，你可以看到大多數未篩選的文字。"	"开启不雅用语过滤器。开启时，文本过滤器会过滤你看到的内容。关闭时，你可以看到大多数未过滤的文本。"
-"options.flighting_debug"	"Flighting Debug"	"Original Translation
-zh_CN: 飞行调试
-zh_TW: 正式發行前小眾測試偵錯"	"飞行调试"
 "options.font_license"	"Font License"	"Original Translation
 zh_CN: 字体证书
 zh_TW: 字體授權"	"字体许可协议"
@@ -46372,9 +45754,9 @@ zh_TW: 設定檔"	"资料"
 "options.profileTitle"	"User Profile and Settings"	"Original Translation
 zh_CN: 用户档案和设置
 zh_TW: 使用者設定檔和設定"	"用户资料和设置"
-"options.protocolversion.format"	"Protocol Version: %1%s"	"Original Translation
+"options.protocolversion.format"	"Protocol Version: %s"	"Original Translation
 zh_CN: 协议版本：%1%s
-zh_TW: 協定版本：%1%s"	"协议版本：%1%s"
+zh_TW: 協定版本：%1%s"	""
 "options.qualityButton"	"Video Quality Settings..."	"Original Translation
 zh_CN: 视频质量设置…
 zh_TW: 視訊品質設定..."	"视频质量设置…"
@@ -46432,9 +45814,6 @@ zh_TW: 關閉"	"关"
 "options.reflectionsQuality.ultra"	"Ultra"	"Original Translation
 zh_CN: 超级
 zh_TW: 超高"	"极高"
-"options.remote_imgui_toggle"	"Remote Imgui Enabled"	"Original Translation
-zh_CN: 已启用远程 Imgui
-zh_TW: 已啟用遠端 Imgui"	"启用远程Imgui"
 "options.renderClouds"	"Render Clouds"	"Original Translation
 zh_CN: 渲染云
 zh_TW: 產生雲朵"	"渲染云"
@@ -46477,9 +45856,6 @@ zh_TW: 基本"	"基本"
 "options.renderingProfile.superfancy"	"Super Fancy"	"Original Translation
 zh_CN: 超级花式
 zh_TW: 超級華麗"	"超高品质"
-"options.resetOnStart"	"Reset On Start"	"Original Translation
-zh_CN: 启动时重置
-zh_TW: 啟動時重設"	"启动时重置"
 "options.resetSettings"	"Reset to Default"	"Original Translation
 zh_CN: 重置为默认设置
 zh_TW: 重設為預設值"	"重置为默认"
@@ -46633,9 +46009,6 @@ zh_TW: 啟用螢幕按鈕，可將相機視角從第一人稱切換至第三人�
 "options.showToggleCameraPerspectiveButton.name"	"Camera perspective button"	"Original Translation
 zh_CN: 摄像机视角按钮
 zh_TW: 相機視角按鈕"	"显示切换视角按钮"
-"options.showTouchControlSelectionScreen"	"Show Touch Control Selection Screen"	"Original Translation
-zh_CN: 显示触控选择屏幕
-zh_TW: 顯示觸控控制項選擇畫面"	"显示触控选择屏幕"
 "options.showautosaveicon"	"Show Autosave Icon"	"Original Translation
 zh_CN: 显示自动保存图标
 zh_TW: 顯示自動儲存圖示"	"显示自动保存图标"
@@ -46792,9 +46165,6 @@ zh_TW: 調整使用望遠鏡時的鏡頭速度"	"调整使用望远镜时的视�
 "options.spyglassdampen.name"	"Spyglass damping"	"Original Translation
 zh_CN: 望远镜移动速度
 zh_TW: 望遠鏡減速"	"望远镜移动阻尼"
-"options.stacksplittingtriggertime"	"Stack Splitting Time(ms)"	"Original Translation
-zh_CN: 堆栈拆分时间 (ms)
-zh_TW: 堆疊拆分時間(ms)"	"堆叠拆分时间 (ms)"
 "options.staticjoystick"	"Lock Joystick"	"Original Translation
 zh_CN: 锁定摇杆
 zh_TW: 鎖定搖桿"	"锁定摇杆"
@@ -47317,18 +46687,6 @@ zh_TW: 關閉"	"关"
 "options.volumetricFogQuality.ultra"	"Ultra"	"Original Translation
 zh_CN: 超级
 zh_TW: 超高"	"极高"
-"options.vsync"	"Use VSync"	"Original Translation
-zh_CN: 使用垂直同步
-zh_TW: 使用 VSync"	"开启垂直同步"
-"options.vsync.adaptive"	"Adaptive Vertical Sync"	"Original Translation
-zh_CN: 自适应垂直同步
-zh_TW: 調適性垂直同步"	"自适应垂直同步"
-"options.vsync.off"	"No Vertical Sync"	"Original Translation
-zh_CN: 无垂直同步
-zh_TW: 沒有垂直同步"	"关闭垂直同步"
-"options.vsync.on"	"Vertical Sync"	"Original Translation
-zh_CN: 垂直同步
-zh_TW: 垂直同步"	"垂直同步"
 "options.websocketEncryption"	"Require Encrypted Websockets"	"Original Translation
 zh_CN: 需要加密的 Websocket
 zh_TW: 需要有加密的 WebSockets"	"需要加密的WebSocket"
@@ -52558,6 +51916,12 @@ zh_TW: 將選取範圍內的所有方塊用空氣方塊取代。"	"使用空气�
 "resourcePack.editor.entityInspector.toolRail.description"	"Left click on an entity to view and edit its properties."	"Original Translation
 zh_CN: 左键点击实体以查看并编辑其属性。
 zh_TW: 在實體上按下滑鼠左鍵以檢視並編輯其屬性。"	"鼠标左键单击实体以查看与编辑其属性。"
+"resourcePack.editor.exportProgress.step.bakingLayouts"	"Baking layouts (%1$s of %2$s)"	"Original Translation"	""
+"resourcePack.editor.exportProgress.step.exportingWorld"	"Copying the world"	"Original Translation"	""
+"resourcePack.editor.exportProgress.step.finishing"	"Finishing..."	"Original Translation"	""
+"resourcePack.editor.exportProgress.step.removingBakedLayouts"	"Removing baked layouts from the editor world (%1$s of %2$s)"	"Original Translation"	""
+"resourcePack.editor.exportProgress.step.removingLeftoverLayouts"	"Removing layouts left by an interrupted export (%1$s of %2$s)"	"Original Translation"	""
+"resourcePack.editor.exportProgress.step.starting"	"Preparing..."	"Original Translation"	""
 "resourcePack.editor.exportProject.advancedSettings"	"Advanced Settings"	"Original Translation
 zh_CN: 高级设置
 zh_TW: 進階設定"	"高级设置"
@@ -52690,6 +52054,10 @@ zh_TW: 決定 TNT 是否能爆炸。"	"决定TNT是否可以爆炸。"
 "resourcePack.editor.exportProject.advancedSettings.tooltip"	"These are settings that allows for further customization of the world. These settings do not require Cheats to be enabled."	"Original Translation
 zh_CN: 这些设置允许进一步自定义世界，不需要启用作弊。
 zh_TW: 這些設定可以讓您進一步自訂世界。這些設定不需要啟用作弊模式。"	"这些是允许进一步自定义世界的设置。这些设置不需要启用作弊。"
+"resourcePack.editor.exportProject.bakeLayouts"	"Bake Layouts"	"Original Translation"	""
+"resourcePack.editor.exportProject.bakeLayouts.tooltip"	"Places the blocks of every Layout into the exported world. This can take a while in a project with many Layouts; the Layouts are removed from the project again afterwards."	"Original Translation"	""
+"resourcePack.editor.exportProject.cancel"	"Cancel"	"Original Translation"	""
+"resourcePack.editor.exportProject.cancel.tooltip"	"Stops the export. Layouts already baked are still removed from the world. Once the world itself is being exported, the export finishes"	"Original Translation"	""
 "resourcePack.editor.exportProject.cheatsSettings"	"Cheats Settings"	"Original Translation
 zh_CN: 作弊设置
 zh_TW: 作弊設定"	"作弊设置"
@@ -52840,12 +52208,14 @@ zh_TW: 匯出"	"导出"
 "resourcePack.editor.exportProject.exportNotes"	"Export Notes"	"Original Translation
 zh_CN: 导出注意事项
 zh_TW: 匯出備註"	"导出说明"
-"resourcePack.editor.exportProject.exportNotes.busy"	"Another export is in progress, please try again later..."	"Original Translation
+"resourcePack.editor.exportProject.exportNotes.busy"	"Another export or layout bake is in progress, please try again later..."	"Original Translation
 zh_CN: 另一个导出正在进行中，请稍后再试...
-zh_TW: 另一個匯出作業正在進行中，請稍後再試…"	"另一个导出进程正在进行，请稍后重试…"
+zh_TW: 另一個匯出作業正在進行中，請稍後再試…"	""
+"resourcePack.editor.exportProject.exportNotes.cancelling"	"Cancelling... Layouts already baked are being removed from the world"	"Original Translation"	""
 "resourcePack.editor.exportProject.exportNotes.export"	"Exporting Progress"	"Original Translation
 zh_CN: 导出进度
 zh_TW: 匯出進度"	"导出进度"
+"resourcePack.editor.exportProject.exportNotes.exportCancelled"	"The export was cancelled"	"Original Translation"	""
 "resourcePack.editor.exportProject.exportNotes.exportFailed"	"Exporting world was failure"	"Original Translation
 zh_CN: 世界导出失败
 zh_TW: 匯出世界失敗"	"世界导出失败"
@@ -54133,6 +53503,8 @@ zh_TW: 進階設定"	"高级设置"
 "resourcePack.editor.playtest.AdvancedSettings.tooltip"	"These are settings that allows for further customization of the world. These settings do not require Cheats to be enabled."	"Original Translation
 zh_CN: 这些设置允许进一步自定义世界，不需要启用作弊。
 zh_TW: 這些設定可以讓您進一步自訂世界。這些設定不需要啟用作弊模式。"	"这些是允许进一步自定义世界的设置。这些设置不需要启用作弊。"
+"resourcePack.editor.playtest.Dialog.BakeLayouts"	"Bake Layouts"	"Original Translation"	""
+"resourcePack.editor.playtest.Dialog.BakeLayouts.tooltip"	"Places the blocks of every Layout into the test world. This can take a while in a project with many Layouts; the Layouts are removed from the project again afterwards."	"Original Translation"	""
 "resourcePack.editor.playtest.Dialog.DaylightCycle"	"Daylight Cycle"	"Original Translation
 zh_CN: 昼夜更替
 zh_TW: 日夜循環"	"昼夜更替"
@@ -54214,6 +53586,12 @@ zh_TW: 測試世界"	"测试世界"
 "resourcePack.editor.playtest.keyBinding.tooltip"	"Activate Test World panel."	"Original Translation
 zh_CN: 激活测试世界面板。
 zh_TW: 啟動測試世界面板。"	"启用测试世界面板。"
+"resourcePack.editor.playtest.progress.cancel"	"Cancel"	"Original Translation"	""
+"resourcePack.editor.playtest.progress.cancel.tooltip"	"Stops creating the test world, so you stay in the editor. Layouts already baked are still removed from the world"	"Original Translation"	""
+"resourcePack.editor.playtest.progress.cancelling"	"Cancelling... Layouts already baked are being removed from the world"	"Original Translation"	""
+"resourcePack.editor.playtest.progress.message"	"Preparing the test world..."	"Original Translation"	""
+"resourcePack.editor.playtest.progress.title"	"Creating Test World"	"Original Translation"	""
+"resourcePack.editor.playtestResult.Cancelled"	"Test World cancelled"	"Original Translation"	""
 "resourcePack.editor.playtestResult.EditorSystemFailure"	"Editor System Failure"	"Original Translation
 zh_CN: 编辑器系统失败
 zh_TW: 編輯者系統故障"	"编辑器系统运行失败"
@@ -54250,12 +53628,21 @@ zh_TW: 世界匯出忙碌"	"世界导出繁忙"
 "resourcePack.editor.playtestResult.WorldExportFailed"	"World Export Failed"	"Original Translation
 zh_CN: 世界导出失败
 zh_TW: 世界匯出失敗"	"世界导出失败"
+"resourcePack.editor.prefab.bake.captureUnreadable"	"A saved copy of the world under a baked layout could not be read and was set aside as '%s'. That layout may still be baked into the world"	"Original Translation"	""
 "resourcePack.editor.prefab.bake.layoutMissing"	"Layout instance '%s' cannot be baked because its Layout no longer exists"	"Original Translation
 zh_CN: 布局实例'%s'无法烘焙，因为其布局已不存在
 zh_TW: 佈局實例「%s」無法烘焙，因為其佈局已不存在"	"布局实例“%s”无法烘焙，因为其布局已不存在"
 "resourcePack.editor.prefab.bake.noStructures"	"Layout instance '%s' of Layout '%s' cannot be baked because the Layout contains no structures"	"Original Translation
 zh_CN: 布局实例'%s'（所属布局：'%s'）无法烘焙，因为该布局未包含任何结构
 zh_TW: 佈局實例「%s」無法烘焙，因為佈局「%s」未包含任何結構"	"布局“%s”的布局实例“%s”无法烘焙，因为此布局不包含任何结构"
+"resourcePack.editor.prefab.bake.recovered"	"Removed the layouts left baked in the world by an interrupted export or test world"	"Original Translation"	""
+"resourcePack.editor.prefab.bake.recovering"	"Removing %s layout(s) left baked in the world by an interrupted export or test world. Export and Test World are unavailable until this finishes"	"Original Translation"	""
+"resourcePack.editor.prefab.bake.recovery.message"	"Removing layouts left baked in the world by an interrupted export or test world. The editor is unavailable until this finishes"	"Original Translation"	""
+"resourcePack.editor.prefab.bake.recovery.preparing"	"Preparing..."	"Original Translation"	""
+"resourcePack.editor.prefab.bake.recovery.progress"	"Removing layouts (%1$s of %2$s)"	"Original Translation"	""
+"resourcePack.editor.prefab.bake.recovery.title"	"Removing Baked Layouts"	"Original Translation"	""
+"resourcePack.editor.prefab.bake.recoveryFailed"	"Some layouts left baked in the world by an interrupted export or test world could not be removed. They will be removed the next time the world is opened or exported"	"Original Translation"	""
+"resourcePack.editor.prefab.bake.restoreIncomplete"	"Some layouts baked into the world for the export or test world could not be removed from the editor world. They will be removed the next time the world is opened or exported"	"Original Translation"	""
 "resourcePack.editor.prefab.bake.structureLoadFailed"	"Layout instance '%s' of Layout '%s' cannot be baked because structure '%s' could not be loaded"	"Original Translation
 zh_CN: 布局实例'%s'（所属布局：'%s'）无法烘焙，因为结构'%s'无法加载
 zh_TW: 佈局實例「%s」無法烘焙，因為無法載入佈局「%s」中的結構「%s」"	"布局“%s”的布局实例“%s”无法烘焙，因为无法加载结构“%s”"
@@ -54295,9 +53682,9 @@ zh_TW: 空的欄位"	"空栏位"
 "resourcePack.editor.realmsPublish.PublishConfirmationOptOut"	"Don't ask again for this Realm and session."	"Original Translation
 zh_CN: 不要再次询问此 Realm 和会话。
 zh_TW: 此 Realm 與此工作階段不再詢問。"	"不再询问此Realm和会话"
-"resourcePack.editor.realmsPublish.PublishConfirmationWarning"	"This will remove the current world from the selected slot and replace it with your current Editor world (the selected slot will also become the active slot for your Realm). Your Realm's members will have access to your newly replaced world. If you would like to save your current world before publishing, to prevent data loss, cancel this dialog and select ""Download"" before you ""Publish"". Select ""Confirm"" to continue and replace your current world."	"Original Translation
+"resourcePack.editor.realmsPublish.PublishConfirmationWarning"	"This will remove the current world from the selected slot and replace it with your current Editor world (the selected slot will also become the active slot for your Realm). Your Realm's members will have access to your newly replaced world. To save the slot's current content before publishing, cancel this dialog and download it first. Select ""Confirm"" to continue and replace your current world. Anyone currently playing will be temporarily disconnected."	"Original Translation
 zh_CN: 这将从所选槽中移除当前世界，并将其替换为当前编辑器世界（所选槽也将成为你的 Realm 的启用槽）。你的 Realm 成员将可以访问新替换的世界。如果你想在发布之前保存当前世界，以便防止数据丢失，请取消此对话框并选择“下载”，然后再“发布”。选择“确认”以继续并替换当前世界。
-zh_TW: 這將會從選定的欄位中移除目前的世界，並用您目前的編輯器世界取而代之 (選定的欄位也將成為您 Realm 的啟用中欄位) 。您 Realm 的成員將能存取您新替換的世界。如果您想在發布前儲存目前的世界以避免資料遺失，請取消此對話方塊，並在「發布」前選擇「下載」。選擇「確認」以繼續並替換您目前的世界。"	"此操作将从选中的栏位中移除当前世界，并用你当前的编辑器世界替换此世界（选中的栏位也将成为你Realm的已启用栏位）。你的Realm成员将可以访问新替换的世界。如果你希望在发布前保存当前世界以防止数据丢失，请取消此对话框并在“发布”之前选择“下载”。选择“确认”以继续并替换当前世界。"
+zh_TW: 這將會從選定的欄位中移除目前的世界，並用您目前的編輯器世界取而代之 (選定的欄位也將成為您 Realm 的啟用中欄位) 。您 Realm 的成員將能存取您新替換的世界。如果您想在發布前儲存目前的世界以避免資料遺失，請取消此對話方塊，並在「發布」前選擇「下載」。選擇「確認」以繼續並替換您目前的世界。"	""
 "resourcePack.editor.realmsPublish.PublishFailed"	"Publish to Realms failed. Please try again later."	"Original Translation
 zh_CN: 发布到 Realms 失败。请稍后重试。
 zh_TW: 發布到 Realms 失敗。請稍後再試。"	"发布到Realm失败。请稍后重试。"
@@ -54337,9 +53724,16 @@ zh_TW: 無法發布到 Realms。尚未選取 Realm。"	"无法发布到Realm。�
 "resourcePack.editor.realmsPublish.UnableToPublishMissingRealmSlot"	"Unable to publish to Realms. No Realm Slot selected."	"Original Translation
 zh_CN: 无法发布到 Realms。未选择任何 Realm 槽。
 zh_TW: 無法發布到 Realms。尚未選取 Realm 欄位。"	"无法发布到Realm。未选择Realm栏位。"
+"resourcePack.editor.realmsPublish.button.downloadProject"	"Download project"	"Original Translation"	""
+"resourcePack.editor.realmsPublish.button.downloadWorld"	"Download world"	"Original Translation"	""
+"resourcePack.editor.realmsPublish.cancel.tooltip"	"Stops publishing before the upload to Realms starts. Layouts already baked are still removed from the world"	"Original Translation"	""
+"resourcePack.editor.realmsPublish.cancelling"	"Cancelling..."	"Original Translation"	""
 "resourcePack.editor.realmsPublish.dedicatedServerWarning"	"Publish to Realms is unavailable when using a Dedicated Server."	"Original Translation
 zh_CN: 在使用专用服务器时，发布到 Realms 功能不可用。
 zh_TW: 使用專用伺服器時無法發布到 Realms。"	"使用专用服务器时无法发布到Realm。"
+"resourcePack.editor.realmsPublish.downloadProjectFailed"	"Downloading project from Realms failed."	"Original Translation"	""
+"resourcePack.editor.realmsPublish.downloadProjectSuccess"	"Downloading project from Realms was successful. The project has been imported and is ready to open in Editor."	"Original Translation"	""
+"resourcePack.editor.realmsPublish.downloadingProject"	"Downloading project from Realms..."	"Original Translation"	""
 "resourcePack.editor.realmsPublish.genericRealmsIssue"	"There is an issue with the Realms service, try again later."	"Original Translation
 zh_CN: Realms 服务出现问题，请稍后重试。
 zh_TW: Realms 服務發生問題，請稍後再試。"	"Realms服务当前存在问题，请稍后重试。"
@@ -54358,9 +53752,17 @@ zh_TW: 您必須擁有有效的 Realms 訂閱，才能發布至 Realms。您可�
 "resourcePack.editor.realmsPublish.notSessionHostWarning"	"Only the Editor session host can Publish to Realms."	"Original Translation
 zh_CN: 只有编辑器会话主机可以发布到 Realms。
 zh_TW: 只有編輯器工作階段主持人可以發布至 Realms。"	"只有编辑器会话的房主可以发布到Realm。"
+"resourcePack.editor.realmsPublish.publishCancelled"	"Publish to Realms was cancelled"	"Original Translation"	""
+"resourcePack.editor.realmsPublish.publishProjectFailed"	"Publishing project to Realms failed. Please try again later."	"Original Translation"	""
+"resourcePack.editor.realmsPublish.publishProjectFailedNonCompliantName"	"Publishing project to Realms failed due to an invalid project name. Please update the project name and try again."	"Original Translation"	""
+"resourcePack.editor.realmsPublish.publishProjectSuccess"	"Publishing project to Realms was successful."	"Original Translation"	""
+"resourcePack.editor.realmsPublish.publishWorldFailed"	"Publishing world to Realms failed. Please try again later."	"Original Translation"	""
+"resourcePack.editor.realmsPublish.publishWorldSuccess"	"Publishing world to Realms was successful."	"Original Translation"	""
+"resourcePack.editor.realmsPublish.publishingProject"	"Publishing project to Realms..."	"Original Translation"	""
 "resourcePack.editor.realmsPublish.title"	"Publish to Realms"	"Original Translation
 zh_CN: 发布到 Realms
 zh_TW: 發布至 Realms"	"发布到Realm"
+"resourcePack.editor.realmsPublish.toast.projectDownloadImported"	"Download from Realms was successful. The project has been imported."	"Original Translation"	""
 "resourcePack.editor.realmsPublish.tooltip"	"Publish the Project to one of your Realms."	"Original Translation
 zh_CN: 将项目发布到你的一个 Realm 中。
 zh_TW: 將專案發布到您的 Realms 之一。"	"将项目发布到你的Realm之一。"
@@ -55021,9 +54423,18 @@ zh_TW: 切換專案是否產生雲朵。"	"切换是否在项目中渲染云。"
 "resourcePack.editor.settingsPane.worldView.title"	"World View"	"Original Translation
 zh_CN: 世界视图
 zh_TW: 世界檢視"	"世界视图"
-"resourcePack.editor.statusBar.connectedPlayers"	"Connected Players %s"	"Original Translation
-zh_CN: 已连接的玩家%s
-zh_TW: 已連線的玩家 %s"	"已连接的玩家数：%s"
+"resourcePack.editor.statusBar.connectedPlayers.description"	"Number of players currently connected to the world."	"Original Translation"	""
+"resourcePack.editor.statusBar.connectedPlayers.title"	"Connected Players"	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorBiome.description"	"The biome at the cursor position."	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorBiome.title"	"Target Biome"	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorBlock.description"	"The block at the cursor position."	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorBlock.title"	"Target Block"	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorDelta.description"	"The offset from your position to the cursor position."	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorDelta.title"	"Target Delta Position"	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorPosition.description"	"The position targeted by the cursor."	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorPosition.title"	"Target Position"	"Original Translation"	""
+"resourcePack.editor.statusBar.playerPosition.description"	"Your current position in the world."	"Original Translation"	""
+"resourcePack.editor.statusBar.playerPosition.title"	"Position"	"Original Translation"	""
 "resourcePack.editor.summonTool.summonSubPane.EntityPickerTitle"	"Entity Type"	"Original Translation
 zh_CN: 实体类型
 zh_TW: 實體類型"	"实体类型"
@@ -55108,6 +54519,11 @@ zh_TW: 時刻設定"	"单日时间设置"
 "resourcePack.editor.timeOfDay.tooltip"	"These are the settings that can be changed to determine the time set in the world."	"Original Translation
 zh_CN: 这些是可以进行更改来确定世界中所设时间的设置。
 zh_TW: 這些是可以變更用來決定世界時間的設定。"	"这些是可以更改的设置，以决定世界的时间设置。"
+"resourcePack.editor.timeRemaining.estimating"	"Estimating time remaining..."	"Original Translation"	""
+"resourcePack.editor.timeRemaining.fewSeconds"	"A few seconds remaining"	"Original Translation"	""
+"resourcePack.editor.timeRemaining.minutes"	"About %1$s minutes remaining"	"Original Translation"	""
+"resourcePack.editor.timeRemaining.oneMinute"	"About 1 minute remaining"	"Original Translation"	""
+"resourcePack.editor.timeRemaining.seconds"	"About %1$s seconds remaining"	"Original Translation"	""
 "resourcePack.editor.toolMode.keyBinding.console.title"	"Open Chat Window"	"Original Translation
 zh_CN: 打开聊天窗口
 zh_TW: 開啟聊天視窗"	"打开聊天窗口"
@@ -56440,15 +55856,23 @@ zh_TW: 線條是用來建立方塊條的工具。"	"直线工具可以创造一�
 "resourcePack.editor.toolRail.primitiveTool.description"	"Create large primitive geometric shapes out of blocks in the world."	"Original Translation
 zh_CN: 用世界中的方块创建大型基本几何体的形状。
 zh_TW: 使用方塊在世界中建立大型基本幾何體。"	"用世界中的方块创建大型基础几何形状。"
-"resourcePack.editor.toolRail.primitiveTool.error.commitFailed"	"Failed to place shape."	"Original Translation
+"resourcePack.editor.toolRail.primitiveTool.error.commitFailed"	"Failed to place primitive: %s"	"Original Translation
 zh_CN: 无法放置形状。
-zh_TW: 放置形狀失敗。"	"放置形状失败。"
-"resourcePack.editor.toolRail.primitiveTool.error.discardFailed"	"Failed to discard shape transaction."	"Original Translation
+zh_TW: 放置形狀失敗。"	""
+"resourcePack.editor.toolRail.primitiveTool.error.discardFailed"	"Failed to discard primitive transaction."	"Original Translation
 zh_CN: 无法进行丢弃形状操作。
-zh_TW: 捨棄形狀變更失敗。"	"放弃形状更改失败。"
-"resourcePack.editor.toolRail.primitiveTool.error.maxBlockLimitExceeded"	"Shape exceeds maximum block limit. Please reduce the dimensions."	"Original Translation
+zh_TW: 捨棄形狀變更失敗。"	""
+"resourcePack.editor.toolRail.primitiveTool.error.maxBlockLimitExceeded"	"Primitive exceeds maximum block limit. Please reduce the dimensions."	"Original Translation
 zh_CN: 形状超过最大方块限制。请减小尺寸。
-zh_TW: 形狀超過方塊數量上限。請縮小尺寸。"	"形状超出最大方块限制。请降低维度。"
+zh_TW: 形狀超過方塊數量上限。請縮小尺寸。"	""
+"resourcePack.editor.toolRail.primitiveTool.error.primitiveCreationFailed"	"Failed to create primitive: %s"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.error.undoFailed"	"Failed to undo completed placement: %s"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.info.blockPlacementStartInfo"	"Placing %s blocks"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.info.paletteChanged"	"Primitive placement cancelled because the selected palette changed"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.info.placementCancelled"	"Placement cancelled"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.info.placementStateMissing"	"Expected to have placement state for the primitive"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.info.primitiveGenerationCancelled"	"Primitive generation was cancelled"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.info.primitiveGenerationSuccessful"	"Primitive placed successfully"	"Original Translation"	""
 "resourcePack.editor.toolRail.primitiveTool.keyBinding.cancelPlacement.title"	"Cancel Placement"	"Original Translation
 zh_CN: 取消放置
 zh_TW: 取消放置"	"取消放置"
@@ -56545,6 +55969,10 @@ zh_TW: 基本幾何體"	"基础形状"
 "resourcePack.editor.toolRail.primitiveTool.tooltipDescription"	"Place large primitive geometric shapes like cuboids, ellipsoids, cylinders, cones, and pyramids."	"Original Translation
 zh_CN: 放置大型基本几何体的形状，如长方体、椭球体、圆柱体、锥体和金字塔。
 zh_TW: 放置長方體、橢球體、圓柱體、圓錐體與角錐等大型基本幾何圖形。"	"放置大型基础几何形状，如立方体、椭圆体、圆柱、锥形和棱锥。"
+"resourcePack.editor.toolRail.primitiveTool.warning.noChangesMade"	"No changes were made during placement"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.warning.placementInProgress"	"Primitive placement already in progress"	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.warning.placementRequestInProgress"	"A placement request is already in progress. Ignoring new placement request."	"Original Translation"	""
+"resourcePack.editor.toolRail.primitiveTool.warning.previewNotUpdated"	"Could not update primitive preview"	"Original Translation"	""
 "resourcePack.editor.toolRail.rulerTool.axisLock.none"	"None"	"Original Translation
 zh_CN: 无
 zh_TW: 無"	"无"
@@ -57382,6 +56810,7 @@ zh_TW: 啟用的行為套件"	"启用的行为包"
 "resourcePack.selected.title.packs"	"Active"	"Original Translation
 zh_CN: 活跃
 zh_TW: 啟動"	"已启用"
+"resourcePack.selected.title.packs.server"	"Active (on Server)"	"Original Translation"	""
 "resourcePack.skin.description"	"Skin, Skin, Skin!!!"	"Original Translation
 zh_CN: 皮肤、皮肤、皮肤！！！
 zh_TW: 外觀、外觀，外觀！"	"皮肤，皮肤，皮肤！！！"
