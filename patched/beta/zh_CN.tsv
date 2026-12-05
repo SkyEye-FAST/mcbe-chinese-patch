@@ -2226,7 +2226,7 @@ zh_TW: 您在此伺服器上已暫時更名為「%s」"	"你已暂时在此服�
 "chat.settings"	"Chat Settings"	"Original Translation
 zh_CN: 聊天设置
 zh_TW: 交談設定"	"聊天设置"
-"chat.settings.chatChannelsHeader"	"Chat Channels"	"Original Translation"	""
+"chat.settings.chatChannelsHeader"	"Chat Channels"	"Original Translation"	"聊天频道"
 "chat.settings.chatChannelsLabel"	"Customize which channels you wish to see in chat."	"Original Translation"	""
 "chat.settings.chatColor"	"Chat Color"	"Original Translation
 zh_CN: 聊天颜色
@@ -15074,14 +15074,14 @@ zh_TW: 清除"	"清除"
 "hbui.BaseTextField.deselect"	"Deselect"	"Original Translation
 zh_CN: 取消选择
 zh_TW: 取消選取"	"取消选择"
-"hbui.BaseTextField.disabled"	"Disabled"	"Original Translation"	""
+"hbui.BaseTextField.disabled"	"Disabled"	"Original Translation"	"已禁用"
 "hbui.BaseTextField.hint"	"You are currently on a text input. Type to enter %1$s"	"Original Translation
 zh_CN: 您当前处于文本输入状态。键入以输入 %1$s
 zh_TW: 您目前處於文字輸入狀態。請鍵入文字以輸入 %1$s"	"你当前处于文本输入状态。键入以输入%1$s"
 "hbui.BaseTextField.invalidNarration"	"Invalid"	"Original Translation
 zh_CN: 无效
 zh_TW: 無效"	"无效"
-"hbui.BaseTextField.narrationComponentType"	"Text input"	"Original Translation"	""
+"hbui.BaseTextField.narrationComponentType"	"Text input"	"Original Translation"	"文本输入"
 "hbui.BaseTextField.removedNarration"	"Removed"	"Original Translation
 zh_CN: 已移除
 zh_TW: 已移除"	"已移除"
@@ -20763,7 +20763,7 @@ zh_TW: PSN™ 線上好友(%1$s)"	""
 "hbui.FriendList.online.switch"	"Online Nintendo friends (%1$s)"	"Original Translation
 zh_CN: Nintendo 在线好友 (%1$s)
 zh_TW: Nintendo 線上好友 (%1$s)"	"在线Nintendo好友（%1$s）"
-"hbui.FriendList.online.switch.noCount"	"Online Nintendo friends"	"Original Translation"	""
+"hbui.FriendList.online.switch.noCount"	"Online Nintendo friends"	"Original Translation"	"在线Nintendo好友"
 "hbui.FriendList.onlineFriendsNumberMultiple"	"%1$s friends online"	"Original Translation
 zh_CN: %1$s 位好友在线
 zh_TW: %1$s 位好友在線上"	"%1$s位好友在线"
@@ -21938,7 +21938,7 @@ zh_TW: 社交"	"社交"
 "hbui.MainMenu.SocialButton.label"	"Social (%1$s)"	"Original Translation
 zh_CN: 社交 (%1$s)
 zh_TW: 社交 (%1$s)"	"社交（%1$s）"
-"hbui.MainMenu.SocialButton.label.noCount"	"Social"	"Original Translation"	""
+"hbui.MainMenu.SocialButton.label.noCount"	"Social"	"Original Translation"	"社交"
 "hbui.MainMenu.SocialButton.labelNarrow"	"(%1$s)"	"Original Translation
 zh_CN: (%1$s)
 zh_TW: (%1$s)"	"（%1$s）"
@@ -22263,7 +22263,7 @@ zh_TW: 搜尋結果"	"搜索结果"
 "hbui.MarketplaceFilterModal.apply"	"Apply"	"Original Translation
 zh_CN: 应用
 zh_TW: 套用"	"应用"
-"hbui.MarketplaceFilterModal.applyError"	"Couldn't apply filters. Try again."	"Original Translation"	""
+"hbui.MarketplaceFilterModal.applyError"	"Couldn't apply filters. Try again."	"Original Translation"	"无法应用过滤器。请重试。"
 "hbui.MarketplaceFilterModal.clear"	"Clear"	"Original Translation
 zh_CN: 清除
 zh_TW: 清除"	"清除"
