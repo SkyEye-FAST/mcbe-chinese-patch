@@ -16809,7 +16809,7 @@ zh_CN: 更新世界？
 zh_TW: 是否要更新世界？"	"是否更新世界？"
 "hbui.CreateNewWorld.behaviorPacksRemoveModal.addPackLabel"	"Add the pack"	"Original Translation
 zh_CN: 仍要添加包
-zh_TW: 仍要新增套件"	""
+zh_TW: 仍要新增套件"	"添加组件"
 "hbui.CreateNewWorld.behaviorPacksRemoveModal.continueLabel"	"Just continue"	"Original Translation
 zh_CN: 直接继续
 zh_TW: 單純繼續"	"直接继续"
@@ -16821,7 +16821,7 @@ zh_CN: 稍等！
 zh_TW: 等等！"	"等一下！"
 "hbui.CreateNewWorld.behaviorPacksRemoveModal.dontAddPackLabel"	"Don’t add the pack"	"Original Translation
 zh_CN: 不添加包
-zh_TW: 不新增套件"	""
+zh_TW: 不新增套件"	"取消添加组件"
 "hbui.CreateNewWorld.behaviorPacksRemoveModal.downloadContinueLabel"	"Download and continue"	"Original Translation
 zh_CN: 下载并继续
 zh_TW: 下載並繼續"	"下载并继续"
@@ -17445,7 +17445,7 @@ zh_CN: 玩家航点
 zh_TW: 玩家路線點"	"玩家路径点"
 "hbui.CreateNewWorld.multiplayer.playstationPlayerAccessFriendsDescription"	"Anyone you’ve added as a friend on PlayStation® can join"	"Original Translation
 zh_CN: 任何您已添加为 PlayStation™Network 好友的人都可以加入
-zh_TW: 你 PlayStation™Network 上新增的好友都可以加入"	""
+zh_TW: 你 PlayStation™Network 上新增的好友都可以加入"	"你添加的所有PlayStation®好友都可以加入"
 "hbui.CreateNewWorld.multiplayer.playstationPlayerAccessFriendsOfFriendsDescription"	"Friends of your friends on PlayStation® can join"	"Original Translation
 zh_CN: 您的 PlayStation™Network 好友的好友可以加入
 zh_TW: 你 PlayStation™Network 好友的好友都可以加入"	""
