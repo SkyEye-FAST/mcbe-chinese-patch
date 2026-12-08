@@ -2252,7 +2252,7 @@ zh_TW: 大小：%s"	"大小：%s"
 "chat.settings.fontSize.disabled"	"Size: Available with %s"	"Original Translation
 zh_CN: 大小：%s 时可用
 zh_TW: 大小：於 %s 提供"	"大小：为%s时可用"
-"chat.settings.globalChannelToggle"	"Global channel"	"Original Translation"	""
+"chat.settings.globalChannelToggle"	"Global channel"	"Original Translation"	"全局频道"
 "chat.settings.lineSpacing"	"Line Spacing"	"Original Translation
 zh_CN: 行间距
 zh_TW: 行距"	"行间距"
@@ -2271,14 +2271,14 @@ zh_TW: 聊天全部靜音"	"静音所有聊天"
 "chat.settings.muteEmotes"	"Mute Emote Chat"	"Original Translation
 zh_CN: 静音表情聊天
 zh_TW: 以靜音方式使用表情符號聊天"	"静音表情聊天"
-"chat.settings.partyChannelToggle"	"Party channel"	"Original Translation"	""
+"chat.settings.partyChannelToggle"	"Party channel"	"Original Translation"	"组队频道"
 "chat.settings.tts"	"Text To Speech For Chat"	"Original Translation
 zh_CN: 聊天文本转语音
 zh_TW: 為聊天文字轉換語音"	"聊天文本转语音"
 "chat.settings.unmuteAll"	"Unmute All Chat"	"Original Translation
 zh_CN: 取消静音所有聊天
 zh_TW: 聊天全部靜音"	"取消静音所有聊天"
-"chat.settings.worldChannelToggle"	"World channel"	"Original Translation"	""
+"chat.settings.worldChannelToggle"	"World channel"	"Original Translation"	"世界频道"
 "chat.stream.emote"	"(%s) * %s %s"	"Original Translation
 zh_CN: (%s) * %s %s
 zh_TW: (%s) * %s %s"	"(%s) * %s %s"
@@ -17454,7 +17454,7 @@ zh_CN: 任何您发送直接邀请的人都可以加入
 zh_TW: 任何你直接發送邀請的玩家都可以加入"	"你发送直接邀请的人都可以加入"
 "hbui.CreateNewWorld.multiplayer.playstationPlayerAccessTitle"	"Friends on PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network 好友
-zh_TW: PlayStation™Network 好友"	""
+zh_TW: PlayStation™Network 好友"	"PlayStation®好友"
 "hbui.CreateNewWorld.multiplayer.settingsTitle"	"Settings"	"Original Translation
 zh_CN: 设置
 zh_TW: 設定"	"设置"
@@ -19822,28 +19822,28 @@ zh_TW: 選擇工具"	"选区工具"
 "hbui.EditorSessionStartModal.title"	"Loading Editor"	"Original Translation
 zh_CN: 正在加载编辑器
 zh_TW: 正在載入編輯器"	"正在加载编辑器"
-"hbui.EditorStatusBar.dragItem"	"Drag to reorder"	"Original Translation"	""
+"hbui.EditorStatusBar.dragItem"	"Drag to reorder"	"Original Translation"	"拖动以调整顺序"
 "hbui.EditorStatusBar.itemOptions.copyValue"	"Copy value to clipboard"	"Original Translation"	""
 "hbui.EditorStatusBar.itemOptions.copyValue.tooltip"	"Copies the value of the status item to the clipboard. Use middle-click on the status item for the same behavior."	"Original Translation"	""
-"hbui.EditorStatusBar.itemOptions.fixedWidthRatio"	"Fixed width"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.fixedWidthRatio"	"Fixed width"	"Original Translation"	"固定宽度"
 "hbui.EditorStatusBar.itemOptions.fixedWidthRatio.tooltip"	"Turn on to manually adjust relative space of the status item. Set a fixed width as a fraction of the full status bar."	"Original Translation"	""
-"hbui.EditorStatusBar.itemOptions.icon"	"Icon"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.icon"	"Icon"	"Original Translation"	"图标"
 "hbui.EditorStatusBar.itemOptions.icon.tooltip"	"Show or hide the status bar item's icon."	"Original Translation"	""
-"hbui.EditorStatusBar.itemOptions.label"	"Label"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.label"	"Label"	"Original Translation"	"标签"
 "hbui.EditorStatusBar.itemOptions.label.tooltip"	"Show or hide the status bar item's label."	"Original Translation"	""
 "hbui.EditorStatusBar.itemOptions.remove"	"Remove"	"Original Translation"	""
 "hbui.EditorStatusBar.itemOptions.remove.tooltip"	"Remove this item from the status bar."	"Original Translation"	""
-"hbui.EditorStatusBar.itemOptions.title"	"Options"	"Original Translation"	""
+"hbui.EditorStatusBar.itemOptions.title"	"Options"	"Original Translation"	"选项"
 "hbui.EditorStatusBar.itemOptions.value"	"Value/Data"	"Original Translation"	""
 "hbui.EditorStatusBar.itemOptions.value.tooltip"	"Show or hide the status bar item's value."	"Original Translation"	""
 "hbui.EditorStatusBar.manage"	"Manage status bar items"	"Original Translation"	""
 "hbui.EditorStatusBar.manage.tooltip"	"Choose which items appear on the status bar and reorder them."	"Original Translation"	""
 "hbui.EditorStatusBar.moveDown"	"Move down"	"Original Translation"	""
 "hbui.EditorStatusBar.moveUp"	"Move up"	"Original Translation"	""
-"hbui.EditorStatusBar.nextPage"	"Next page"	"Original Translation"	""
-"hbui.EditorStatusBar.previousPage"	"Previous page"	"Original Translation"	""
-"hbui.EditorStatusBar.selectorTitle"	"Status Bar Options"	"Original Translation"	""
-"hbui.EditorStatusBar.temporarilyHidden"	"Temporarily hidden"	"Original Translation"	""
+"hbui.EditorStatusBar.nextPage"	"Next page"	"Original Translation"	"下一页"
+"hbui.EditorStatusBar.previousPage"	"Previous page"	"Original Translation"	"上一页"
+"hbui.EditorStatusBar.selectorTitle"	"Status Bar Options"	"Original Translation"	"状态栏选项"
+"hbui.EditorStatusBar.temporarilyHidden"	"Temporarily hidden"	"Original Translation"	"暂时隐藏"
 "hbui.EditorStatusBar.visibility.title"	"Item visibility"	"Original Translation"	""
 "hbui.EditorStatusBar.visibility.tooltip"	"Show or hide this item on the status bar."	"Original Translation"	""
 "hbui.EditorStructurePanel.actionBarIconLarge"	"Large"	"Original Translation
@@ -20755,7 +20755,7 @@ zh_TW: %1$s 位好友已離線"	"%1$s位好友离线"
 "hbui.FriendList.online"	"Online (%1$s)"	"Original Translation
 zh_CN: 在线 (%1$s)
 zh_TW: 線上 (%1$s)"	"在线（%1$s）"
-"hbui.FriendList.online.noCount"	"Online"	"Original Translation"	""
+"hbui.FriendList.online.noCount"	"Online"	"Original Translation"	"在线"
 "hbui.FriendList.online.playstation"	"Online PlayStation® friends (%1$s)"	"Original Translation
 zh_CN: PSN™ 在线好友 (%1$s)
 zh_TW: PSN™ 線上好友(%1$s)"	""
@@ -22306,9 +22306,9 @@ zh_TW: 現已推出！"	"现已推出！"
 "hbui.MarketplacePassBanner.bannerText.trialAvailable"	"Start free trial!"	"Original Translation
 zh_CN: 开始免费试玩！
 zh_TW: 啟動免費試玩！"	"开始免费试用！"
-"hbui.MarketplacePassBundleClaimedModal.close"	"Close"	"Original Translation"	""
+"hbui.MarketplacePassBundleClaimedModal.close"	"Close"	"Original Translation"	"关闭"
 "hbui.MarketplacePassBundleClaimedModal.description"	"Equip everything now or visit the Dressing Room to check out your new outfit."	"Original Translation"	""
-"hbui.MarketplacePassBundleClaimedModal.dressingRoom"	"Dressing room"	"Original Translation"	""
+"hbui.MarketplacePassBundleClaimedModal.dressingRoom"	"Dressing room"	"Original Translation"	"更衣室"
 "hbui.MarketplacePassBundleClaimedModal.equipAll"	"Equip all"	"Original Translation"	""
 "hbui.MarketplacePassBundleClaimedModal.title"	"%1$s claimed!"	"Original Translation"	""
 "hbui.MarketplacePassPDPFAQAccordion.clickToExpand"	"Click to expand"	"Original Translation
@@ -22369,35 +22369,35 @@ zh_TW: (左邊已列出所有相關項目)"	"（左边的列表就这些了！�
 zh_CN: 包含
 zh_TW: 包含"	"包含"
 "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.offerPrefix"	"Subscribe for only"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.price30Days"	"/30 days"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.price30DaysNarration"	"%1$s per 30 days"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.priceMonthly"	"/month"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.priceMonthlyNarration"	"%1$s per month"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.title"	"Marketplace Pass Subscription"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.price30Days"	"/30 days"	"Original Translation"	"/30天"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.price30DaysNarration"	"%1$s per 30 days"	"Original Translation"	"每30天%1$s"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.priceMonthly"	"/month"	"Original Translation"	"/月"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.priceMonthlyNarration"	"%1$s per month"	"Original Translation"	"每月%1$s"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.banner.title"	"Marketplace Pass Subscription"	"Original Translation"	"Marketplace Pass订阅"
 "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.trialPrefix"	"Free 30-day trial, then"	"Original Translation"	""
 "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.trialPrefix.nx"	"Free 28-day trial, then"	"Original Translation"	""
 "hbui.MarketplacePassPurchaseSubscriptionRoute.checkboxLabel"	"I agree to the above subscription terms. Subscriptions continue automatically unless canceled."	"Original Translation"	""
 "hbui.MarketplacePassPurchaseSubscriptionRoute.checkboxUncheckedHint"	"Accept the subscription terms to subscribe to Marketplace Pass"	"Original Translation"	""
 "hbui.MarketplacePassPurchaseSubscriptionRoute.description.trial"	"Start your trial to Marketplace Pass, a monthly subscription to a wide variety of premium Minecraft content. After your trial, you’ll be billed %1$s/month (subject to change) and can cancel to stop future charges at any time."	"Original Translation"	""
 "hbui.MarketplacePassPurchaseSubscriptionRoute.description.trial.nx"	"A free trial of Marketplace Pass, a 30-day subscription to a wide variety of premium Minecraft content. After your trial, you’ll be billed %1$s/30 days (subject to change) and can cancel to stop future charges at any time."	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.link.eula"	"EULA"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.link.privacyPolicy"	"Privacy policy"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.link.servicesAgreement"	"Services agreement"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.link.eula"	"EULA"	"Original Translation"	"最终用户许可协议"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.link.privacyPolicy"	"Privacy policy"	"Original Translation"	"隐私政策"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.link.servicesAgreement"	"Services agreement"	"Original Translation"	"服务协议"
 "hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.disabled"	"disabled"	"Original Translation"	""
 "hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.disabled.hint"	"You need to accept the subscription terms above to subscribe to Marketplace Pass"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.subscribe"	"Subscribe"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.subscribe"	"Subscribe"	"Original Translation"	"订阅"
 "hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseError.body"	"Sorry, we were unable to complete that action. Maybe check your internet connection?"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseError.title"	"Something went wrong"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseError.title"	"Something went wrong"	"Original Translation"	"出错了"
 "hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseInProgress"	"Purchase in progress"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.select"	"Select"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.terms.hint"	"Press again to enter and read Terms & Conditions"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.terms.name"	"Terms and conditions"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.select"	"Select"	"Original Translation"	"选择"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.terms.hint"	"Press again to enter and read Terms & Conditions"	"Original Translation"	"再按一次前往阅读条款和条件"
+"hbui.MarketplacePassPurchaseSubscriptionRoute.terms.name"	"Terms and conditions"	"Original Translation"	"条款和条件"
 "hbui.MarketplacePassPurchaseSubscriptionRoute.terms.role"	"text block"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.title"	"MARKETPLACE PASS"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.title"	"MARKETPLACE PASS"	"Original Translation"	"Marketplace Pass"
 "hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.body"	"Thank you for subscribing. You can now enjoy premium, curated content!"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.close"	"Close"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.close"	"Close"	"Original Translation"	"关闭"
 "hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.title"	"Welcome to Marketplace Pass!"	"Original Translation"	""
-"hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.viewCatalog"	"View catalog"	"Original Translation"	""
+"hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.viewCatalog"	"View catalog"	"Original Translation"	"查看内容库"
 "hbui.MarketplaceRoute.title"	"Marketplace"	"Original Translation
 zh_CN: 市场
 zh_TW: 市集"	"市场"
@@ -22598,8 +22598,8 @@ zh_CN: 社交按钮
 zh_TW: 社交按鈕"	"社交按钮"
 "hbui.NavigationBarLayout.FriendsButton.social"	"Social (%1$s)"	"Original Translation
 zh_CN: 社交
-zh_TW: 社交"	""
-"hbui.NavigationBarLayout.FriendsButton.social.noCount"	"Social"	"Original Translation"	""
+zh_TW: 社交"	"社交（%1$s）"
+"hbui.NavigationBarLayout.FriendsButton.social.noCount"	"Social"	"Original Translation"	"社交"
 "hbui.NavigationBarLayout.MenuButton.inputLegend"	"Menu"	"Original Translation
 zh_CN: 菜单
 zh_TW: 選單"	"菜单"
@@ -23475,7 +23475,7 @@ zh_CN: 登录至 Nintendo 账号查看此处的内容。
 zh_TW: 登入 Nintendo帳號，即可查看此處內容。"	"登录到Nintendo账户以查看此处的内容。"
 "hbui.PlayScreen.GuestAccountMessage.playstation.button"	"Log in to PlayStation®"	"Original Translation
 zh_CN: 登录至 PlayStation™Network
-zh_TW: 登入 PlayStation™Network"	""
+zh_TW: 登入 PlayStation™Network"	"登录到PlayStation®"
 "hbui.PlayScreen.GuestAccountMessage.playstation.text"	"Log in to PlayStation® to see what's here."	"Original Translation
 zh_CN: 登录至 PlayStation™Network 查看此处的内容。
 zh_TW: 登入 PlayStation™Network 以查看這裡有什麼。"	""
@@ -25631,7 +25631,7 @@ zh_CN: Nintendo 账号
 zh_TW: Nintendo 帳號"	"Nintendo账户"
 "hbui.PreStartScreen.platformSignIn.title.psn"	"PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network
-zh_TW: PlayStation™Network"	""
+zh_TW: PlayStation™Network"	"PlayStation®"
 "hbui.PreStartScreen.screenSize.buttons.enumeration"	"%1$s of %2$s"	"Original Translation
 zh_CN: 第 %1$s 个，共 %2$s 个
 zh_TW: %1$s/%2$s"	"第%1$s个，共%2$s个"
@@ -25847,7 +25847,7 @@ zh_CN: 玩家档案需要一个 Microsoft 账户。
 zh_TW: 玩家個人資料需要有 Microsoft 帳戶。"	"玩家档案需要登录到Microsoft账户。"
 "hbui.ProfileRoute.playStationAccount"	"PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network
-zh_TW: PlayStation™Network"	""
+zh_TW: PlayStation™Network"	"PlayStation®"
 "hbui.ProfileRoute.profileUnavailableErrorTitle"	"Profile Unavailable"	"Original Translation
 zh_CN: 档案不可用
 zh_TW: 設定檔不可用"	"玩家档案不可用"
@@ -26101,65 +26101,65 @@ zh_TW: 此邀請已失效。"	"此邀请已失效。"
 zh_CN: 好的
 zh_TW: 確定"	"确定"
 "hbui.Realms.InviteLinks.DeleteModal.body"	"This will remove the invite link from the Realm. Anyone who has already joined will stay, but no one new can join using this link."	"Original Translation"	""
-"hbui.Realms.InviteLinks.DeleteModal.cancel"	"Cancel"	"Original Translation"	""
-"hbui.Realms.InviteLinks.DeleteModal.title"	"Delete confirmation"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.activate"	"Activate link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.DeleteModal.cancel"	"Cancel"	"Original Translation"	"取消"
+"hbui.Realms.InviteLinks.DeleteModal.title"	"Delete confirmation"	"Original Translation"	"删除确认"
+"hbui.Realms.InviteLinks.EditLink.activate"	"Activate link"	"Original Translation"	"启用链接"
 "hbui.Realms.InviteLinks.EditLink.activateDescription"	"Activate this link to allow people to join with it."	"Original Translation"	""
 "hbui.Realms.InviteLinks.EditLink.deactivatedBanner"	"This link is currently deactivated."	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.expiration.day"	"1 day"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.expiration.halfDay"	"12 hours"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.expiration.halfHour"	"30 min"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.expiration.hour"	"1 hour"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.expiration.quarterDay"	"6 hours"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.expiration.week"	"7 days"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.expiration.day"	"1 day"	"Original Translation"	"1天"
+"hbui.Realms.InviteLinks.EditLink.expiration.halfDay"	"12 hours"	"Original Translation"	"12小时"
+"hbui.Realms.InviteLinks.EditLink.expiration.halfHour"	"30 min"	"Original Translation"	"30分钟"
+"hbui.Realms.InviteLinks.EditLink.expiration.hour"	"1 hour"	"Original Translation"	"1小时"
+"hbui.Realms.InviteLinks.EditLink.expiration.quarterDay"	"6 hours"	"Original Translation"	"6小时"
+"hbui.Realms.InviteLinks.EditLink.expiration.week"	"7 days"	"Original Translation"	"7天"
 "hbui.Realms.InviteLinks.EditLink.expirationDescription"	"Link expires %1$s"	"Original Translation"	""
 "hbui.Realms.InviteLinks.EditLink.expirationLabel"	"Set expiration date"	"Original Translation"	""
 "hbui.Realms.InviteLinks.EditLink.expirationPlaceholder"	"Set expiration"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.header"	"%1$s edit link"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.inviteLink"	"Invite link:"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.header"	"%1$s edit link"	"Original Translation"	"%1$s编辑链接"
+"hbui.Realms.InviteLinks.EditLink.inviteLink"	"Invite link:"	"Original Translation"	"邀请链接:"
 "hbui.Realms.InviteLinks.EditLink.inviteLinkDescription"	"This link will let people join your Realm. You can share it anywhere."	"Original Translation"	""
 "hbui.Realms.InviteLinks.EditLink.inviteLinkDetails"	"Invite link details"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.neverExpire"	"Set link to never expire"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.neverExpire"	"Set link to never expire"	"Original Translation"	"将链接设置为永不过期"
 "hbui.Realms.InviteLinks.EditLink.saving"	"Saving"	"Original Translation"	""
-"hbui.Realms.InviteLinks.EditLink.share"	"Share"	"Original Translation"	""
-"hbui.Realms.InviteLinks.Options.editLink"	"Edit link settings"	"Original Translation"	""
-"hbui.Realms.InviteLinks.Options.shareLink"	"Share link"	"Original Translation"	""
-"hbui.Realms.InviteLinks.activeLinks"	"Active links"	"Original Translation"	""
-"hbui.Realms.InviteLinks.copied"	"Invite link copied to your clipboard."	"Original Translation"	""
-"hbui.Realms.InviteLinks.copyLink"	"Copy link"	"Original Translation"	""
-"hbui.Realms.InviteLinks.createLink"	"Create new link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.EditLink.share"	"Share"	"Original Translation"	"分享"
+"hbui.Realms.InviteLinks.Options.editLink"	"Edit link settings"	"Original Translation"	"编辑链接设置"
+"hbui.Realms.InviteLinks.Options.shareLink"	"Share link"	"Original Translation"	"分享链接"
+"hbui.Realms.InviteLinks.activeLinks"	"Active links"	"Original Translation"	"启用的链接"
+"hbui.Realms.InviteLinks.copied"	"Invite link copied to your clipboard."	"Original Translation"	"邀请链接已复制到你的剪贴板。"
+"hbui.Realms.InviteLinks.copyLink"	"Copy link"	"Original Translation"	"复制链接"
+"hbui.Realms.InviteLinks.createLink"	"Create new link"	"Original Translation"	"创建新的链接"
 "hbui.Realms.InviteLinks.dateTime"	"%1$s, %2$s %3$s at %4$s"	"Original Translation"	""
-"hbui.Realms.InviteLinks.deactivated"	"Deactivated"	"Original Translation"	""
-"hbui.Realms.InviteLinks.deleteLink"	"Delete link"	"Original Translation"	""
-"hbui.Realms.InviteLinks.deleted"	"Invite link deleted"	"Original Translation"	""
-"hbui.Realms.InviteLinks.edit"	"Edit"	"Original Translation"	""
+"hbui.Realms.InviteLinks.deactivated"	"Deactivated"	"Original Translation"	"已停用"
+"hbui.Realms.InviteLinks.deleteLink"	"Delete link"	"Original Translation"	"删除链接"
+"hbui.Realms.InviteLinks.deleted"	"Invite link deleted"	"Original Translation"	"邀请链接已删除"
+"hbui.Realms.InviteLinks.edit"	"Edit"	"Original Translation"	"编辑"
 "hbui.Realms.InviteLinks.emptyText"	"You can add up to %1$s invite links and share them so people can join your Realm."	"Original Translation"	""
 "hbui.Realms.InviteLinks.emptyTitle"	"No invite links found"	"Original Translation"	""
 "hbui.Realms.InviteLinks.errors.createBody"	"There was an error adding a link to this Realm, please try again."	"Original Translation"	""
-"hbui.Realms.InviteLinks.errors.createTitle"	"Error adding link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.createTitle"	"Error adding link"	"Original Translation"	"添加链接时出错"
 "hbui.Realms.InviteLinks.errors.deleteBody"	"There was an error deleting this link, please try again."	"Original Translation"	""
-"hbui.Realms.InviteLinks.errors.deleteTitle"	"Error deleting link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.deleteTitle"	"Error deleting link"	"Original Translation"	"删除链接时出错"
 "hbui.Realms.InviteLinks.errors.updateBody"	"There was an error updating this link, please try again."	"Original Translation"	""
-"hbui.Realms.InviteLinks.errors.updateTitle"	"Error updating link"	"Original Translation"	""
+"hbui.Realms.InviteLinks.errors.updateTitle"	"Error updating link"	"Original Translation"	"更新链接时出错"
 "hbui.Realms.InviteLinks.expired"	"Expired %1$s"	"Original Translation"	""
 "hbui.Realms.InviteLinks.expires"	"Expires %1$s"	"Original Translation"	""
 "hbui.Realms.InviteLinks.header"	"%1$s invite links (%2$s/%3$s)"	"Original Translation"	""
-"hbui.Realms.InviteLinks.inactiveLinks"	"Inactive links"	"Original Translation"	""
-"hbui.Realms.InviteLinks.linkOptions"	"Link options"	"Original Translation"	""
+"hbui.Realms.InviteLinks.inactiveLinks"	"Inactive links"	"Original Translation"	"未启用的链接"
+"hbui.Realms.InviteLinks.linkOptions"	"Link options"	"Original Translation"	"链接选项"
 "hbui.Realms.InviteLinks.maxLinksReached"	"You have reached the maximum number of invite links. You must remove an existing link before adding a new one."	"Original Translation"	""
 "hbui.Realms.InviteLinks.narration.actionsHint"	"Use arrow right for additional actions"	"Original Translation"	""
 "hbui.Realms.InviteLinks.narration.copyHint"	"Copy the link to share it"	"Original Translation"	""
-"hbui.Realms.InviteLinks.narration.disabled"	"Disabled"	"Original Translation"	""
+"hbui.Realms.InviteLinks.narration.disabled"	"Disabled"	"Original Translation"	"已禁用"
 "hbui.Realms.InviteLinks.narration.editHint"	"Press to edit invite link"	"Original Translation"	""
 "hbui.Realms.InviteLinks.narration.group"	"Group"	"Original Translation"	""
 "hbui.Realms.InviteLinks.narration.list"	"List"	"Original Translation"	""
 "hbui.Realms.InviteLinks.narration.lowercase"	"Lowercase"	"Original Translation"	""
 "hbui.Realms.InviteLinks.narration.uppercase"	"Uppercase"	"Original Translation"	""
-"hbui.Realms.InviteLinks.neverExpires"	"Never expires"	"Original Translation"	""
+"hbui.Realms.InviteLinks.neverExpires"	"Never expires"	"Original Translation"	"永不过期"
 "hbui.Realms.InviteLinks.shareText"	"Come join me in this Realm!"	"Original Translation"	""
-"hbui.Realms.InviteLinks.shareTitle"	"Realms Invitation"	"Original Translation"	""
-"hbui.Realms.InviteLinks.timeAM"	"%1$s:%2$sam"	"Original Translation"	""
-"hbui.Realms.InviteLinks.timePM"	"%1$s:%2$spm"	"Original Translation"	""
+"hbui.Realms.InviteLinks.shareTitle"	"Realms Invitation"	"Original Translation"	"Realms邀请"
+"hbui.Realms.InviteLinks.timeAM"	"%1$s:%2$sam"	"Original Translation"	"上午%1$s:%2$s"
+"hbui.Realms.InviteLinks.timePM"	"%1$s:%2$spm"	"Original Translation"	"下午%1$s:%2$s"
 "hbui.Realms.JoinRealmModals.fetchRealmInProgress"	"Fetching Realm"	"Original Translation
 zh_CN: 正在提取 Realm 信息
 zh_TW: 正在擷取 Realm"	"正在提取Realm"
@@ -32226,11 +32226,11 @@ zh_CN: %1$s TB
 zh_TW: %1$sTB"	"%1$sTB"
 "hbui.StorageMigrationModal.allDoneDescription"	"Your files have been copied successfully. Please restart Minecraft."	"Original Translation"	""
 "hbui.StorageMigrationModal.allDoneTitle"	"All done"	"Original Translation"	""
-"hbui.StorageMigrationModal.continueButton"	"Continue"	"Original Translation"	""
+"hbui.StorageMigrationModal.continueButton"	"Continue"	"Original Translation"	"继续"
 "hbui.StorageMigrationModal.copyingTitle"	"Copying files"	"Original Translation"	""
 "hbui.StorageMigrationModal.errorDescription"	"We couldn't copy all your files. We encountered the following error: (%1$s)."	"Original Translation"	""
 "hbui.StorageMigrationModal.errorTitle"	"Trouble copying files!"	"Original Translation"	""
-"hbui.StorageMigrationModal.exitButton"	"Exit"	"Original Translation"	""
+"hbui.StorageMigrationModal.exitButton"	"Exit"	"Original Translation"	"退出"
 "hbui.StorageMigrationModal.filesLeft"	"Files left: %1$s"	"Original Translation"	""
 "hbui.StorageMigrationModal.freeUpSpace"	"Please free up at least %1$s to continue."	"Original Translation"	""
 "hbui.StorageMigrationModal.gatheringInformation"	"Gathering information..."	"Original Translation"	""
@@ -32238,8 +32238,8 @@ zh_TW: %1$sTB"	"%1$sTB"
 "hbui.StorageMigrationModal.newLocationTitle"	"New storage location"	"Original Translation"	""
 "hbui.StorageMigrationModal.outOfSpaceDescription"	"You don't have enough free space to copy your files to a new location."	"Original Translation"	""
 "hbui.StorageMigrationModal.outOfSpaceTitle"	"Not enough free space"	"Original Translation"	""
-"hbui.StorageMigrationModal.progress"	"%1$s / %2$s"	"Original Translation"	""
-"hbui.StorageMigrationModal.retryButton"	"Retry"	"Original Translation"	""
+"hbui.StorageMigrationModal.progress"	"%1$s / %2$s"	"Original Translation"	"%1$s / %2$s"
+"hbui.StorageMigrationModal.retryButton"	"Retry"	"Original Translation"	"重试"
 "hbui.StorageMigrationModal.startCopyingButton"	"Start copying files"	"Original Translation"	""
 "hbui.StorageMigrationModal.totalFileSize"	"Total file size: %1$s"	"Original Translation"	""
 "hbui.Switch.elementType"	"Switch"	"Original Translation
@@ -42920,7 +42920,7 @@ zh_CN: 启用局域网游戏
 zh_TW: 啟用區域網路遊玩"	"启用局域网游戏"
 "menu.multiplayer.sony.broadcast.name"	"Settings for PlayStation®"	"Original Translation
 zh_CN: PlayStation™Network 设置
-zh_TW: PlayStation™Network 的設定"	""
+zh_TW: PlayStation™Network 的設定"	"PlayStation®设置"
 "menu.multiplayer.tab.description"	"Enjoy Minecraft with friends"	"Original Translation
 zh_CN: 与朋友一起享受《Minecraft》
 zh_TW: 與朋友一起享受 Minecraft"	"与好友一起畅玩Minecraft"
@@ -43053,7 +43053,7 @@ zh_TW: 你世界中的玩家名單現在可以在這裡找到了！"	"现在可�
 "menu.socialfriends"	"Social (%s)"	"Original Translation
 zh_CN: 社交 (%s)
 zh_TW: 社交 (%s)"	"社交（%s）"
-"menu.socialfriends.noCount"	"Social"	"Original Translation"	""
+"menu.socialfriends.noCount"	"Social"	"Original Translation"	"社交"
 "menu.start"	"Start"	"Original Translation
 zh_CN: 开始
 zh_TW: 開始"	"开始"
@@ -45756,7 +45756,7 @@ zh_CN: 用户档案和设置
 zh_TW: 使用者設定檔和設定"	"用户资料和设置"
 "options.protocolversion.format"	"Protocol Version: %s"	"Original Translation
 zh_CN: 协议版本：%1%s
-zh_TW: 協定版本：%1%s"	""
+zh_TW: 協定版本：%1%s"	"协议版本：%s"
 "options.qualityButton"	"Video Quality Settings..."	"Original Translation
 zh_CN: 视频质量设置…
 zh_TW: 視訊品質設定..."	"视频质量设置…"
@@ -52056,7 +52056,7 @@ zh_CN: 这些设置允许进一步自定义世界，不需要启用作弊。
 zh_TW: 這些設定可以讓您進一步自訂世界。這些設定不需要啟用作弊模式。"	"这些是允许进一步自定义世界的设置。这些设置不需要启用作弊。"
 "resourcePack.editor.exportProject.bakeLayouts"	"Bake Layouts"	"Original Translation"	""
 "resourcePack.editor.exportProject.bakeLayouts.tooltip"	"Places the blocks of every Layout into the exported world. This can take a while in a project with many Layouts; the Layouts are removed from the project again afterwards."	"Original Translation"	""
-"resourcePack.editor.exportProject.cancel"	"Cancel"	"Original Translation"	""
+"resourcePack.editor.exportProject.cancel"	"Cancel"	"Original Translation"	"取消"
 "resourcePack.editor.exportProject.cancel.tooltip"	"Stops the export. Layouts already baked are still removed from the world. Once the world itself is being exported, the export finishes"	"Original Translation"	""
 "resourcePack.editor.exportProject.cheatsSettings"	"Cheats Settings"	"Original Translation
 zh_CN: 作弊设置
@@ -53586,7 +53586,7 @@ zh_TW: 測試世界"	"测试世界"
 "resourcePack.editor.playtest.keyBinding.tooltip"	"Activate Test World panel."	"Original Translation
 zh_CN: 激活测试世界面板。
 zh_TW: 啟動測試世界面板。"	"启用测试世界面板。"
-"resourcePack.editor.playtest.progress.cancel"	"Cancel"	"Original Translation"	""
+"resourcePack.editor.playtest.progress.cancel"	"Cancel"	"Original Translation"	"取消"
 "resourcePack.editor.playtest.progress.cancel.tooltip"	"Stops creating the test world, so you stay in the editor. Layouts already baked are still removed from the world"	"Original Translation"	""
 "resourcePack.editor.playtest.progress.cancelling"	"Cancelling... Layouts already baked are being removed from the world"	"Original Translation"	""
 "resourcePack.editor.playtest.progress.message"	"Preparing the test world..."	"Original Translation"	""
@@ -54432,9 +54432,9 @@ zh_TW: 世界檢視"	"世界视图"
 "resourcePack.editor.statusBar.cursorDelta.description"	"The offset from your position to the cursor position."	"Original Translation"	""
 "resourcePack.editor.statusBar.cursorDelta.title"	"Target Delta Position"	"Original Translation"	""
 "resourcePack.editor.statusBar.cursorPosition.description"	"The position targeted by the cursor."	"Original Translation"	""
-"resourcePack.editor.statusBar.cursorPosition.title"	"Target Position"	"Original Translation"	""
+"resourcePack.editor.statusBar.cursorPosition.title"	"Target Position"	"Original Translation"	"目标位置"
 "resourcePack.editor.statusBar.playerPosition.description"	"Your current position in the world."	"Original Translation"	""
-"resourcePack.editor.statusBar.playerPosition.title"	"Position"	"Original Translation"	""
+"resourcePack.editor.statusBar.playerPosition.title"	"Position"	"Original Translation"	"位置"
 "resourcePack.editor.summonTool.summonSubPane.EntityPickerTitle"	"Entity Type"	"Original Translation
 zh_CN: 实体类型
 zh_TW: 實體類型"	"实体类型"
@@ -56810,7 +56810,7 @@ zh_TW: 啟用的行為套件"	"启用的行为包"
 "resourcePack.selected.title.packs"	"Active"	"Original Translation
 zh_CN: 活跃
 zh_TW: 啟動"	"已启用"
-"resourcePack.selected.title.packs.server"	"Active (on Server)"	"Original Translation"	""
+"resourcePack.selected.title.packs.server"	"Active (on Server)"	"Original Translation"	"已启用（服务器）"
 "resourcePack.skin.description"	"Skin, Skin, Skin!!!"	"Original Translation
 zh_CN: 皮肤、皮肤、皮肤！！！
 zh_TW: 外觀、外觀，外觀！"	"皮肤，皮肤，皮肤！！！"
