@@ -2211,6 +2211,7 @@ zh_TW: 行距"	"行间距"
 "chat.settings.lineSpacingNumber"	"x%s"	"Original Translation
 zh_CN: x%s
 zh_TW: x%s"	"×%s"
+"chat.settings.localChannelToggle"	"Local channel"	"Original Translation"	""
 "chat.settings.mentions"	"My Mentions"	"Original Translation
 zh_CN: 我的选项
 zh_TW: 我的相關記錄"	"我的提及"
@@ -2230,7 +2231,6 @@ zh_TW: 為聊天文字轉換語音"	"聊天文本转语音"
 "chat.settings.unmuteAll"	"Unmute All Chat"	"Original Translation
 zh_CN: 取消静音所有聊天
 zh_TW: 聊天全部靜音"	"取消静音所有聊天"
-"chat.settings.worldChannelToggle"	"World channel"	"Original Translation"	"世界频道"
 "chat.stream.emote"	"(%s) * %s %s"	"Original Translation
 zh_CN: (%s) * %s %s
 zh_TW: (%s) * %s %s"	"(%s) * %s %s"
@@ -2945,27 +2945,23 @@ zh_TW: 在專屬伺服器執行時變更其上的設定。"	"当专用服务器�
 "commands.change-setting.success"	"%1$s has been changed"	"Original Translation
 zh_CN: %1$s 已更改
 zh_TW: %1$s 已變更"	"%1$s已更改"
-"commands.chat.description"	"Shows or hides a chat channel, or sends a message to one."	"Original Translation
+"commands.chat.description"	"Chat options and controls."	"Original Translation
 zh_CN: 显示或隐藏聊天频道，或向频道发送消息。
-zh_TW: 顯示或隱藏聊天頻道，或傳送訊息至指定頻道。"	"显示或隐藏聊天频道，或者向频道发送消息。"
+zh_TW: 顯示或隱藏聊天頻道，或傳送訊息至指定頻道。"	""
 "commands.chatchannel.hidden.global"	"Global chat hidden. Use '/chat show %1$s' to see it again."	"Original Translation
 zh_CN: 全局聊天已隐藏。使用'/chat show %1$s'可重新显示。
 zh_TW: 已隱藏全域聊天。使用「/chat show %1$s」即可再次顯示。"	"已隐藏全局聊天。使用“/chat show %1$s”以重新显示。"
+"commands.chatchannel.hidden.local"	"Local chat hidden. Use '/chat show %1$s' to see it again."	"Original Translation"	""
 "commands.chatchannel.hidden.party"	"Party chat hidden. Use '/chat show %1$s' to see it again."	"Original Translation
 zh_CN: 队伍聊天已隐藏。使用'/chat show %1$s'可重新显示。
 zh_TW: 已隱藏派對聊天。使用「/chat show %1$s」即可再次顯示。"	"已隐藏队伍聊天。使用“/chat show %1$s”以重新显示。"
-"commands.chatchannel.hidden.world"	"World chat hidden. Use '/chat show %1$s' to see it again."	"Original Translation
-zh_CN: 世界聊天已隐藏。使用'/chat show %1$s'可重新显示。
-zh_TW: 已隱藏世界聊天。使用「/chat show %1$s」即可再次顯示。"	"已隐藏世界聊天。使用“/chat show %1$s”以重新显示。"
 "commands.chatchannel.shown.global"	"Global chat shown"	"Original Translation
 zh_CN: 全局聊天已显示
 zh_TW: 已顯示全域聊天"	"已显示全局聊天"
+"commands.chatchannel.shown.local"	"Local chat shown"	"Original Translation"	""
 "commands.chatchannel.shown.party"	"Party chat shown"	"Original Translation
 zh_CN: 队伍聊天已显示
 zh_TW: 已顯示派對聊天"	"已显示队伍聊天"
-"commands.chatchannel.shown.world"	"World chat shown"	"Original Translation
-zh_CN: 世界聊天已显示
-zh_TW: 已顯示世界聊天"	"已显示世界聊天"
 "commands.chunkinfo.compiled"	"Chunk is compiled."	"Original Translation
 zh_CN: 区块已编译。
 zh_TW: 此區塊已被編譯。"	"区块已编译。"
@@ -3893,6 +3889,7 @@ zh_TW: 成功"	"成功"
 "commands.list.description"	"Lists players on the server."	"Original Translation
 zh_CN: 列出服务器上的玩家。
 zh_TW: 列出伺服器上的玩家。"	"列出服务器上的玩家。"
+"commands.local.description"	"Sends a message in the local chat channel."	"Original Translation"	""
 "commands.locate.biome.fail"	"Could not find a biome of type %1$s within a reasonable distance"	"Original Translation
 zh_CN: 无法在合理距离内找到类型为 %1$s 的生物群系
 zh_TW: 在合理的距離內找不到 %1$s 類型的生態域"	"无法在合理距离内找到类型为%1$s的生物群系"
@@ -6521,6 +6518,8 @@ zh_TW: 非生物實體 (例如畫作) 被破壞時會掉落物品"	"非生物实
 "createWorldScreen.entitiesdroploot.name"	"Entities drop loot"	"Original Translation
 zh_CN: 实体掉落战利品
 zh_TW: 實體掉落戰利品"	"非生物实体掉落"
+"createWorldScreen.experimentalCompactBlockStorage"	"Compact Block Storage"	"Original Translation"	""
+"createWorldScreen.experimentalCompactBlockStorageDescription"	"Uses a new format to reduce on-disk block data size as chunks are saved."	"Original Translation"	""
 "createWorldScreen.experimentalCreatorCameraFeatures"	"Experimental Creator Camera Features"	"Original Translation
 zh_CN: 创建者照相机的实验性功能
 zh_TW: 創作者攝影機的實驗性功能"	"实验性创作者相机视角功能"
@@ -13523,12 +13522,15 @@ zh_TW: 意外的 %s 類型的物品實體數量 。預期：%s。實際：%s。"
 "gameTest.description"	"Interacts with gametest."	"Original Translation
 zh_CN: 与游戏测试交互。
 zh_TW: 透過遊戲測試進行互動。"	"进行GameTest交互。"
+"gameTest.error.cannotFindDimension"	"Could not find the Dimension"	"Original Translation"	""
 "gameTest.error.cannotFindLookedAtBlock"	"Can't find the block you're looking at"	"Original Translation
 zh_CN: 找不到您正在注视的方块
 zh_TW: 找不到您正在注視的方塊"	"未找到你正在注视的方块"
 "gameTest.error.cannotFindStuctureBlockContainingBlock"	"Can't find a structure block that contains the targeted pos %s, %s, %s"	"Original Translation
 zh_CN: 找不到包含目标位置的结构方块 %s，%s，%s
 zh_TW: 找不到包含目標位置 %s、%s、%s 的結構方塊"	"未找到包含目标位置%s, %s, %s的结构方块"
+"gameTest.error.couldNotParseRotationSteps"	"Could not parse %s as rotationSteps"	"Original Translation"	""
+"gameTest.error.couldNotParseTag"	"Could not parse tag: %s"	"Original Translation"	""
 "gameTest.error.failConditionMet"	"Fail conditions met"	"Original Translation
 zh_CN: 符合失败条件
 zh_TW: 符合失敗條件"	"满足失败条件"
@@ -13547,21 +13549,26 @@ zh_TW: 成功次數不足：%s 次成功，共 %s 次嘗試。要求成功次數
 "gameTest.error.missingStructure"	"Couldn't find any structure block within %s radius"	"Original Translation
 zh_CN: 在半径 %s 范围内找不到任何结构方块
 zh_TW: 在半徑 %s 範圍內找不到任何結構方塊"	"无法在半径为%s的范围内找到任何结构方块"
+"gameTest.error.negativeOrZeroRadius"	"Invalid structure search radius provided of %s"	"Original Translation"	""
 "gameTest.error.noFinishedSequences"	"No sequences finished"	"Original Translation
 zh_CN: 没有完成的序列
 zh_TW: 未完成序列"	"没有序列完成"
 "gameTest.error.noTestsFound"	"No tests found for tag '%s'"	"Original Translation
 zh_CN: 未找到用于标签‘%s’的测试
 zh_TW: 未找到標籤 '%s' 的測試"	"未找到标签“%s”的测试"
+"gameTest.error.radiusLargerThanMaximum"	"Radius of %s is greater than the max of %s"	"Original Translation"	""
 "gameTest.error.repeatCountTooSmall"	"Repeat count must be greater than 0"	"Original Translation
 zh_CN: 重复次数必须大于 0
 zh_TW: 重複計數必須大於 0"	"重复次数必须大于0"
+"gameTest.error.rotationStepsDefinedButNotProvided"	"rotationSteps were defined, but no value was provided"	"Original Translation"	""
+"gameTest.error.rotationStepsOutOfBounds"	"rotationSteps %s is out of range"	"Original Translation"	""
 "gameTest.error.structureNotSpawned"	"Failed to spawn test structure with path '%s'"	"Original Translation
 zh_CN: 未能生成路径为“%s”的测试结构
 zh_TW: 無法生成帶有路徑 '%s' 的測試建築"	"无法生成路径为“%s”的测试结构"
 "gameTest.error.structureTooBig"	"The structure must be less than %s blocks big in each axis"	"Original Translation
 zh_CN: 该结构在每个轴上必须小于 %s 方块
 zh_TW: 各軸的結構必須小於 %s 方塊"	"结构在每条轴上的大小必须小于%s个方块"
+"gameTest.error.structuresNotCreated"	"Ran into an issue spawning requested test tags!"	"Original Translation"	""
 "gameTest.error.succeededInInvalidTick"	"Succeeded in invalid tick: expected %s, but current tick is %s"	"Original Translation
 zh_CN: 在无效标记中成功：预期 %s，但当前标记为 %s
 zh_TW: 在無效刻度中成功：預期 %s，但目前刻度為 %s"	"成功于无效的刻：应为%s，当前刻为%s"
@@ -13574,6 +13581,7 @@ zh_TW: 在 %s 刻內沒有成功或失敗"	"未在%s刻内成功或失败"
 "gameTest.error.unknownCommandMode"	"Unknown command mode provided"	"Original Translation
 zh_CN: 提供的命令模式未知
 zh_TW: 提供的指令模式未知"	"设置的命令模式未知"
+"gameTest.error.unknownTag"	"Incorrectly placed tag, %s, has unknown purpose"	"Original Translation"	""
 "gameTest.error.unkownEvent"	"Unknown event name '%s'"	"Original Translation
 zh_CN: 未知事件名称 '%s'
 zh_TW: 未知活動名稱「%s」"	"未知的事件名称“%s”"
@@ -13601,6 +13609,8 @@ zh_TW: 在：%s、%s、%s (相關：%s、%s、%s)"	"位于%s, %s, %s（相对位
 "gameTest.report.tickCount"	"Tick: %s"	"Original Translation
 zh_CN: 标记：%s
 zh_TW: 刻度：%s"	"时间为第%s刻"
+"gameTest.success.clearAll"	"Successfully cleared all tests in %s"	"Original Translation"	""
+"gameTest.success.clearAllWithTags"	"Successfully cleared all tags %s in %s"	"Original Translation"	""
 "gameTest.success.flakyPassed"	"Flaky Test %s succeeded, attempt: %s successes: %s."	"Original Translation
 zh_CN: 片状测试%s成功，尝试：%s，成功：%s。
 zh_TW: 片狀測試 %s 成功，嘗試：%s 成功：%s。"	"片状测试%s成功，尝试：%s，成功：%s。"
@@ -13616,6 +13626,7 @@ zh_TW: %s 的相對位置：%s"	"相对于%s的位置：%s"
 "gameTest.success.runningTests"	"Running %s tests..."	"Original Translation
 zh_CN: 正在运行 %s 测试...
 zh_TW: 執行 %s 測試..."	"正在运行%s个测试…"
+"gameTest.success.testsCreated"	"Created %s tests with tag(s) '%s'..."	"Original Translation"	""
 "gameTest.success.testsStarted"	"Running %s tests with tag '%s'..."	"Original Translation
 zh_CN: 正在运行 %s 个带有标签‘%s’的测试…
 zh_TW: 執行附有標籤 '%s' 的 %s 測試..."	"正在运行%s个带有标签“%s”的测试…"
@@ -17443,6 +17454,7 @@ zh_TW: 不允許使用套件"	"包被禁止使用"
 "hbui.CreateNewWorld.multiplayerPlatformLockedModal.titleSingular"	"Pack not allowed"	"Original Translation
 zh_CN: 不允许打包
 zh_TW: 不允許使用套件"	"包被禁止使用"
+"hbui.CreateNewWorld.narrationTextBlock"	"Text block"	"Original Translation"	""
 "hbui.CreateNewWorld.optBackModal.goBackButton"	"Go back to old design without saving"	"Original Translation
 zh_CN: 返回旧设计，不保存
 zh_TW: 不儲存回到舊設計"	"不保存并返回到旧设计"
@@ -20425,6 +20437,9 @@ zh_TW: 您不能匯出不存在的世界"	"你不能导出一个不存在的世�
 "hbui.ExportWorld.error.unknownError.title"	"Something went wrong. Please try again later."	"Original Translation
 zh_CN: 发生错误。请稍后再试。
 zh_TW: 發生錯誤。請稍後再試。"	"出错了，请稍后重试。"
+"hbui.FailedToInviteToRealmModal.goBack"	"Go back"	"Original Translation"	""
+"hbui.FailedToInviteToRealmModal.message"	"%1$s can't be invited due to Realm restrictions."	"Original Translation"	""
+"hbui.FailedToInviteToRealmModal.title"	"Unable to invite"	"Original Translation"	""
 "hbui.FirstTimeSignInRoute.createAccountPrompt"	"Don't have a Microsoft account? Create one now - for free!"	"Original Translation
 zh_CN: 没有 Microsoft 帐户？立即免费创建一个！
 zh_TW: 還沒有 Microsoft 帳號嗎？立即免費建立帳號吧！"	"没有Microsoft账户？立即免费创建一个！"
@@ -20926,6 +20941,7 @@ zh_TW: 我了解"	"我明白了"
 "hbui.HeroItem.enumeration"	"%1$s of %2$s"	"Original Translation
 zh_CN: 第 %1$s 个，共 %2$s 个
 zh_TW: %1$s/%2$s"	"第%1$s个，共%2$s个"
+"hbui.HeroItem.group"	"Group"	"Original Translation"	""
 "hbui.HeroItem.role"	"TextBlock"	"Original Translation
 zh_CN: 文本块
 zh_TW: 文字方塊"	"文本块"
@@ -22368,6 +22384,7 @@ zh_TW: 排序按鈕"	"排序按钮"
 "hbui.MarketplaceSearchRow.placeholder"	"Search"	"Original Translation
 zh_CN: 搜索
 zh_TW: 搜尋"	"搜索"
+"hbui.MarketplaceSearchRow.search"	"Search"	"Original Translation"	""
 "hbui.MarketplaceSortModal.header"	"Sort"	"Original Translation
 zh_CN: 排序
 zh_TW: 排序"	"排序"
@@ -25518,6 +25535,8 @@ zh_TW: 放大使用者介面，讓介面更清楚且更容易閱讀"	"扩大用�
 "hbui.PreStartScreen.accessibilitySettings.extraLargeUITitle"	"Extra large UI"	"Original Translation
 zh_CN: 超大用户界面
 zh_TW: 超大 UI"	"巨大型UI"
+"hbui.PreStartScreen.accessibilitySettings.globalVolumeDescription"	"Overall volume of the game"	"Original Translation"	""
+"hbui.PreStartScreen.accessibilitySettings.globalVolumeTitle"	"Global volume"	"Original Translation"	""
 "hbui.PreStartScreen.accessibilitySettings.heading"	"Default accessibility settings"	"Original Translation
 zh_CN: 默认辅助功能设置
 zh_TW: 預設協助工具設定"	"默认辅助功能设置"
@@ -25533,9 +25552,9 @@ zh_TW: 語音朗讀功能會讀出並說明你的畫面內容"	"语音复述来�
 "hbui.PreStartScreen.accessibilitySettings.screenReaderTitle"	"Screen reader"	"Original Translation
 zh_CN: 屏幕阅读器
 zh_TW: 螢幕朗讀器"	"屏幕阅读器"
-"hbui.PreStartScreen.accessibilitySettings.ttsNotSupportedWarning"	"The selected language is not supported by text to speech. Go to settings from the main menu to change language."	"Original Translation
+"hbui.PreStartScreen.accessibilitySettings.ttsNotSupportedWarning"	"The selected language is not supported by text to speech."	"Original Translation
 zh_CN: 文字转语音输出不支持所选语言。请前往主菜单的设置中更改语言。
-zh_TW: 所選語言不支援文字轉語音輸出。從主選單進入設定以變更語言。"	"所选语言不支持文本转语音。前往主菜单进入设置以更改语言。"
+zh_TW: 所選語言不支援文字轉語音輸出。從主選單進入設定以變更語言。"	""
 "hbui.PreStartScreen.autoSave.body"	"Autosave"	"Original Translation
 zh_CN: 自动保存
 zh_TW: 自動儲存"	"自动保存"
@@ -25554,6 +25573,13 @@ zh_TW: 文字方塊"	"文本块"
 "hbui.PreStartScreen.brandMoment.loading"	"Loading..."	"Original Translation
 zh_CN: 正在加载…
 zh_TW: 載入中..."	"加载中…"
+"hbui.PreStartScreen.languageSettings.allLanguages"	"All languages"	"Original Translation"	""
+"hbui.PreStartScreen.languageSettings.description"	"Select your preferred language"	"Original Translation"	""
+"hbui.PreStartScreen.languageSettings.heading"	"Language"	"Original Translation"	""
+"hbui.PreStartScreen.languageSettings.proceedButton"	"Proceed"	"Original Translation"	""
+"hbui.PreStartScreen.languageSettings.proceedInputLegend"	"Proceed"	"Original Translation"	""
+"hbui.PreStartScreen.languageSettings.suggestedLanguage"	"Suggested language"	"Original Translation"	""
+"hbui.PreStartScreen.languageSettings.ttsNotSupportedWarning"	"The selected language is not supported by text to speech, so the screen reader won't work in this language."	"Original Translation"	""
 "hbui.PreStartScreen.newPlayerPathLanding.getStarted"	"Get started"	"Original Translation
 zh_CN: 开始
 zh_TW: 立即開始"	"开始"
@@ -27838,6 +27864,7 @@ zh_TW: 發佈故事失敗"	"发布动态失败"
 "hbui.RealmsNewStoryRoute.modals.postingStoryTitle"	"Posting story..."	"Original Translation
 zh_CN: 发布故事...
 zh_TW: 正在發佈故事…"	"发布动态中…"
+"hbui.RealmsNewStoryRoute.narration.title"	"Add Story Screen"	"Original Translation"	""
 "hbui.RealmsNewStoryRoute.post"	"Post"	"Original Translation
 zh_CN: 发布
 zh_TW: 發布"	"发布"
@@ -27958,6 +27985,23 @@ zh_TW: 在故事動態上分享你的冒險經歷，用「成員」標籤觀看�
 "hbui.RealmsPDPScreen.hero.perks.title"	"Get Social with Realms Stories"	"Original Translation
 zh_CN: 通过 Realms 故事进行社交
 zh_TW: 透過 Realms Stories 進行社交活動"	"通过Realm动态社交"
+"hbui.RealmsPDPScreen.hero.pro.button"	"Learn more"	"Original Translation"	""
+"hbui.RealmsPDPScreen.hero.pro.header"	"Professional Realms server"	"Original Translation"	""
+"hbui.RealmsPDPScreen.hero.pro.text"	"Give your community a place to build on our most powerful private server yet! Host up to 50 players,** shape your world with advanced admin controls, and edit together in real time on PC."	"Original Translation"	""
+"hbui.RealmsPDPScreen.hero.pro.title"	"Go big with Pro"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine0"	"You"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine0.narration"	"You plus 50 friends"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine0Num"	"+50 friends"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine1"	"4 CPU cores"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine2"	"Adjustable render and sim distance"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine3"	"Real-time multi-user world editor"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine4"	"Non-shared VM"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine5"	"16 GB RAM"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine6"	"Server performance metrics"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.featureLine7.narration"	"Includes Marketplace Pass"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.narration"	"Realms Pro features"	"Original Translation"	""
+"hbui.RealmsPDPScreen.pro.packageNarration"	"Realms Pro package details"	"Original Translation"	""
+"hbui.RealmsPDPScreen.proDisclaimer"	"**Realms Pro: 50-player limit subject to device performance limitations. Game performance might be impacted by high numbers of simultaneous players on low-end performance devices."	"Original Translation"	""
 "hbui.RealmsPDPScreen.promos.easy.description"	"No need for technical know-how. Free, no-hassle backups. No sharing personal information."	"Original Translation
 zh_CN: 无任何技术门槛。免费无忧备份。无需共享个人信息。
 zh_TW: 無需技術知識。免費又輕鬆的備份。不會洩漏個人資訊。"	"无需专业知识，不必支付费用，免去繁琐备份，保护个人信息。"
@@ -28342,6 +28386,8 @@ zh_TW: 我同意上述訂閱條款。除非取消，否則訂閱將自動繼續�
 "hbui.RealmsPurchaseSubscriptionRoute.checkboxUncheckedHint"	"Accept terms and conditions in order to create a Realm"	"Original Translation
 zh_CN: 接受条款和条件以创建 Realm
 zh_TW: 接受條款和條件才能建立 Realm"	"接受条款和条件来创建Realm"
+"hbui.RealmsPurchaseSubscriptionRoute.emptyStates.amazonUnavailable.body"	"Sorry! Realms isn't available for purchase on Amazon devices at this time. For any questions, please contact support."	"Original Translation"	""
+"hbui.RealmsPurchaseSubscriptionRoute.emptyStates.amazonUnavailable.title"	"Notice"	"Original Translation"	""
 "hbui.RealmsPurchaseSubscriptionRoute.errorModals.appStoreNotReady.body"	"Log in to your Apple Account to continue with this purchase."	"Original Translation
 zh_CN: 登录你的 Apple 账号以继续此次购买。
 zh_TW: 登入 Apple 帳戶以繼續此購買。"	"请登录到你的Apple账户以继续购买。"
@@ -31114,6 +31160,7 @@ zh_TW: 新增到我的最愛"	"添加到特别关注"
 "hbui.SocialDrawer.PlayerOptionsMenu.addToRealm"	"Add to realm"	"Original Translation
 zh_CN: 添加至 Realm
 zh_TW: 新增 Realm"	"添加到Realm"
+"hbui.SocialDrawer.PlayerOptionsMenu.alreadyRealmMember"	"Already a Realm member"	"Original Translation"	""
 "hbui.SocialDrawer.PlayerOptionsMenu.block"	"Block"	"Original Translation
 zh_CN: 拉黑
 zh_TW: 封鎖"	"屏蔽"
@@ -31123,12 +31170,14 @@ zh_TW: 編輯遊戲權限"	"编辑游戏权限"
 "hbui.SocialDrawer.PlayerOptionsMenu.full"	"Full"	"Original Translation
 zh_CN: 已满
 zh_TW: 已滿"	"已满"
+"hbui.SocialDrawer.PlayerOptionsMenu.inviteSent"	"Invite Sent"	"Original Translation"	""
 "hbui.SocialDrawer.PlayerOptionsMenu.inviteToGame"	"Invite to game"	"Original Translation
 zh_CN: 邀请加入游戏
 zh_TW: 邀請加入遊戲"	"邀请加入游戏"
 "hbui.SocialDrawer.PlayerOptionsMenu.inviteToParty"	"Invite to party"	"Original Translation
 zh_CN: 邀请加入派对
 zh_TW: 邀請加入隊伍"	"邀请加入队伍"
+"hbui.SocialDrawer.PlayerOptionsMenu.inviteToRealm"	"Invite to Realm"	"Original Translation"	""
 "hbui.SocialDrawer.PlayerOptionsMenu.joinGame"	"Join game"	"Original Translation
 zh_CN: 加入游戏
 zh_TW: 加入遊戲"	"加入游戏"
@@ -34269,9 +34318,6 @@ zh_TW: 想在§e快捷欄§f與物品欄之間移動物品嗎？開啟物品欄�
 "howtoplay.inventory.text.2.touch"	"Want to move something between your §ehotbar§f and your inventory? Tap the item of your choice, then tap the empty item slot that you'd like to move it to."	"Original Translation
 zh_CN: 想要在§e快捷栏§f和物品栏之间移动物品吗？点击你选择的物品，然后点击你想要移至的空物品栏位。
 zh_TW: 想在§e快捷欄§f和物品欄之間移動一些物品嗎？輕按你想選擇的物品，然後輕按想移動的空白物品欄位即可。"	"想在§e快捷栏§f和物品栏之间移动物品吗？打开你的物品栏，点击你选择的物品，然后再点击目标空物品槽。"
-"howtoplay.inventory.text.2.vr"	"Want to move something between your §ehotbar§f and your inventory? Use the cursor to select an item and press :_input_key.use:. Then, move your cursor to an empty item slot and press again to drop the item."	"Original Translation
-zh_CN: 想要在§e快捷栏§f和物品栏之间移动物品吗？用光标选择物品，按下 :_input_key.use:。然后，将光标移至空的物品栏位，再按一次按钮即可放下物品。
-zh_TW: 想在§e快捷欄§f和物品欄之間移動一些物品嗎？用滑鼠游標選擇物品，然後按下 :_input_key.use:。接著將滑鼠游標移動到空白物品欄位，然後再按一次放下物品。"	"想在§e快捷栏§f和物品栏之间移动物品吗？打开你的物品栏，使用光标选择一个物品，按:_input_key.use:拿起，然后将光标移动到一个空物品槽中，再次按下放置该物品。"
 "howtoplay.inventory.title"	"How to Play: Inventory"	"Original Translation
 zh_CN: 游戏指南：物品栏
 zh_TW: 遊戲說明：物品欄"	"游戏指南：物品栏"
@@ -41199,9 +41245,9 @@ zh_TW: 更多選項"	"更多选项"
 "joincode.ip_entry.port.tooltip"	"To find the Port number, ask the host to pause their game. The IP Address and Port number can be found on the multiplayer tab of the Game menu."	"Original Translation
 zh_CN: 要找到端口号，需请求主机暂停游戏。IP 地址和端口号可以在游戏菜单的多人游戏选项卡上找到。
 zh_TW: 若要尋找連接埠號碼，請主持人暫停他們的遊戲。您可以在遊戲選單的多人遊戲標籤中找到 IP 位址和連接埠號碼。"	"要找到端口号，需请求房主暂停游戏。IP地址和端口号可以在游戏菜单的多人游戏选项卡上找到。"
-"joincode.service.unavailable"	"Join codes are not available right now. Try refreshing or use your IP address instead."	"Original Translation
+"joincode.service.unavailable"	"Join codes are not available right now. Try refreshing or use your Connection ID instead."	"Original Translation
 zh_CN: 加入代码目前不可用。请尝试刷新或使用您的 IP 地址作为代替。
-zh_TW: 加入代碼目前無法使用。請嘗試重新整理，或改為使用您的 IP 位址。"	"加入代码目前不可用。请尝试刷新或使用你的IP地址作为代替。"
+zh_TW: 加入代碼目前無法使用。請嘗試重新整理，或改為使用您的 IP 位址。"	""
 "joincode.service.unreachable"	"The discovery service can not be reached"	"Original Translation
 zh_CN: 无法访问发现服务
 zh_TW: 找不到探索服務"	"无法访问发现服务"
@@ -41589,6 +41635,8 @@ keyboard.keyName.backspace	BACK	Original Translation"	"\"
 "keyboard.keyName.backspace.short"	"BACK"	"Original Translation
 zh_CN: 退格
 zh_TW: 退格鍵"	"退格"
+"keyboard.keyName.break"	"BREAK"	"Original Translation"	""
+"keyboard.keyName.break.short"	"BREAK"	"Original Translation"	""
 "keyboard.keyName.c"	"C"	"Original Translation
 zh_CN: C
 zh_TW: C"	"C"
@@ -43753,9 +43801,6 @@ zh_TW: 未知的外部伺服器"	"未知的外部服务器"
 "options.3DRendering"	"3D Rendering"	"Original Translation
 zh_CN: 3D 渲染
 zh_TW: 3D 呈現"	"3D渲染"
-"options.ShowComfortSelectScreen"	"Show Comfort Select Screen"	"Original Translation
-zh_CN: 显示舒适度选择屏幕
-zh_TW: 顯示舒適度選擇畫面"	"显示舒适度选择屏幕"
 "options.accessibility"	"Accessibility"	"Original Translation
 zh_CN: 可访问性
 zh_TW: 協助工具"	"辅助功能"
@@ -50572,6 +50617,10 @@ zh_TW: 包含空氣方塊"	"包含空气方块"
 "resourcePack.editor.ClipboardPreviewControl.includeAirBlocks.tooltip"	"When enabled, air blocks in the clipboard will overwrite existing blocks during paste. When disabled, air blocks are skipped."	"Original Translation
 zh_CN: 启用时，剪贴板中的空气方块将在粘贴过程中覆盖现有的方块。禁用时，空气方块将被跳过。
 zh_TW: 啟用時，剪貼簿內的空氣方塊會在貼上時覆寫現有方塊；停用時則會略過空氣方塊。"	"启用时，剪贴板中的空气方块将在粘贴时覆盖现有方块。禁用时，则跳过空气方块。"
+"resourcePack.editor.ClipboardPreviewControl.includeBlocks"	"Include Blocks"	"Original Translation"	""
+"resourcePack.editor.ClipboardPreviewControl.includeBlocks.tooltip"	"When enabled, blocks in the clipboard are placed during paste. When disabled, blocks are skipped."	"Original Translation"	""
+"resourcePack.editor.ClipboardPreviewControl.includeEntities"	"Include Entities"	"Original Translation"	""
+"resourcePack.editor.ClipboardPreviewControl.includeEntities.tooltip"	"When enabled, entities contained in the clipboard structure are spawned into the world during paste. When disabled, entities are skipped."	"Original Translation"	""
 "resourcePack.editor.ClipboardPreviewControl.keyBinding.moveOriginBack.title"	"Move Origin Back"	"Original Translation
 zh_CN: 向后移动原点
 zh_TW: 向後移動原點"	"向后平移"
