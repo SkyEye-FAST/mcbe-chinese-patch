@@ -148,3 +148,59 @@ jobs:
           name: resource-pack-release
           path: packed/*Release*
           if-no-files-found: error
+
+  # Scheduled workflows only run on the default branch, so it updates the all-languages branch too.
+  update-all-languages:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Checkout the all-languages branch
+        uses: actions/checkout@v5
+        with:
+          ref: all-languages
+          path: all-languages
+
+      - name: Install uv and set the python version
+        uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install the project
+        run: uv sync --locked --all-extras --dev
+
+      - name: Check the upstream version
+        id: versions
+        run: uv run scripts/all_languages.py all-languages --check
+
+      - name: Setup .NET
+        if: steps.versions.outputs.changed == 'true'
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "9.0.x"
+
+      - name: Download XvdTool.Streaming
+        if: steps.versions.outputs.changed == 'true'
+        run: |
+          $url = "https://github.com/SkyEye-FAST/XvdTool.Streaming/releases/latest/download/win-x64.zip"
+          $output = "extracted/tools/XvdTool.Streaming.zip"
+          New-Item -ItemType Directory -Path "extracted/tools" -Force
+          Invoke-WebRequest -Uri $url -OutFile $output
+          Expand-Archive -Path $output -DestinationPath "extracted/tools/XvdTool.Streaming" -Force
+          Remove-Item $output
+
+      - name: Extract every language
+        if: steps.versions.outputs.changed == 'true'
+        run: uv run scripts/all_languages.py all-languages
+        env:
+          MINECRAFT_CIK_KEYS: ${{ secrets.MINECRAFT_CIK_KEYS }}
+
+      - name: Commit and push changes
+        uses: EndBug/add-and-commit@v9
+        with:
+          cwd: all-languages
+          default_author: github_actions
+          message: "chore: update language files"

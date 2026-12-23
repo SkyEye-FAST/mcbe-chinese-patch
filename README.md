@@ -47,6 +47,11 @@ Here's a breakdown of the repository's file structure:
 - `scripts/`: Houses utility scripts for managing and updating the translations.
 - `.github/workflows/`: Contains the GitHub Actions workflow for automating the translation process.
 
+## Branches
+
+- `main`: The Chinese patch, its scripts, and the English and Chinese source files.
+- `all-languages`: The original text of the latest Release in every language of the game, without any patches. `full/` holds all strings, `valid/` only the names of game content, and `version.txt` the game version. The workflow on `main` updates it with `scripts/all_languages.py`.
+
 ## For Developers
 
 If you want to contribute to the development of this project, here's how to get started.
