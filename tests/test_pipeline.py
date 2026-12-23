@@ -15,6 +15,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
+import all_languages
 import convert
 import extract
 import merge
@@ -272,6 +273,37 @@ class PipelineContracts(unittest.TestCase):
         )
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("Extraction failed after 5 attempts", result.stderr)
+
+    def test_all_languages_output_covers_every_language_and_drops_removed_ones(self):
+        """Extract every language of a package, not only the three patched ones."""
+        package = self.root / "fixture.appx"
+        with zipfile.ZipFile(package, "w") as archive:
+            for language, stone in (("en_US", "Stone"), ("ja_JP", "石")):
+                archive.writestr(
+                    f"data/resource_packs/vanilla/texts/{language}.lang",
+                    f"tile.stone.stone.name={stone}\ntile.bed.noSleep=...",
+                )
+            archive.writestr("data/resource_packs/oreui/texts/en_US.lang", "hbui.back=Back")
+            archive.writestr("data/resource_packs/beta/texts/en_US.lang", "beta=beta")
+        source = self.root / "release"
+        output = self.root / "all-languages"
+        for folder in ("full", "valid"):
+            write_json(output / folder / "xx_XX.json", {"removed": "language"})
+        self.assertTrue(extract.export_files_to_structure(package, source, None, True))
+        all_languages.write_languages(source, output)
+
+        def read(name):
+            return json.loads((output / name).read_text(encoding="utf-8"))
+
+        self.assertEqual(
+            sorted(path.name for path in (output / "full").iterdir()), ["en_US.json", "ja_JP.json"]
+        )
+        self.assertEqual(
+            read("full/en_US.json"),
+            {"hbui.back": "Back", "tile.bed.noSleep": "...", "tile.stone.stone.name": "Stone"},
+        )
+        self.assertEqual(read("valid/ja_JP.json"), {"tile.stone.stone.name": "石"})
+        self.assertFalse((output / "valid/xx_XX.json").exists())
 
     def test_missing_pipeline_inputs_raise(self):
         """Reject missing inputs at each downstream pipeline stage."""
