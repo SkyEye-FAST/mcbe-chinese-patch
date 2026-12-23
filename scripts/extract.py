@@ -246,14 +246,18 @@ def _save_lang_and_json(content: str, output_file: Path, relative_path: str) -> 
 
 
 def export_files_to_structure(
-    zip_path: Path, base_output_dir: Path, target_languages: list[str], exclude_beta: bool = False
+    zip_path: Path,
+    base_output_dir: Path,
+    target_languages: list[str] | None,
+    exclude_beta: bool = False,
 ) -> bool:
     """Extract language files from package to directory structure.
 
     Args:
         zip_path (Path): Path to the appx/zip file to extract from
         base_output_dir (Path): Base output directory for extracted files
-        target_languages (list[str]): List of language files to extract (e.g., ['en_US.lang'])
+        target_languages (list[str] | None): List of language files to extract
+            (e.g., ['en_US.lang']), or None for every language
         exclude_beta (bool): Whether to exclude beta paths (for release packages)
 
     Returns:
@@ -278,7 +282,7 @@ def export_files_to_structure(
             for entry in texts_entries:
                 filename = Path(entry.filename).name
 
-                if filename not in target_languages:
+                if target_languages is not None and filename not in target_languages:
                     continue
 
                 relative_path = entry.filename.replace("data/resource_packs/", "").replace(
@@ -420,7 +424,7 @@ def download_gdk_package(download_url: str, base_dir: Path, version: str) -> Pat
 def _process_extracted_lang_files(
     resource_packs_dir: Path,
     base_output_dir: Path,
-    target_languages: list[str],
+    target_languages: list[str] | None,
     exclude_beta: bool = False,
 ) -> bool:
     """Process language files from extracted resource packs directory.
@@ -428,7 +432,7 @@ def _process_extracted_lang_files(
     Args:
         resource_packs_dir: Path to resource_packs directory
         base_output_dir: Base output directory for processed files
-        target_languages: List of language files to process
+        target_languages: List of language files to process, or None for every language
         exclude_beta: Skip language files inside beta resource packs
 
     Returns:
@@ -439,7 +443,9 @@ def _process_extracted_lang_files(
     found_any = False
 
     for lang_file in sorted(resource_packs_dir.rglob("*.lang")):
-        if lang_file.name not in target_languages or lang_file.parent.name != "texts":
+        if lang_file.parent.name != "texts":
+            continue
+        if target_languages is not None and lang_file.name not in target_languages:
             continue
         relative = lang_file.relative_to(resource_packs_dir)
         if exclude_beta and "beta" in relative.parts:
@@ -453,7 +459,11 @@ def _process_extracted_lang_files(
 
 
 def process_gdk_package(
-    msixvc_file: Path, base_output_dir: Path, tools_dir: Path, exclude_beta: bool = False
+    msixvc_file: Path,
+    base_output_dir: Path,
+    tools_dir: Path,
+    exclude_beta: bool = False,
+    target_languages: list[str] | None = TARGET_LANGUAGES,
 ) -> bool:
     """Process GDK package using XvdTool.Streaming with pre-configured CIK keys.
 
@@ -462,6 +472,7 @@ def process_gdk_package(
         base_output_dir (Path): Base output directory for extracted files
         tools_dir (Path): Shared XvdTool.Streaming and CIK directory
         exclude_beta (bool): Exclude beta language files from Release
+        target_languages (list[str] | None): Language files to extract, or None for every language
 
     Returns:
         bool: True if processing successful, False otherwise
@@ -589,7 +600,7 @@ def process_gdk_package(
         return False
 
     found_any = _process_extracted_lang_files(
-        resource_packs_dir, base_output_dir, TARGET_LANGUAGES, exclude_beta
+        resource_packs_dir, base_output_dir, target_languages, exclude_beta
     )
 
     if not found_any:
@@ -672,6 +683,47 @@ def publish_extraction(base_dir: Path, staging: Path, versions: dict[str, str]) 
         raise
 
 
+def extract_package(
+    metadata: tuple[str, str, str],
+    destination: Path,
+    downloads: Path,
+    tools_dir: Path,
+    target_languages: list[str] | None,
+    exclude_beta: bool,
+) -> None:
+    """Download one package and extract its language files into an empty directory.
+
+    Args:
+        metadata: Version, build type, and download information of the package
+        destination: Output directory for extracted files
+        downloads: Directory for the downloaded package
+        tools_dir: Shared XvdTool.Streaming and CIK directory
+        target_languages: Language files to extract, or None for every language
+        exclude_beta: Exclude beta language files from Release
+
+    Raises on download or extraction errors.
+    """
+    version, build_type, download_info = metadata
+    if build_type == "UWP":
+        package_file = get_appx_file(download_info, downloads)
+    elif build_type == "GDK":
+        package_file = download_gdk_package(download_info, downloads, version)
+    else:
+        raise ValueError(f"Unknown build type: {build_type}")
+    if package_file is None:
+        raise RuntimeError(f"Failed to download {version}")
+    if build_type == "GDK":
+        success = process_gdk_package(
+            package_file, destination, tools_dir, exclude_beta, target_languages
+        )
+    else:
+        success = export_files_to_structure(
+            package_file, destination, target_languages, exclude_beta
+        )
+    if not success:
+        raise RuntimeError(f"Failed to extract {version}")
+
+
 def extract_languages(base_dir: Path, max_attempts: int = 5) -> None:
     """Retry the entire fetch/download/extract/validate cycle in a fresh workspace."""
     output_dir = base_dir / "extracted"
@@ -683,27 +735,17 @@ def extract_languages(base_dir: Path, max_attempts: int = 5) -> None:
                 downloads = staging / "downloads"
                 downloads.mkdir()
                 metadata = fetch_versions()
-                for folder, (version, build_type, download_info) in metadata.items():
+                for folder, info in metadata.items():
                     destination = staging / folder
                     destination.mkdir()
-                    if build_type == "UWP":
-                        package_file = get_appx_file(download_info, downloads)
-                    elif build_type == "GDK":
-                        package_file = download_gdk_package(download_info, downloads, version)
-                    else:
-                        raise ValueError(f"Unknown build type: {build_type}")
-                    if package_file is None:
-                        raise RuntimeError(f"Failed to download {folder}")
-                    if build_type == "GDK":
-                        success = process_gdk_package(
-                            package_file, destination, output_dir / "tools", folder == "release"
-                        )
-                    else:
-                        success = export_files_to_structure(
-                            package_file, destination, TARGET_LANGUAGES, folder == "release"
-                        )
-                    if not success:
-                        raise RuntimeError(f"Failed to extract {folder}")
+                    extract_package(
+                        info,
+                        destination,
+                        downloads,
+                        output_dir / "tools",
+                        TARGET_LANGUAGES,
+                        exclude_beta=folder == "release",
+                    )
                     validate_extraction(destination)
                 versions = {folder: info[0] for folder, info in metadata.items()}
                 publish_extraction(base_dir, staging, versions)
