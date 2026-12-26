@@ -34042,7 +34042,7 @@ zh_CN: 想要在§e快捷栏§f和物品栏之间移动物品吗？用光标选�
 zh_TW: 想在§e快捷欄§f與物品欄之間移動物品？使用游標選擇物品並按下:_gamepad_face_button_down:。接著移動游標至空物品槽，再按一下將物品放進去。"	"想在§e快捷栏§f和物品栏之间移动物品吗？打开你的物品栏，使用光标选择一个物品，按:_gamepad_face_button_down:拿起，然后将光标移动到一个空物品槽中，再次按下放置该物品。"
 "howtoplay.inventory.text.2.gamepad_and_mouse"	"Want to move something between your §ehotbar§f and your inventory? Use the cursor to select an item and press :_gamepad_bumper_right:/:_gamepad_bumper_left:. Then, move your cursor to an empty item slot and press again to drop the item."	"Original Translation
 zh_CN: 想在§e快捷栏§f和物品栏之间移动物品吗？用光标选中物品，然后按 :_gamepad_bumper_right:/:_gamepad_bumper_left:。接着将光标移到空物品栏，再次按下以丢弃物品。
-zh_TW: 想在§e快捷欄§f和物品欄之間移動一些物品嗎？用游標選擇物品，然後按下 :_gamepad_bumper_right:/:_gamepad_bumper_left:。接著將游標移到空白物品欄位，再按一次放下物品。"	""
+zh_TW: 想在§e快捷欄§f和物品欄之間移動一些物品嗎？用游標選擇物品，然後按下 :_gamepad_bumper_right:/:_gamepad_bumper_left:。接著將游標移到空白物品欄位，再按一次放下物品。"	"想在§e快捷栏§f和物品栏之间移动物品吗？打开你的物品栏，使用光标选择一个物品，按:_gamepad_bumper_right:/:_gamepad_bumper_left:拿起，然后将光标移动到一个空物品槽中，再次按下放置该物品。"
 "howtoplay.inventory.text.2.keyboard"	"Want to move something between your §ehotbar§f and your inventory? Open your inventory, click the item of your choice, then drag it to the empty item slot you'd like to move it to."	"Original Translation
 zh_CN: 想要在§e快捷栏§f和物品栏之间移动物品吗？打开物品栏，点击选择的物品，然后将其拖放到想要移至的空物品栏位上。
 zh_TW: 想在§e快捷欄§f與物品欄之間移動物品嗎？開啟物品欄，按一下所選的物品，然後將其拖曳到你想移動的空物品槽中。"	"想在§e快捷栏§f和物品栏之间移动物品吗？打开你的物品栏，点击你选择的物品，然后拖动到你想要移动到的空物品槽位。"
@@ -34285,7 +34285,7 @@ zh_CN: 使用 :_gamepad_stick_left: 在世界中四处移动。
 zh_TW: 使用 :_gamepad_stick_left: 在世界中到處移動。"	"使用:_gamepad_stick_left:在世界中四处移动。"
 "howtoplay.movingAround.text.3.gamepad_and_mouse"	"Move around the world using :_gamepad_stick_left:/:_gamepad_stick_right:."	"Original Translation
 zh_CN: 使用 :_gamepad_stick_left:/:_gamepad_stick_right: 在世界中移动。
-zh_TW: 使用 :_gamepad_stick_left:/:_gamepad_stick_right: 在世界中到處移動。"	""
+zh_TW: 使用 :_gamepad_stick_left:/:_gamepad_stick_right: 在世界中到處移動。"	"使用:_gamepad_stick_left:/:_gamepad_stick_right:在世界中四处移动。"
 "howtoplay.movingAround.text.3.touch.joystick_crosshair"	"Move around the world using the on-screen joystick:tip_virtual_joystick: ."	"Original Translation
 zh_CN: 使用屏幕上的 joystick:tip_virtual_joystick: 在世界中四处移动。
 zh_TW: 使用螢幕上的搖桿 :tip_virtual_joystick: 在世界中四處走動。"	"使用屏幕上的摇杆:tip_virtual_joystick:在世界中四处移动。"
@@ -34900,7 +34900,7 @@ zh_CN: 使用 :_gamepad_stick_right: 旋转 3D 预览。
 zh_TW: 使用 :_gamepad_stick_right: 可旋轉 3D 預覽。"	"使用:_gamepad_stick_right:来旋转3D预览。"
 "howtoplay.structureBlocks.text.9.gamepad_and_mouse"	"Use :_gamepad_stick_right:/:_gamepad_stick_left: to rotate the 3D preview."	"Original Translation
 zh_CN: 用 :_gamepad_stick_right:/:_gamepad_stick_left: 旋转 3D 预览。
-zh_TW: 使用 :_gamepad_stick_right:/:_gamepad_stick_left: 可旋轉 3D 預覽。"	""
+zh_TW: 使用 :_gamepad_stick_right:/:_gamepad_stick_left: 可旋轉 3D 預覽。"	"使用:_gamepad_stick_right:/:_gamepad_stick_left:来旋转3D预览。"
 "howtoplay.structureBlocks.text.9.keyboard"	"Press :_input_key.attack: and drag, to rotate the 3D preview."	"Original Translation
 zh_CN: 按 :_input_key.attack: 并拖动，以旋转 3D 预览。
 zh_TW: 按 :_input_key.attack: 並拖曳，即可旋轉 3D 預覽。"	"按:_input_key.attack:并拖动来旋转3D预览。"
@@ -35044,7 +35044,7 @@ zh_CN: 在看到矿车时按 :_input_key.use: 跃上并乘坐。向前推 :_game
 zh_TW: 在望向礦車時按 :_input_key.use:，即可進入並搭乘礦車。向前推動 :_gamepad_stick_left: 可往前行駛，按 :_input_key.jump: 或 :_input_key.sneak: 則能離開礦車。"	"在看向矿车时按:_input_key.use:乘坐。向前推:_gamepad_stick_left:可向前行驶。按:_input_key.jump:或:_input_key.sneak:可跃下。"
 "howtoplay.transportation.text.3.gamepad_and_mouse"	"Press :_input_key.use: while looking at a Minecart to hop in and ride. Push :_gamepad_stick_left:/:_gamepad_stick_right: forward to roll forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
 zh_CN: 目视矿车时按 :_input_key.use: 即可跳进去乘坐。向前推 :_gamepad_stick_left:/:_gamepad_stick_right: 即可前进。按 :_input_key.jump: 或 :_input_key.sneak: 下车。
-zh_TW: 在望向礦車時按 :_input_key.use:，即可進入並搭乘礦車。向前推動 :_gamepad_stick_left:/:_gamepad_stick_right: 可往前行駛，按 :_input_key.jump: 或 :_input_key.sneak: 則能離開礦車。"	""
+zh_TW: 在望向礦車時按 :_input_key.use:，即可進入並搭乘礦車。向前推動 :_gamepad_stick_left:/:_gamepad_stick_right: 可往前行駛，按 :_input_key.jump: 或 :_input_key.sneak: 則能離開礦車。"	"在看向矿车时按:_input_key.use:乘坐。向前推:_gamepad_stick_left:/:_gamepad_stick_right:可向前行驶。按:_input_key.jump:或:_input_key.sneak:可跃下。"
 "howtoplay.transportation.text.3.keyboard"	"Press :_input_key.use: while looking at a Minecart to hop in and ride. Press :_input_key.forward: to roll forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
 zh_CN: 在看着矿车时按 :_input_key.use: 跃上并乘坐。按 :_input_key.forward: 向前滚动。按 :_input_key.jump: 或 :_input_key.sneak: 跃下。
 zh_TW: 在望向礦車時按 :_input_key.use:，即可進入並搭乘礦車。按 :_input_key.forward: 可往前行駛，按 :_input_key.jump: 或 :_input_key.sneak: 則能離開礦車。"	"在看向矿车时按:_input_key.use:乘坐。按:_input_key.forward:向前行驶。按:_input_key.jump:或:_input_key.sneak:跃下。"
@@ -35068,7 +35068,7 @@ zh_CN: 在看到船时按 :_input_key.use: 可上船。按 :_gamepad_stick_left:
 zh_TW: 在視野朝向小船時按 :_input_key.use: 即可上船。往左或往右推動 :_gamepad_stick_left: 轉向，往前推動 :_gamepad_stick_left: 則可前進。按 :_input_key.jump: 或 :_input_key.sneak: 即可下船。"	"在看向船时按:_input_key.use:可上船。按:_gamepad_stick_left:左键或右键可调整方向。按:_gamepad_stick_left:前键可向前移动。按:_input_key.jump:或:_input_key.sneak:可下船。"
 "howtoplay.transportation.text.5.gamepad_and_mouse"	"Press :_input_key.use: while looking at a Boat to board it. Push :_gamepad_stick_left:/:_gamepad_stick_right: left or right to turn. Push :_gamepad_stick_left:/:_gamepad_stick_right: forward to move forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
 zh_CN: 目视船时按 :_input_key.use: 即可登船。向左或向右推 :_gamepad_stick_left:/:_gamepad_stick_right: 来转向。向前推 :_gamepad_stick_left:/:_gamepad_stick_right: 来前进。按 :_input_key.jump: 或 :_input_key.sneak: 下船。
-zh_TW: 在視野朝向小船時按 :_input_key.use: 即可上船。往左或往右推動 :_gamepad_stick_left:/:_gamepad_stick_right: 轉向，往前推動 :_gamepad_stick_left:/:_gamepad_stick_right: 則可前進。按 :_input_key.jump: 或 :_input_key.sneak: 即可下船。"	""
+zh_TW: 在視野朝向小船時按 :_input_key.use: 即可上船。往左或往右推動 :_gamepad_stick_left:/:_gamepad_stick_right: 轉向，往前推動 :_gamepad_stick_left:/:_gamepad_stick_right: 則可前進。按 :_input_key.jump: 或 :_input_key.sneak: 即可下船。"	"在看向船时按:_input_key.use:可上船。按:_gamepad_stick_left:/:_gamepad_stick_right:左键或右键可调整方向。按:_gamepad_stick_left:/:_gamepad_stick_right:前键可向前移动。按:_input_key.jump:或:_input_key.sneak:可下船。"
 "howtoplay.transportation.text.5.keyboard"	"Press :_input_key.use: while looking at a Boat to board it. Press :_input_key.left: or :_input_key.right: to turn left or right. Press :_input_key.forward: to move forward. Press :_input_key.jump: or :_input_key.sneak: to get out."	"Original Translation
 zh_CN: 在看到船时按 :_input_key.use: 可上船。按 :_input_key.left: 或 :_input_key.right: 可向左或向右转。按 :_input_key.forward: 可向前移动。按 :_input_key.jump: 或 :_input_key.sneak: 可下船。
 zh_TW: 在望向小船時按 :_input_key.use: 即可上船。按 :_input_key.left: 或 :_input_key.right: 可向左或向右轉。按 :_input_key.forward: 可往前移動。按 :_input_key.jump: 或 :_input_key.sneak: 就能下船。"	"在看向船时按:_input_key.use:可上船。按:_input_key.left:或:_input_key.right:可向左或向右转。按:_input_key.forward:可向前移动。按:_input_key.jump:或:_input_key.sneak:可下船。"
@@ -44578,22 +44578,22 @@ zh_CN: 游戏提示
 zh_TW: 遊戲秘訣"	"游戏提示"
 "options.dev_grantRealmsDebugSubscription"	"Grant %s Debug Entitlement"	"Original Translation
 zh_CN: 授予 %s 调试权限
-zh_TW: 授予 %s 偵錯使用權"	""
+zh_TW: 授予 %s 偵錯使用權"	"授予%s调试权限"
 "options.dev_grantRealmsDebugSubscription.failure"	"The Realms %s debug entitlement grant failed. Verify that the account is signed in and allow-listed, then try again.\nTo request that your account be allow-listed, go to the #ask-services-marketplace Slack channel and use the ""Minecoin Debug and Subscription Allowlist"" workflow."	"Original Translation
 zh_CN: Realms %s 调试权限授予失败。请确认账号已登录且已加入允许名单，然后重试。\n如需申请将账号加入允许列表，请前往Slack频道 #ask-services-marketplace，使用“Minecoin 调试和订阅允许列表”工作流提交申请。
-zh_TW: 無法授予 Realms %s 偵錯使用權。請確認帳戶已登入且列入允許清單，然後再試一次。\n如果想申請將帳戶加進允許清單，請至 #ask-services-marketplace Slack 頻道，並使用「Minecoin 偵錯與訂閱與允許清單」工作流程。"	""
+zh_TW: 無法授予 Realms %s 偵錯使用權。請確認帳戶已登入且列入允許清單，然後再試一次。\n如果想申請將帳戶加進允許清單，請至 #ask-services-marketplace Slack 頻道，並使用「Minecoin 偵錯與訂閱與允許清單」工作流程。"	"Realm“%s”调试权限授予失败。确认账户已登录并在白名单内，然后重试。\n若要请求你的账户加入白名单，请前往"
 "options.dev_grantRealmsDebugSubscription.goToRealms"	"Go to Realms"	"Original Translation
 zh_CN: 前往 Realms
-zh_TW: 前往 Realms"	""
+zh_TW: 前往 Realms"	"前往Realm"
 "options.dev_grantRealmsDebugSubscription.subscriptionDataUnavailable"	"Unable to get subscription data at the moment. Check your internet connection and try again later."	"Original Translation
 zh_CN: 当前无法获取订阅数据。请检查你的网络连接，并稍后重试。
-zh_TW: 目前無法取得訂閱資料。請檢查你的網路連線並稍後再試。"	""
+zh_TW: 目前無法取得訂閱資料。請檢查你的網路連線並稍後再試。"	"目前无法获取订阅数据。检查你的网络连接并稍后重试。"
 "options.dev_grantRealmsDebugSubscription.success"	"Realms %s entitlement granted successfully. Go to the Realms Tab to create your Realm."	"Original Translation
 zh_CN: Realms %s 权限授予成功。请前往 Realms 标签页创建你的 Realm。
-zh_TW: 已成功授予 Realms %s 使用權。請前往 Realms 索引標籤建立你的 Realm。"	""
+zh_TW: 已成功授予 Realms %s 使用權。請前往 Realms 索引標籤建立你的 Realm。"	"Realm“%s”权限授予成功。前往Realm标签页创建你的Realm。"
 "options.dev_grantRealmsDebugSubscription.title"	"Debug Entitlement Grant"	"Original Translation
 zh_CN: 调试权限授予
-zh_TW: 授予偵錯使用權"	""
+zh_TW: 授予偵錯使用權"	"调试权限授予"
 "options.dev_grantRealmsDebugSubscription.unavailable"	"No debug offer is available for Realms %s. This account is either not allow-listed or has reached the maximum number of debug Realms for this tier.\nTo request that your account be allow-listed, go to the #ask-services-marketplace Slack channel and use the ""Minecoin Debug and Subscription Allowlist"" workflow."	"Original Translation
 zh_CN: Realms %s 没有可用的调试优惠。此账号可能未被列入许可名单，或已达到该档位调试 Realms 的数量上限。\n如需申请将账号加入允许名单，请前往Slack频道 #ask-services-marketplace，使用“Minecoin 调试和订阅允许列表”工作流提交申请。
 zh_TW: Realms %s 沒有可用的偵錯方案。此帳戶可能未列入允許清單，或已達到此層級的偵錯 Realms 數量上限。\n如果想申請將帳戶加進允許清單，請至 #ask-services-marketplace Slack 頻道，並使用「Minecoin 偵錯與訂閱與允許清單」工作流程。"	""
