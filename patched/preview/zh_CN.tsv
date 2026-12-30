@@ -2470,10 +2470,10 @@ zh_CN: 黄色
 zh_TW: 黃色"	"黄色"
 "command.permissions.list.fail.filenotfound"	"Failed to list permissions from file, file not found."	"Original Translation
 zh_CN: 从文件列出权限失败，文件未找到。
-zh_TW: 從檔案列出權限失敗，找不到檔案。"	"从文件中读取权限失败，找不到文件。"
+zh_TW: 從檔案列出權限失敗，找不到檔案。"	"从文件列出权限失败，文件未找到。"
 "command.permissions.reload.fail.filenotfound"	"Failed to reload permissions from file, file not found."	"Original Translation
 zh_CN: 从文件重新加载权限失败，文件未找到。
-zh_TW: 從檔案重新載入權限失敗，找不到檔案。"	"从文件重载权限失败，找不到文件。"
+zh_TW: 從檔案重新載入權限失敗，找不到檔案。"	"从文件重新加载权限失败，文件未找到。"
 "commandBlock.genericName"	"Command Block"	"Original Translation
 zh_CN: 命令方块
 zh_TW: 指令方塊"	"命令方块"
@@ -2539,7 +2539,7 @@ zh_CN: 不存在名为 '%1$s' 的技能
 zh_TW: 沒有名為「'%1$s'」的技能"	"不存在名为“%1$s”的能力"
 "commands.ability.revoked"	"The '%1$s' ability has been revoked from you"	"Original Translation
 zh_CN: 已从你身上撤销 '%1$s' 技能
-zh_TW: 已撤銷你的「'%1$s'」技能"	"已剥夺你“%1$s”的能力"
+zh_TW: 已撤銷你的「'%1$s'」技能"	"已撤销你“%1$s”的能力"
 "commands.ability.success"	"Ability has been updated"	"Original Translation
 zh_CN: 技能已更新
 zh_TW: 技能已更新"	"能力已更新"
@@ -3852,7 +3852,7 @@ zh_CN: 无法找到玩家 %1$s
 zh_TW: 找不到玩家 %1$s"	"找不到玩家%1$s"
 "commands.kick.not.yourself"	"You may not remove yourself from the game"	"Original Translation
 zh_CN: 您无法将自己从游戏中移除
-zh_TW: 您無法從遊戲中將自己移除"	"无法在游戏中移除自己"
+zh_TW: 您無法從遊戲中將自己移除"	"你无法在游戏中移除自己"
 "commands.kick.success"	"Kicked %1$s from the game"	"Original Translation
 zh_CN: 已将 %1$s 踢出游戏
 zh_TW: %1$s 從遊戲中被踢出"	"已将%1$s踢出游戏"
